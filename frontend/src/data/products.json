@@ -1,0 +1,105 @@
+{
+  "source": "brand-identity/product-collection.md · brand-identity/visual-guidelines.md (Bölüm 5)",
+  "disclaimer": "Bu sayfadaki tüm ürünler kurgusal eğitim konseptleridir. Gerçek bir formülasyonları, içerik listeleri, klinik test sonuçları, sertifikaları, SPF değerleri, fiyatları veya müşteri yorumları yoktur ve uydurulmayacaktır. Tıbbi veya tedavi edici iddia yapılmaz. Ürünler satışta değildir.",
+  "approach": "VELORA koleksiyonu “az ama özenli” ilkesiyle kurgulanmıştır: temizleme, serum, nemlendirme ve koruma adımlarını kapsayan dört ürünlük, sade bir günlük ritüel.",
+  "ritualFlow": [
+    { "step": 1, "product": "Pure Balance", "role": "Temizleme" },
+    { "step": 2, "product": "Dew Essence", "role": "Serum" },
+    { "step": 3, "product": "Soft Ritual", "role": "Nemlendirme" },
+    { "step": 4, "product": "Daily Veil", "role": "Gün içi koruma konsepti" }
+  ],
+  "ritualNote": "Kullanım sırası yalnızca iletişim kurgusudur; gerçek kullanım talimatı değildir.",
+  "products": [
+    {
+      "id": "dew-essence",
+      "number": "01",
+      "name": "Dew Essence",
+      "category": "Nemlendirici yüz serumu konsepti",
+      "role": "Ritüelin “ışıltılı, ferah” adımı",
+      "sensory": "Hafif, ferah, serinletici his teması",
+      "accentName": "Sage",
+      "accentHex": "#8C9680",
+      "textOn": "dark",
+      "form": "Kompakt damlalıklı şişe",
+      "bodyAndCap": "Buzlu mat Ivory gövde; mat Sage kapak; ince Sage bant",
+      "angle": "Sabahın ilk anına ferah bir dokunuş.",
+      "sampleMessage": "Sakin bir başlangıç, hafif bir his.",
+      "ingredient": "Tanımlanmadı — uydurulmayacak",
+      "claim": "Etkinlik iddiası yok"
+    },
+    {
+      "id": "soft-ritual",
+      "number": "02",
+      "name": "Soft Ritual",
+      "category": "Günlük nemlendirici konsepti",
+      "role": "Günlük ritüelin “konforlu, yumuşak” adımı",
+      "sensory": "Yumuşak, konforlu, sarmalayan his teması",
+      "accentName": "Sand",
+      "accentHex": "#D8C8B5",
+      "textOn": "dark",
+      "form": "Geniş, alçak kavanoz",
+      "bodyAndCap": "Buzlu mat Ivory gövde; mat Sand kapak; ince Sand bant",
+      "angle": "Günün temposunu yavaşlatan küçük ritüel.",
+      "sampleMessage": "Her gün, kendinize ayrılmış bir an.",
+      "ingredient": "Tanımlanmadı — uydurulmayacak",
+      "claim": "Etkinlik iddiası yok"
+    },
+    {
+      "id": "pure-balance",
+      "number": "03",
+      "name": "Pure Balance",
+      "category": "Yüz temizleyici konsepti",
+      "role": "Ritüelin “temiz bir başlangıç” adımı",
+      "sensory": "Sade, temiz, dengeli his teması",
+      "accentName": "Olive",
+      "accentHex": "#454D3D",
+      "textOn": "light",
+      "form": "Uzun ve ince pompalı şişe",
+      "bodyAndCap": "Buzlu mat Ivory gövde; mat Olive pompa/kapak; ince Olive bant",
+      "angle": "Sadelikle başlayan rutin.",
+      "sampleMessage": "Temiz bir sayfa, sade bir başlangıç.",
+      "ingredient": "Tanımlanmadı — uydurulmayacak",
+      "claim": "Etkinlik iddiası yok"
+    },
+    {
+      "id": "daily-veil",
+      "number": "04",
+      "name": "Daily Veil",
+      "category": "Güneş koruma ürünü konsepti",
+      "role": "Günlük rutinin “koruyucu” adımı (iletişim düzeyinde)",
+      "sensory": "Hafif, görünmez bir perde hissi teması",
+      "accentName": "Charcoal (Ivory ile birlikte)",
+      "accentHex": "#252823",
+      "textOn": "light",
+      "form": "İnce, sıkılabilir tüp (kapağı üzerinde durur)",
+      "bodyAndCap": "Mat Ivory gövde; Charcoal kapak ve ince Charcoal bant",
+      "angle": "Günlük ritüelin koruyucu hissini anlatan bir konsept.",
+      "sampleMessage": "Henüz bir ürün değil; bir konsept.",
+      "ingredient": "Tanımlanmadı — uydurulmayacak",
+      "claim": "SPF değeri, koruma oranı, UVA/UVB iddiası yok",
+      "extraNote": "Güneş koruma ürünleri düzenlenmiş bir kategoridir. Bu kurgusal konsept için hiçbir koruma oranı, SPF değeri, test veya güvenlik iddiası yapılmaz. “Güneşten tam koruma”, “yanmayı önler” gibi ifadeler kullanılmaz."
+    }
+  ],
+  "common": [
+    { "label": "Ambalaj yönü", "value": "Mat yüzey, sade tipografi, Ivory/Sand zemin, Olive/Charcoal metin" },
+    { "label": "Tasarım dili", "value": "Minimalist, tutarlı etiket sistemi, bol boşluk" },
+    { "label": "Ürün adlandırma", "value": "İngilizce, uluslararası, kısa ve ritüel odaklı" },
+    { "label": "Hacim, içerik ve kullanım bilgisi", "value": "Tanımlanmadı — uydurulmaz" },
+    { "label": "Fiyat", "value": "Belirlenmedi — uydurulmayacak" },
+    { "label": "Satış kanalı", "value": "Yok (kurgusal)" }
+  ],
+  "prohibitedPhrases": [
+    { "phrase": "“Klinik olarak kanıtlanmış”", "reason": "Uydurma klinik iddia" },
+    { "phrase": "“Dermatolog onaylı”", "reason": "Uydurma onay" },
+    { "phrase": "“%X nem artışı”", "reason": "Uydurma istatistik" },
+    { "phrase": "“SPF 50” (veya herhangi bir değer)", "reason": "Uydurma teknik değer" },
+    { "phrase": "“Akneyi tedavi eder”", "reason": "Tıbbi iddia" },
+    { "phrase": "“Binlerce mutlu müşteri” / yorum alıntıları", "reason": "Uydurma referans" },
+    { "phrase": "“Hyaluronik asit içerir” vb.", "reason": "Uydurma içerik/formül" }
+  ],
+  "pendingTasks": [
+    { "text": "Ambalaj tasarım yönü yazıldı; ambalaj görünümü yapay zekâ ürün görsellerinde üretildi (bağımsız tasarım dosyası yok)", "done": true },
+    { "text": "Ürün adlarının marka adı/ticari marka çakışma ön kontrolü (Araştırma Bekliyor)", "done": false },
+    { "text": "Ürün başına içerik sütunu eşleştirmesi (ayrıntılı eşleştirme bekliyor)", "done": false }
+  ]
+}

@@ -1,0 +1,29 @@
+# Bağımlılıklar ve derleme çıktıları
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.vite/
+*.tsbuildinfo
+
+# İşletim sistemi ve editör dosyaları
+.DS_Store
+**/.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+
+# Gizli bilgiler ve yerel yapılandırma (şu an projede yok; gelecekte yanlışlıkla eklenmesin)
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# Günlükler ve geçici dosyalar
+*.log
+npm-debug.log*
+*.tmp
+*~

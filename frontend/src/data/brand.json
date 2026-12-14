@@ -1,0 +1,277 @@
+{
+  "source": "brand-identity/brand-brief.md · color-palette.md · visual-guidelines.md · strategy/brand-voice-guide.md",
+  "name": "VELORA",
+  "slogan": "Güzellik, sadelikte saklı.",
+  "sloganEn": "Beauty in Simplicity",
+  "positioning": "Sakin Lüks Cilt Bakımı",
+  "disclosure": "VELORA, eğitim amaçlı kurgusal bir markadır. Ürünler yalnızca konsepttir.",
+  "statusNote": "Vizyon, misyon, öz ve marka vaadi stratejik varsayım/taslak niteliğindedir; doğrulanmış pazar araştırması içermez.",
+  "identity": [
+    { "label": "Sektör", "value": "Premium cilt bakımı ve kozmetik" },
+    { "label": "Kimlik", "value": "Uluslararası, premium, minimalist" },
+    { "label": "Konumlandırma", "value": "Sakin Lüks Cilt Bakımı" },
+    { "label": "Birincil slogan", "value": "Güzellik, sadelikte saklı." },
+    { "label": "İngilizce eşdeğer (ikincil)", "value": "Beauty in Simplicity" },
+    { "label": "Proje dili", "value": "Türkçe (promptlar İngilizce)" },
+    { "label": "Marka statüsü", "value": "Kurgusal / eğitim amaçlı" }
+  ],
+  "vision": "Cilt bakımını karmaşadan arındırarak sakin, bilinçli ve zarif bir günlük ritüele dönüştüren uluslararası bir marka olmak.",
+  "mission": "Az ama özenle tasarlanmış ürün deneyimiyle kullanıcıya sadelik, şeffaflık ve kalite sunmak.",
+  "essence": "Sadeliğin içindeki zarafet.",
+  "promise": "Gün içinde kendinize ayırdığınız sakin bir an. (Ürün etkinliğine dair ölçülebilir vaat içermez.)",
+  "personality": [
+    { "name": "Zarif", "meaning": "Ölçülü, rafine, abartısız", "avoid": "Gösterişli lüks dili" },
+    { "name": "Minimalist", "meaning": "Az öğe, bol boşluk, net mesaj", "avoid": "Soğuk, steril görünüm" },
+    { "name": "Modern", "meaning": "Güncel, uluslararası estetik", "avoid": "Trend bağımlılığı" },
+    { "name": "Sakin", "meaning": "Yavaş tempo, huzur veren ton", "avoid": "Sıkıcı veya pasif iletişim" },
+    { "name": "Güvenilir", "meaning": "Açık, tutarlı, dürüst", "avoid": "Kanıtsız bilimsel iddia" },
+    { "name": "Premium", "meaning": "Özenli detay, kaliteli his", "avoid": "Ulaşılmaz/elitist ton" }
+  ],
+  "values": [
+    { "name": "Sadelik", "text": "Gereksizi çıkarmak; net ürün, net mesaj, net tasarım." },
+    { "name": "Şeffaflık", "text": "Dürüst iletişim; olmayan bir iddiayı asla öne sürmemek." },
+    { "name": "Özen", "text": "Detaya, kullanıcıya ve deneyime gösterilen dikkat." },
+    { "name": "Kalite", "text": "Ambalajdan metne kadar tutarlı, yüksek standart." }
+  ],
+  "palette": [
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "hex": "#F5F0E8",
+      "role": "Ana arka plan",
+      "character": "Sıcak, temiz, ferah",
+      "ratio": "~%50–60",
+      "usage": "Web, baskı ve sosyal medya görsellerinde ana zemin. Bol negatif alan yaratır; markanın nefes alan hissinin temelidir.",
+      "textOn": "dark"
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "hex": "#D8C8B5",
+      "role": "İkincil zemin / yüzey",
+      "character": "Yumuşak, doğal, sıcak",
+      "ratio": "~%15–20",
+      "usage": "Kartlar, ambalaj yüzeyleri, ikincil bölümler, ayraçlar. Ivory ile yumuşak geçiş sağlar.",
+      "textOn": "dark"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "hex": "#8C9680",
+      "role": "Destekleyici vurgu",
+      "character": "Sakin, doğa temalı, dengeli",
+      "ratio": "~%10–15",
+      "usage": "İkon, ince çizgi, etiket, vurgulu detay, ürün ailesi ayırt edici öğeleri. Küçük metin için kontrast test edilmelidir.",
+      "textOn": "dark"
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "hex": "#454D3D",
+      "role": "Güçlü vurgu / başlık",
+      "character": "Derin, güvenilir, premium",
+      "ratio": "~%5–10",
+      "usage": "Başlıklar, butonlar, logo varyantı, ambalaj tipografisi.",
+      "textOn": "light"
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "hex": "#252823",
+      "role": "Ana metin / kontrast",
+      "character": "Ciddi, net, zarif",
+      "ratio": "~%5–10",
+      "usage": "Gövde metni, logo ana versiyonu, koyu zemin varyantları.",
+      "textOn": "light"
+    }
+  ],
+  "paletteCombos": [
+    { "use": "Ana görsel / sosyal medya", "background": "Ivory", "foreground": "Charcoal metin, Olive başlık" },
+    { "use": "Yumuşak kart", "background": "Sand", "foreground": "Charcoal metin" },
+    { "use": "Vurgu bandı", "background": "Sage", "foreground": "Ivory metin (kontrast test edilecek)" },
+    { "use": "Koyu / premium varyant", "background": "Olive veya Charcoal", "foreground": "Ivory metin" },
+    { "use": "Minimal logo varyantı", "background": "Ivory", "foreground": "Olive veya Charcoal logo" }
+  ],
+  "paletteAvoid": [
+    "Parlak, doygun veya neon renklerin palete eklenmesi.",
+    "Sage ile Sand üzerinde küçük metin kullanımı (okunabilirlik riski).",
+    "Gradyan ve parlak metalik efektlerin aşırı kullanımı; minimalist kimliği bozar.",
+    "Mevcut bir markanın imza renk kombinasyonunu birebir taklit eden düzenler."
+  ],
+  "contrastNote": "Belgede (color-palette.md) kontrast oranları “test bekliyor” olarak işaretlidir ve araçla doğrulanmamıştır. Aşağıdaki değerler bu arayüzde WCAG 2.x göreli parlaklık formülüyle canlı hesaplanır; bağımsız bir kontrast aracıyla çapraz doğrulama hâlâ bekliyor.",
+  "contrastPairs": [
+    { "foreground": "charcoal", "background": "ivory", "note": "Gövde metni" },
+    { "foreground": "olive", "background": "ivory", "note": "Başlık / bağlantı" },
+    { "foreground": "ivory", "background": "olive", "note": "Koyu bölüm metni" },
+    { "foreground": "ivory", "background": "charcoal", "note": "Koyu bölüm metni" },
+    { "foreground": "charcoal", "background": "sand", "note": "Sand yüzey üzerinde metin" },
+    { "foreground": "olive", "background": "sand", "note": "Sand yüzey üzerinde başlık" },
+    { "foreground": "charcoal", "background": "sage", "note": "Sage zemin üzerinde metin" },
+    { "foreground": "ivory", "background": "sage", "note": "Belgede “test bekliyor” olan çift" },
+    { "foreground": "sage", "background": "ivory", "note": "Sage metin — yalnızca çizgi/dekor için" },
+    { "foreground": "sage", "background": "sand", "note": "Sage / Sand — küçük metinde kaçınılır" },
+    { "foreground": "sage", "background": "charcoal", "note": "Sage vurgu — koyu zeminde" }
+  ],
+  "typographyInterface": [
+    { "role": "Başlık / görüntü", "family": "Cormorant Garamond", "note": "İnce ve hafif ağırlıklar, iri boyut" },
+    { "role": "Gövde / arayüz", "family": "Manrope", "note": "Okunabilirlik, etiketler, tablolar" }
+  ],
+  "typographyBrand": [
+    { "role": "Logo / kelime işareti", "direction": "İnce, yüksek kontrastlı serif; büyük harf; geniş harf aralığı", "candidates": "Cormorant Garamond ailesi" },
+    { "role": "Başlıklar", "direction": "Logo ile uyumlu ince serif veya hafif geometrik sans", "candidates": "Cormorant Garamond veya Jost" },
+    { "role": "Gövde metni", "direction": "Yüksek okunabilirlikli, sade sans", "candidates": "Jost veya Inter" },
+    { "role": "Ürün adları", "direction": "Küçük büyük harf (small caps), geniş aralık", "candidates": "Gövde sans, yüksek harf aralığı" }
+  ],
+  "typographyRules": [
+    "En fazla iki font ailesi.",
+    "Başlıkta ince ağırlık, gövdede normal ağırlık.",
+    "Metin Charcoal veya Olive; Ivory zeminde kullanılır.",
+    "Türkçe karakterlerin (ç, ğ, ı, İ, ö, ş, ü) font tarafından desteklendiği test edilmelidir."
+  ],
+  "typographyLicenseNote": "Yazı tipi lisansları bu geliştirme oturumunda doğrulanamadı. Bu nedenle yazı tipi dosyaları pakete dahil edilmedi; arayüz yedek yazı tipleriyle (Georgia / sistem sans-serif) çalışır. Marka belgesi gövde fontu adayları olarak Jost ve Inter'i listeler; arayüz için onaylı yön Manrope'tur. Bu fark proje sahibinin kararını bekliyor.",
+  "logoDirection": [
+    { "label": "Ana işaret", "value": "Kelime işareti (wordmark): VELORA" },
+    { "label": "Karakter", "value": "İnce serif, büyük harf, geniş aralık" },
+    { "label": "Ayırt edici detay (öneri)", "value": "Harflerin altından ve biraz ötesinden geçen çok ince yatay çizgi (“veil” — perde çağrışımı)" },
+    { "label": "İkincil işaret (opsiyonel)", "value": "Farklı uzunlukta iki ince çizgiden oluşan asimetrik, soyut “V” monogramı" },
+    { "label": "Renk varyantları", "value": "Charcoal / Ivory zeminde; Olive / Ivory zeminde; Ivory / Olive veya Charcoal zeminde" },
+    { "label": "Koruma alanı", "value": "Logo yüksekliğinin en az yarısı kadar boşluk" },
+    { "label": "Yasaklar", "value": "Parlak efekt, gölge, gradyan, 3B logo, rakip ambalaj/logo çağrışımı yapan çözümler" }
+  ],
+  "logoOriginality": [
+    "Mevcut markaların logosuna, harf yapısına veya ayırt edici çözümlerine benzememelidir.",
+    "Nihai logo, yayına hazır sayılmadan önce görsel benzerlik açısından elle incelenmelidir.",
+    "Yapay zekâ ile üretilen logo keşif amaçlıdır; nihai logo vektörel tasarım aracında düzenlenmeli ve metin hatalarından arındırılmalıdır."
+  ],
+  "logoStatus": "İki raster PNG logo dosyası vardır (assets/logo/: zeminli ve şeffaf zeminli sürüm, 1536×1024); logo ayrıca ürün ve kampanya görsellerinin içinde görünür. Yapraklı V simgesi, daire yayı, VELORA yazısı ve SKINCARE alt yazısı önerilen nihai kimliktir ve kullanıcı onayı bekler (bkz. brand-identity/design-revision-log.md). Vektör dosya, koruma alanı ve tek renkli/ters varyantlar yoktur. Logoyu üreten araç bildirilmemiştir. İlk karar ve prompt (P-005) tarihçe olarak korunur.",
+  "visualPrinciples": [
+    { "name": "Boşluk bir tasarım öğesidir", "text": "Bol negatif alan; nefes alan kompozisyon." },
+    { "name": "Az öğe, net hiyerarşi", "text": "Bir odak noktası, sınırlı detay." },
+    { "name": "Doğal ve yumuşak ışık", "text": "Sert flaş ve yoğun kontrast yok." },
+    { "name": "Mat ve dokulu yüzeyler", "text": "Parlak/metalik efektten kaçınma." },
+    { "name": "Sıcak minimalizm", "text": "Steril veya klinik değil; sıcak tonlar." },
+    { "name": "Özgünlük", "text": "Mevcut markaların imza unsurları taklit edilmez." }
+  ],
+  "packagingCommon": [
+    { "label": "Malzeme görünümü", "value": "Mat, buzlu (frosted) ve yumuşak dokunuşlu yüzeyler; sıcak kırık beyaz (Ivory) gövde" },
+    { "label": "Kapak / başlık", "value": "Mat, seramik hissi veren kapaklar; ürüne özgü vurgu rengi" },
+    { "label": "Etiket", "value": "Sade; üstte kelime işareti, altta küçük harf aralıklı ürün adı; ince vurgu bandı" },
+    { "label": "Kutu", "value": "Kaplamasız, dokulu Ivory kâğıt; Charcoal metin; ince vurgu bandı" },
+    { "label": "Yasak", "value": "Kehribar cam, eczane (apothecary) görünümü, klinik laboratuvar etiketi, folyo/metalik baskı, gradyan, parlak yüzey, şeffaf klinik görünüm" },
+    { "label": "Etiket metni", "value": "Yapay zekâ ile okunabilir metin üretilmez; metin tasarım aracında sonradan eklenir. SPF, içerik, klinik ifade ve sertifika etikette yer almaz." }
+  ],
+  "photography": [
+    { "label": "Işık", "value": "Pencereden gelen yumuşak gün ışığı; uzun, yumuşak gölgeler" },
+    { "label": "Kompozisyon", "value": "Merkezde tek odak; geniş negatif alan; sakin simetri veya hafif asimetri" },
+    { "label": "Yüzeyler", "value": "Mat taş, kireç sıvası dokusu, keten, açık ahşap, mat seramik" },
+    { "label": "Aksesuar", "value": "Çok az: kuru dal (abartısız), seramik tabak, keten havlu" },
+    { "label": "Renk", "value": "Palette sadık; doygun/neon renk yok" },
+    { "label": "İnsan", "value": "Tanınabilir yüz yok; gerekirse yalnızca el/silüet, kimliği belirsiz" },
+    { "label": "Atmosfer", "value": "Sakin, ferah, uluslararası, “Sakin Lüks”" },
+    { "label": "Kaçınılacaklar", "value": "Öncesi/sonrası, aşırı retuşlu cilt, klinik/laboratuvar görünümü, kalabalık sahneler, bağ/üzüm/asma görselleri, kehribar cam, okunabilir sahte etiket metinleri" }
+  ],
+  "formats": [
+    { "format": "Instagram feed", "ratio": "4:5", "guide": "Ivory zemin; kenar boşluğu geniş; tek odak" },
+    { "format": "Carousel", "ratio": "4:5", "guide": "Slaytlar arasında tutarlı grid; tek fikir/slayt" },
+    { "format": "Reels", "ratio": "9:16", "guide": "Güvenli alan; ekran metni orta üst/alt güvenli bölgede; en fazla 4–7 kelime" },
+    { "format": "Pinterest", "ratio": "2:3", "guide": "Üstte kısa başlık; altta kelime işareti" },
+    { "format": "Blog kapak", "ratio": "16:9 veya 3:2", "guide": "Geniş boşluk; başlık alanı" }
+  ],
+  "originalityChecklist": [
+    "Kehribar cam/eczane estetiği yok",
+    "Rakiplerin logo, ambalaj, tipografi kombinasyonu veya imza kompozisyonuna benzemiyor",
+    "Bağ, üzüm, asma gibi köken görselleri yok",
+    "Palette sadık",
+    "Metin hatası (VELORA yazımı, bozuk harfler) kontrol edildi",
+    "Gerçek kişi benzerliği yok",
+    "Tersine görsel arama / benzerlik incelemesi yapıldı (üretim sonrası)"
+  ],
+  "voice": {
+    "essence": "VELORA, sessiz özgüvenle konuşur. Bağırmaz, ikna etmeye çalışmaz; net, sıcak ve ölçülü bir dille eşlik eder. Bir ürünün ne yapacağını vaat etmek yerine, nasıl bir an yaratmak istediğini anlatır.",
+    "formula": "Az söyle, doğru söyle, sıcak söyle.",
+    "attributes": [
+      { "name": "Sakin", "meaning": "Acele ve baskı yok", "looksLike": "Kısa cümleler, yavaş tempo, boşluk", "avoid": "Durağan veya ilgisiz ton" },
+      { "name": "Zarif", "meaning": "Rafine, ölçülü", "looksLike": "Seçilmiş sözcükler, sade söz dizimi", "avoid": "Gösterişli ve süslü dil" },
+      { "name": "Net", "meaning": "Anlaşılır, doğrudan", "looksLike": "Tek mesaj, tek cümlede tek fikir", "avoid": "Soyut ve belirsiz ifadeler" },
+      { "name": "Sıcak", "meaning": "Yakın ama saygılı", "looksLike": "“Siz” hitabı, davetkâr ifade", "avoid": "Aşırı samimiyet, laubalilik" },
+      { "name": "Minimalist", "meaning": "Gereksizi çıkaran", "looksLike": "Az sözcük, az vurgu, az sembol", "avoid": "Boş veya yüzeysel metin" },
+      { "name": "Dürüst", "meaning": "Olmayanı söylememek", "looksLike": "Vaat yerine deneyim anlatımı", "avoid": "Abartı, kanıtsız iddia" },
+      { "name": "Agresif olmayan", "meaning": "Baskı ve aciliyet yok", "looksLike": "Davet eden CTA", "avoid": "Ünlem, “kaçırma”, “son fırsat”" }
+    ],
+    "rules": [
+      "Hitap: “Siz” (saygılı ve sıcak). “Sen” kullanılmaz.",
+      "Cümle uzunluğu: çoğunlukla 6–16 kelime; ara sıra çok kısa cümle.",
+      "Ünlem işareti kullanılmaz.",
+      "Gönderi başına en fazla 1 emoji, çoğu zaman 0.",
+      "Vurgu için tamamı büyük harf kullanılmaz (marka adı VELORA hariç).",
+      "En fazla 5 hashtag; sade ve konuyla ilgili.",
+      "VELORA, Dew Essence, Soft Ritual, Pure Balance, Daily Veil orijinal haliyle yazılır.",
+      "Slogan her kullanımda aynı yazımla korunur: “Güzellik, sadelikte saklı.”",
+      "Müşteriye dönük tüm içerik Türkçedir."
+    ],
+    "approved": [
+      { "category": "Duygu ve atmosfer", "words": "sakin, huzur, dinginlik, ferah, yumuşak, hafif, zarif, ölçülü" },
+      { "category": "Ritüel ve zaman", "words": "ritüel, an, küçük bir mola, güne başlangıç, akşamın sessizliği" },
+      { "category": "Sadelik", "words": "sade, az, net, öz, özenli, gereksizden arınmış (estetik anlamda)" },
+      { "category": "Duyusal (deneyimsel)", "words": "doku, ışık, dokunuş, his, ferahlık, yumuşaklık (ürün etkisi iddiası olmadan)" },
+      { "category": "Davet", "words": "keşfedin, kendinize ayırın, deneyimleyin, yavaşlayın, hayal edin" },
+      { "category": "Dürüstlük", "words": "konsept, kurgusal, eğitim amaçlı, açıkça söylemek gerekirse" },
+      { "category": "Tasarım", "words": "mat, ivory, doğal ışık, boşluk, denge, uyum" }
+    ],
+    "prohibited": [
+      { "category": "Kanıtsız sonuç vaadi", "examples": "mucize, kesin sonuç, anında etki, garantili, %100, hemen fark edeceksiniz", "reason": "Doğrulanamaz iddia" },
+      { "category": "Klinik / bilimsel iddia", "examples": "klinik olarak kanıtlanmış, bilimsel olarak test edilmiş, dermatolog onaylı, laboratuvar testli", "reason": "Kurgusal ürün; uydurma kanıt" },
+      { "category": "Tıbbi / tedavi", "examples": "tedavi eder, iyileştirir, onarır, akne çözümü, egzama, hastalık adları", "reason": "Tıbbi iddia" },
+      { "category": "Yaşlanma / kusur odaklı", "examples": "yaşlanmayı durdurur, kırışıklıklara veda, leke yok eder, kusursuz cilt", "reason": "Etkinlik iddiası; utandırıcı dil" },
+      { "category": "Arınma / detoks", "examples": "detoks, toksin atar, derinlemesine arındırır", "reason": "Bilimsel iddia" },
+      { "category": "Güneş koruma", "examples": "tam koruma, yanmayı önler, SPF değerleri, UVA/UVB iddiaları", "reason": "Uydurma teknik ve güvenlik iddiası" },
+      { "category": "İçerik / formül", "examples": "“X içerir”, “Y ile zenginleştirilmiş”, konsantrasyon oranları", "reason": "Formül uydurulmaz" },
+      { "category": "Sertifika / onay", "examples": "sertifikalı, onaylı, ödüllü", "reason": "Uydurma onay" },
+      { "category": "Sosyal kanıt", "examples": "“binlerce kişi tercih ediyor”, müşteri yorumları, “en çok satan”", "reason": "Uydurma referans" },
+      { "category": "Aciliyet / baskı", "examples": "son fırsat, kaçırmayın, hemen alın, stoklar tükeniyor, sınırlı süre", "reason": "Agresif; ürün satışta değil" },
+      { "category": "Satış dili", "examples": "satın alın, sepete ekle, indirim, kampanyalı fiyat", "reason": "Ürün satışa sunulmuyor" },
+      { "category": "Üstünlük / karşılaştırma", "examples": "en iyi, birinci, rakiplerden üstün, devrim niteliğinde", "reason": "Kanıtsız üstünlük" },
+      { "category": "Rakip kötüleme", "examples": "Herhangi bir markanın aşağılanması", "reason": "Etik ve doğruluk" }
+    ],
+    "toneExamples": [
+      { "situation": "Marka tanıtımı", "example": "Güzellik, sadelikte saklı. VELORA, günlük bir ritüeli sakinleştiren bir yaklaşım." },
+      { "situation": "Sabah teması", "example": "Günün ilk ışığında, kendinize küçük bir an." },
+      { "situation": "Akşam teması", "example": "Günü yavaşça kapatın. Az adım, sakin bir tempo." },
+      { "situation": "Ürün konsepti", "example": "Dew Essence, ferah ve hafif bir serum konsepti olarak hayal edildi." },
+      { "situation": "Dürüstlük", "example": "Bu ürün henüz bir konsept. Bunu açıkça söylemek bize göre bir özen biçimi." },
+      { "situation": "Soru ile davet", "example": "Sizin için sakin bir an nasıl görünüyor?" },
+      { "situation": "Teşekkür", "example": "Zaman ayırdığınız için teşekkür ederiz." }
+    ],
+    "ctaApproved": [
+      { "goal": "Takip", "examples": "Sakin ritüeller için takipte kalın." },
+      { "goal": "Kaydetme", "examples": "İlham olarak kaydedin. / Daha sonra okumak için kaydedin." },
+      { "goal": "Yorum", "examples": "Sizin küçük ritüeliniz hangisi? Yorumlarda paylaşın." },
+      { "goal": "Blog", "examples": "Yazının tamamını okuyun. / Rutininizi sadeleştirmek için yazıya göz atın." },
+      { "goal": "Keşif", "examples": "VELORA'yı keşfetmeye devam edin." },
+      { "goal": "Paylaşım", "examples": "Sakin bir an arayan biriyle paylaşın." },
+      { "goal": "Pinterest", "examples": "Panonuza ekleyin." }
+    ],
+    "ctaProhibited": [
+      "Hemen satın alın!",
+      "Sepete ekleyin",
+      "Fırsatı kaçırmayın",
+      "Son birkaç gün!",
+      "Şimdi sipariş verin"
+    ],
+    "channels": [
+      { "channel": "Instagram (feed)", "tone": "En rafine ve görsel odaklı. Başlık/kanca kısa.", "format": "Kanca + 2–3 kısa paragraf + CTA; en fazla ~90 kelime; 3–5 hashtag" },
+      { "channel": "Instagram Reels", "tone": "Daha ritmik, daha az sözcük; altyazı Türkçe", "format": "Ekran metni 4–7 kelime; altyazı kısa, yavaş geçişli" },
+      { "channel": "Pinterest", "tone": "İlham verici, keşfedilebilir, arama dostu", "format": "Açıklama 1–2 cümle; doğal anahtar kelime; aşırı hashtag yok" },
+      { "channel": "Blog", "tone": "En açıklayıcı; hâlâ sakin ve ölçülü", "format": "H1/H2/H3 yapısı, kısa paragraflar, genel bilgilendirme, tıbbi tavsiye yok" }
+    ],
+    "beforeAfter": [
+      { "before": "Cildinize mucize dokunuş! Hemen deneyin, farkı anında görün!", "after": "Gününüze sakin bir dokunuş. Az adım, özenli bir ritüel." },
+      { "before": "Klinik olarak kanıtlanmış serum ile pürüzsüz cilde kavuşun.", "after": "Dew Essence, ferah ve hafif bir serum konsepti olarak hayal edildi." },
+      { "before": "Sınırlı süre! Kaçırmayın, stoklar tükeniyor!", "after": "Acele yok. Kendinize ayıracağınız zamanı siz belirleyin." },
+      { "before": "Kırışıklıklara veda edin, yaşlanmayı durdurun!", "after": "Güzellik, sadelikte saklı." },
+      { "before": "Dermatologların en çok önerdiği güneş koruyucu: Daily Veil!", "after": "Daily Veil, günlük ritüelin koruyucu hissini anlatan bir konsept. Henüz bir ürün değil." },
+      { "before": "Binlerce mutlu müşteri VELORA'yı seçti!", "after": "VELORA, eğitim amaçlı kurgusal bir marka. Henüz bir müşterisi yok; bunu açıkça söylüyoruz." },
+      { "before": "Toksinlerden arının, cildiniz yeniden doğsun!", "after": "Akşamın sessizliğinde, günü yavaşça kapatın." }
+    ]
+  }
+}

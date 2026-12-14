@@ -1,0 +1,1190 @@
+{
+  "source": "strategy/brand-positioning.md · swot-analysis.md · content-pillars.md · channel-strategy.md · customer-personas.md · research/competitor-analysis.md · source-register.md · market-opportunities.md",
+  "positioning": {
+    "statement": "Sadelik, şeffaflık ve özenle, cilt bakımını sakin bir günlük ritüele dönüştürmek isteyen bilinçli ve estetik duyarlılığı yüksek kullanıcılar için; VELORA, minimalist ve uluslararası bir premium cilt bakımı markasıdır. (Kurgusal eğitim projesi.)",
+    "status": "assumption",
+    "frame": [
+      {
+        "label": "Kim için",
+        "value": "Sade, estetik ve bilinçli cilt bakımı arayanlar"
+      },
+      {
+        "label": "Kategori",
+        "value": "Premium cilt bakımı ve kozmetik"
+      },
+      {
+        "label": "Fark",
+        "value": "Sadelik + şeffaf iletişim + Sakin Lüks estetiği"
+      },
+      {
+        "label": "Neden inanılır",
+        "value": "Dürüst iddia politikası, tutarlı marka deneyimi (iletişim düzeyinde)"
+      }
+    ],
+    "pillars": [
+      {
+        "name": "Sade Ritüel",
+        "text": "Az ve anlamlı adım, net koleksiyon",
+        "value": "Sadelik"
+      },
+      {
+        "name": "Dürüst İletişim",
+        "text": "İddia değil, deneyim anlatımı; açık sınırlar",
+        "value": "Şeffaflık"
+      },
+      {
+        "name": "Özenli Deneyim",
+        "text": "Duyusal ve görsel detay kalitesi",
+        "value": "Özen"
+      },
+      {
+        "name": "Tutarlı Kalite",
+        "text": "Ambalajdan metne bütünsel standart",
+        "value": "Kalite"
+      }
+    ],
+    "hypotheses": [
+      "“Sakin Lüks” alanında net ve tutarlı bir duruş sergilemek.",
+      "Şeffaflığı ton düzeyinde uygulamak: abartısız, iddiasız ve açık dil.",
+      "Türkçe ve uluslararası kimliği bir arada sunmak.",
+      "Ritüel anlatısı: ürün özelliği yerine günlük an ve his odağı.",
+      "Dört ürünlük net koleksiyon ile karar yorgunluğunu azaltmak."
+    ],
+    "hierarchy": {
+      "main": "Güzellik, sadelikte saklı.",
+      "supporting": [
+        "Az adım, özenli ritüel.",
+        "Söylediğimiz kadarını söyleriz. (ton ilkesi)",
+        "Her gün için sakin bir an."
+      ],
+      "proofNote": "Klinik veri, sertifika, formül üstünlüğü veya test sonucu kanıt noktası olarak kullanılamaz; çünkü kurgusal ürünlerde bunlar yoktur."
+    },
+    "voicePosition": [
+      {
+        "axis": "Resmi ↔ Samimi",
+        "position": "Dengeli: saygılı ama sıcak"
+      },
+      {
+        "axis": "Ciddi ↔ Eğlenceli",
+        "position": "Ciddiye yakın, sakin ve nazik"
+      },
+      {
+        "axis": "Teknik ↔ Duygusal",
+        "position": "Duyusal ve sade; teknik iddia yok"
+      },
+      {
+        "axis": "Gösterişli ↔ Ölçülü",
+        "position": "Ölçülü"
+      }
+    ],
+    "risks": [
+      {
+        "risk": "Genel “minimalist” söylemi",
+        "text": "Pazarda yaygın olabilir",
+        "mitigation": "Rakip araştırması ile gerçek fark tespiti"
+      },
+      {
+        "risk": "Aşırı vaat",
+        "text": "Premium algısı için abartı eğilimi",
+        "mitigation": "Dürüst iddia politikası"
+      },
+      {
+        "risk": "Soğuk algı",
+        "text": "Minimalizm steril görünebilir",
+        "mitigation": "Sıcak tonlar (Ivory, Sand) ve duyusal dil"
+      },
+      {
+        "risk": "Benzerlik",
+        "text": "Mevcut markalarla estetik yakınlık",
+        "mitigation": "Özgün logo/ambalaj, doğrulanmış karşılaştırma"
+      }
+    ]
+  },
+  "competitorLimits": [
+    "Gözlemler, kullanıcıya göre ChatGPT'nin 14.12.2026'da sekiz resmî marka sayfasını inceleyerek iddia düzeyinde gözden geçirdiği bilgilerdir. Bu projedeki yerel yapay zekâ asistanı sayfaları doğrudan ziyaret etmemiştir.",
+    "Kaynaklar marka sahibine aittir; doğrulamalar marka beyanlarına ilişkindir, ürün etkinliğinin veya bilimsel iddiaların bağımsız doğrulaması değildir.",
+    "Her iddia ayrı değerlendirilmiştir; hepsi doğrulanmış sayılmaz (bkz. durum etiketleri).",
+    "Tam görsel denetim, tipografi analizi, sosyal medya sıklık analizi, bağımsız tüketici araştırması ve demografik doğrulama yapılmamıştır.",
+    "Pazar payı, ciro, etkileşim oranı, fiyat değeri, müşteri yorumu ve sosyal medya istatistiği toplanmamış ve uydurulmamıştır; rakip zayıflığı veya hedef kitle bilgisi uydurulmamıştır.",
+    "“Marka sesi”, “stratejik yorum” ve “olası konumlandırma sınırları” yorumdur; doğrulanmış tüketici algısı veya rakip zayıflığı değildir."
+  ],
+  "competitors": [
+    {
+      "id": "aesop",
+      "name": "Aesop",
+      "observations": [
+        {
+          "id": "AES-01",
+          "text": "1987'de kurulmuştur ve merkezi Melbourne'dedir.",
+          "source": "S01",
+          "status": "corrected",
+          "evidence": "Düzeltme: önceki ifade “1987'de Melbourne'da kurulmuştur” idi."
+        },
+        {
+          "id": "AES-02",
+          "text": "Özenle geliştirilmiş formülasyonları, duyusal deneyimi ve düşünülmüş tasarımı vurgular.",
+          "source": "S01",
+          "status": "verified"
+        },
+        {
+          "id": "AES-03",
+          "text": "İşlevsel kaplar, düşünülmüş tasarım ve yerel çevreye uyarlanan mimari yaklaşımı kullanır.",
+          "source": "S02",
+          "status": "verified"
+        },
+        {
+          "id": "AES-04",
+          "text": "Resmî cilt bakımı sayfasının görsel açıklamaları kehribar rengi şişe ve kavanozları tanımlar.",
+          "source": "S03",
+          "status": "verified",
+          "evidence": "Doğrulama görsel açıklamaları üzerindendir; tam görsel denetim yapılmamıştır."
+        }
+      ],
+      "voice": [
+        "Entelektüel",
+        "Rafine",
+        "Tasarım odaklı",
+        "Duyusal"
+      ],
+      "interpretation": [
+        "Marka, ürünü yalnızca işlev olarak değil, duyusal ve tasarım odaklı bir deneyim olarak sunuyor görünüyor.",
+        "Ambalaj ve mekân tasarımının marka anlatısının parçası olması, tasarımı bir marka varlığı haline getiriyor olabilir.",
+        "Kehribar renkli ambalaj, bu markayla güçlü bir görsel çağrışım kurmuş olabilir."
+      ],
+      "limits": [
+        "Tasarım odaklı premium alan zaten güçlü bir markaya ait görünüyor; bu alana yaklaşan yeni bir markanın benzer görünme riski vardır. Bu, Aesop'un bir zayıflığı değil, VELORA'nın dikkat etmesi gereken bir sınırdır.",
+        "Mimari perakende tasarımı gibi unsurlar, yalnızca dijital içerik ve konsept düzeyinde çalışan bir proje için doğrudan rakip alan değildir."
+      ],
+      "opportunities": [
+        "Ambalaj kodlarından bilinçli uzaklaşma: kehribar cam ve eczane (apothecary) estetiği kullanılmaz; VELORA mat ve açık tonlu (Ivory, Sand, Sage) ambalaj yönünü izler.",
+        "Işık ve sıcaklık: açık, doğal ışıklı ve sakin bir görsel evren; “Sakin Lüks” konumlandırmasını destekler.",
+        "Ritüel odaklı anlatı: mekân ve mimari yerine günlük ritüel anı üzerinden iletişim.",
+        "Türkçe öncelikli uluslararası ses: yerel dilde sakin ve ölçülü anlatım."
+      ],
+      "pending": [
+        "Tam görsel denetim: tipografi, fotoğraf dili, renk sistemi (yapılmadı)",
+        "Ses tonu metin analizi",
+        "Resmî sosyal medya içerik biçimleri ve temaları"
+      ]
+    },
+    {
+      "id": "the-ordinary",
+      "name": "The Ordinary",
+      "observations": [
+        {
+          "id": "ORD-01",
+          "text": "2016'da Brandon Truaxe tarafından kurulmuştur.",
+          "source": "S04",
+          "status": "verified"
+        },
+        {
+          "id": "ORD-02",
+          "text": "Bilim, sadelik, şeffaflık ve erişilebilirliği vurgular.",
+          "source": "S04",
+          "status": "verified"
+        },
+        {
+          "id": "ORD-03",
+          "text": "Aktif içerik temelli ürün adlandırması kullanır; resmî marka hikâyesi bunu açıkça anlatır (örn. “Niacinamide 10% + Zinc 1%”).",
+          "source": "S04 / ürün sayfaları (teyit gerekli)",
+          "status": "verified"
+        },
+        {
+          "id": "ORD-04",
+          "text": "Fiyatlandırma yaklaşımını şeffaflık, erişilebilirlik ve formülasyon maliyetleriyle açıkça ilişkilendirir.",
+          "source": "S05",
+          "status": "verified",
+          "evidence": "Fiyat değeri toplanmamıştır."
+        }
+      ],
+      "voice": [
+        "Doğrudan",
+        "Bilgilendirici",
+        "Teknik",
+        "Şeffaflık odaklı"
+      ],
+      "interpretation": [
+        "Marka, bilgi ve netlik arayan kullanıcıya hitap eden, sade ve erişilebilir bir çerçeve kuruyor görünüyor.",
+        "Ürün adlarının içerik odaklı olması, ürünün ne olduğunu hızlıca anlatan bir işlevsel dil oluşturuyor olabilir.",
+        "Şeffaflık, bu markada hem bilgi hem fiyat düzeyinde somutlaşıyor görünüyor."
+      ],
+      "limits": [
+        "İçerik odaklı adlandırma ve bilim vurgusu, ürün/işlev merkezli bir iletişim çerçevesi oluşturuyor olabilir. Bu çerçevenin duygusal veya ritüel odaklı anlatıya ne ölçüde yer verdiği doğrulanmamıştır.",
+        "“Şeffaflık” değeri bu markada güçlü sahiplenilmiş görünüyor; VELORA'nın aynı değeri aynı biçimde (fiyat/içerik açıklığı) sahiplenmesi hem gerçekçi hem özgün olmaz. VELORA kurgusaldır; fiyat veya formül açıklığı sunamaz."
+      ],
+      "opportunities": [
+        "Şeffaflığı dil dürüstlüğü olarak tanımlamak: abartısız ifade, açık sınırlar ve kurgusal statünün açıkça belirtilmesi. Fiyat veya içerik şeffaflığı iddia edilmez.",
+        "Ritüel odaklı adlandırma ve anlatı: ürün adları işlev/içerik yerine ritüel çağrışımlıdır. Bilim iddiası kurulmaz.",
+        "Duygusal ve duyusal ton: bilgi odaklı bir dil yerine sakin ve ölçülü bir duyusal dil.",
+        "Dikkat: sadelik vurgusunu “yalın ve klinik” görünüme kaydırmamak; sıcak tonlar ve yumuşak ışık kullanmak."
+      ],
+      "pending": [
+        "Görsel kimlik ayrıntıları",
+        "Ses tonu metin analizi",
+        "Sosyal medya içerik stratejisi"
+      ]
+    },
+    {
+      "id": "caudalie",
+      "name": "Caudalie",
+      "observations": [
+        {
+          "id": "CAU-01",
+          "text": "Marka kökenleri Bordeaux'daki Château Smith Haut Lafitte bağlarına bağlanır.",
+          "source": "S06",
+          "status": "verified"
+        },
+        {
+          "id": "CAU-02",
+          "text": "İlk üç ürününü 1995'te çıkarmıştır.",
+          "source": "S06",
+          "status": "verified"
+        },
+        {
+          "id": "CAU-03",
+          "text": "Üzümden elde edilen içerikleri ve doğa odaklı bir köken hikâyesini kullanır.",
+          "source": "S06",
+          "status": "verified"
+        },
+        {
+          "id": "CAU-04",
+          "text": "Araştırma ve duyusal iyi oluş, köken hikâyesi ve spa anlatısıyla desteklenir. “Fransız lüksü” doğrulanmış olgu değil, stratejik yorumdur.",
+          "source": "S06",
+          "status": "partial",
+          "evidence": "Yalnızca araştırma ve duyusal iyi oluş kısmı desteklenir."
+        }
+      ],
+      "voice": [
+        "Anlatı odaklı",
+        "Doğa odaklı",
+        "Duyusal"
+      ],
+      "interpretation": [
+        "Marka, köken hikâyesi (bağ, üzüm) ile doğa temasını merkeze alan, kökleri belirgin bir anlatı kuruyor görünüyor.",
+        "Fransız lüks çağrışımı ile duyusal deneyim, premium algıyı kültürel bir referansa bağlıyor olabilir. Bu, doğrudan doğrulanmış bir olgu değil stratejik yorumdur (CAU-04)."
+      ],
+      "limits": [
+        "Belirli bir köken ve içerik hikâyesine dayanan anlatı, o hikâyenin dışındaki bir eksende (ör. sade ritüel) konumlanan markalara farklılaşma alanı bırakıyor olabilir. Bu doğrulanmamıştır.",
+        "Doğa ve köken anlatısı VELORA için uygun değildir; çünkü VELORA'nın kurgusal ürünlerinde tanımlı bir içerik veya köken yoktur ve uydurulmaz."
+      ],
+      "opportunities": [
+        "Köken ve içerik hikâyesi yerine ritüel ve tasarım hikâyesi: VELORA'nın anlatısı “nereden geldiği” değil, “nasıl bir an yarattığı” üzerine kurulur.",
+        "Doğa çağrışımını ölçülü kullanmak: Sage tonu doğal bir his verir; ancak bağ/üzüm/asma görselleri kullanılmaz.",
+        "Fransız lüks çağrışımından bağımsız, uluslararası ve nötr bir “Sakin Lüks” dili."
+      ],
+      "pending": [
+        "Ambalaj ve görsel kimlik ayrıntıları",
+        "Ses tonu metin analizi",
+        "Sosyal medya içerik stratejisi"
+      ]
+    },
+    {
+      "id": "laneige",
+      "name": "LANEIGE",
+      "observations": [
+        {
+          "id": "LAN-01",
+          "text": "Kore'de cilt bakımı araştırması yürüttüğü iddiası aktarılmıştı; kesin tarihsel dönem doğrulanamadı. “1990'lardan beri” ifadesi olgusal özetlerden çıkarılmıştır.",
+          "source": "S07",
+          "status": "unverified",
+          "evidence": "Ek kanıt çıkmadıkça kamuya dönük olgusal özetlerde kullanılmaz."
+        },
+        {
+          "id": "LAN-02",
+          "text": "Nemlendirme, inovasyon ve gece cilt bakımı öne çıkan temalardır.",
+          "source": "S07, S08",
+          "status": "verified",
+          "evidence": "S07 ve S08 tarafından desteklenir."
+        },
+        {
+          "id": "LAN-03",
+          "text": "Water Bank, Cream Skin ve Lip Sleeping Mask resmî ürün gezinmesinde ve marka iletişiminde belirgindir.",
+          "source": "S07",
+          "status": "verified"
+        },
+        {
+          "id": "LAN-04",
+          "text": "Merak, bilim ve inovasyonu açıkça vurgular.",
+          "source": "S08",
+          "status": "verified"
+        }
+      ],
+      "voice": [
+        "Meraklı",
+        "Keşfedici",
+        "İnovasyon odaklı",
+        "Dinamik"
+      ],
+      "interpretation": [
+        "Marka, tanınan hero ürün adları üzerinden iletişim kuruyor görünüyor.",
+        "Nemlendirme ve gece cilt bakımı gibi işlev temalarını inovasyon ve bilim çerçevesine bağlıyor olabilir.",
+        "Uluslararası hikâyede merak ve bilim vurgusu, keşif odaklı bir marka tonuna işaret ediyor olabilir."
+      ],
+      "limits": [
+        "Ürün odaklı (hero) iletişim, koleksiyonun bütünsel ritüel anlatısından çok tekil ürünler üzerinden ilerliyor olabilir. Bu doğrulanmamıştır.",
+        "Bilim ve inovasyon vurgusu, VELORA için uygun bir alan değildir; çünkü kurgusal ürünler için bilimsel veya klinik iddia kurulamaz."
+      ],
+      "opportunities": [
+        "Koleksiyon bütünlüğü: dört ürünü tek bir günlük ritüel akışı olarak anlatmak (temizleme → serum → nemlendirme → koruma konsepti).",
+        "Bilim yerine sakinlik: inovasyon dili yerine yavaş, ölçülü ve sakin ton.",
+        "Dikkat: Dew Essence ve Soft Ritual için “nemlendirme” yalnızca ürün kategorisi tanımı olarak kullanılır; etkinlik veya bilimsel iddia kurulmaz."
+      ],
+      "pending": [
+        "Görsel kimlik ve ambalaj ayrıntıları",
+        "Ses tonu metin analizi",
+        "Sosyal medya içerik stratejisi",
+        "Kuruluş / araştırma döneminin ek kanıtla doğrulanması (LAN-01)"
+      ]
+    }
+  ],
+  "commonTakeaways": [
+    "Dört markanın her biri güçlü bir anlatı ekseni sahiplenmiş görünüyor: tasarım, bilgi/şeffaflık, köken ve inovasyon.",
+    "VELORA'nın önerilen ekseni “sakin günlük ritüel” ve dürüst iletişimdir. Bu eksenin boş olduğu iddia edilemez; yalnızca bu dört marka için resmî sitelerde öne çıkan ana eksen olmadığı yorumu yapılabilir. Farklılaşma önerileri önerilen konumlandırma kararlarıdır, kanıtlanmış pazar boşluğu değildir.",
+    "Her rakibin imza unsurundan (kehribar ambalaj, içerik odaklı adlandırma, bağ/üzüm hikâyesi, hero ürün adları) bilinçli olarak uzak durulur.",
+    "Gerçek farklılaşma ancak tam görsel, ton ve sosyal medya araştırması ile tüketici araştırması tamamlandığında test edilebilir."
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "brand": "Aesop",
+      "title": "Aesop brand story",
+      "url": "https://www.aesop.com/our-story.html",
+      "type": "Marka sahibi / resmî site",
+      "researchedBy": "ChatGPT (kullanıcı aktardı)",
+      "directlyInspected": false,
+      "status": "verified",
+      "accessedOn": "14.12.2026",
+      "evidence": "AES-01 (düzeltmeyle), AES-02"
+    },
+    {
+      "id": "S02",
+      "brand": "Aesop",
+      "title": "Aesop design philosophy",
+      "url": "https://www.aesop.com/philosophy-on-design.html",
+      "type": "Marka sahibi / resmî site",
+      "researchedBy": "ChatGPT (kullanıcı aktardı)",
+      "directlyInspected": false,
+      "status": "verified",
+      "accessedOn": "14.12.2026",
+      "evidence": "AES-03"
+    },
+    {
+      "id": "S03",
+      "brand": "Aesop",
+      "title": "Aesop skincare",
+      "url": "https://www.aesop.com/skin-care.html",
+      "type": "Marka sahibi / resmî site",
+      "researchedBy": "ChatGPT (kullanıcı aktardı)",
+      "directlyInspected": false,
+      "status": "verified",
+      "accessedOn": "14.12.2026",
+      "evidence": "AES-04 (görsel açıklamaları üzerinden)"
+    },
+    {
+      "id": "S04",
+      "brand": "The Ordinary",
+      "title": "The Ordinary brand philosophy",
+      "url": "https://theordinary.com/en-us/about-us.html",
+      "type": "Marka sahibi / resmî site",
+      "researchedBy": "ChatGPT (kullanıcı aktardı)",
+      "directlyInspected": false,
+      "status": "verified",
+      "accessedOn": "14.12.2026",
+      "evidence": "ORD-01, ORD-02, ORD-03"
+    },
+    {
+      "id": "S05",
+      "brand": "The Ordinary",
+      "title": "The Ordinary price transparency",
+      "url": "https://theordinary.com/en-us/price-transparency-skincare.html",
+      "type": "Marka sahibi / resmî site",
+      "researchedBy": "ChatGPT (kullanıcı aktardı)",
+      "directlyInspected": false,
+      "status": "verified",
+      "accessedOn": "14.12.2026",
+      "evidence": "ORD-04"
+    },
+    {
+      "id": "S06",
+      "brand": "Caudalie",
+      "title": "Caudalie brand story",
+      "url": "https://en.caudalie.com/about-caudalie/our-story",
+      "type": "Marka sahibi / resmî site",
+      "researchedBy": "ChatGPT (kullanıcı aktardı)",
+      "directlyInspected": false,
+      "status": "partial",
+      "accessedOn": "14.12.2026",
+      "evidence": "CAU-01…CAU-03 doğrulandı; CAU-04 kısmen desteklendi"
+    },
+    {
+      "id": "S07",
+      "brand": "LANEIGE",
+      "title": "LANEIGE brand philosophy",
+      "url": "https://us.laneige.com/pages/about-laneige",
+      "type": "Marka sahibi / resmî site",
+      "researchedBy": "ChatGPT (kullanıcı aktardı)",
+      "directlyInspected": false,
+      "status": "partial",
+      "accessedOn": "14.12.2026",
+      "evidence": "LAN-02, LAN-03 doğrulandı; LAN-01 (tarihsel dönem) doğrulanamadı"
+    },
+    {
+      "id": "S08",
+      "brand": "LANEIGE",
+      "title": "LANEIGE international brand story",
+      "url": "https://int.laneige.com/pages/brand-story",
+      "type": "Marka sahibi / resmî site",
+      "researchedBy": "ChatGPT (kullanıcı aktardı)",
+      "directlyInspected": false,
+      "status": "verified",
+      "accessedOn": "14.12.2026",
+      "evidence": "LAN-02, LAN-04"
+    }
+  ],
+  "sourcesNote": "Sekiz resmî kaynak, kullanıcıya göre 14.12.2026'da ChatGPT tarafından incelenmiştir; bu projedeki yerel yapay zekâ asistanı sayfaları doğrudan ziyaret etmemiştir. Durum etiketi iddia düzeyindeki sonucu özetler. Kaynaklar marka sahibine aittir; doğrulamalar marka beyanlarıdır, ürün etkinliğinin bağımsız doğrulaması değildir.",
+  "personaDisclaimer": "Aşağıdaki üç persona kurgusaldır ve stratejik varsayımlara dayanır. Gerçek kişilere, gerçek verilere veya gerçek anketlere dayanmaz; planlama araçlarıdır.",
+  "personas": [
+    {
+      "id": "elif",
+      "name": "Elif",
+      "title": "Sade Rutin Arayan Profesyonel",
+      "age": "31 (kurgusal)",
+      "job": "Kurumsal çalışan (pazarlama/proje yönetimi)",
+      "city": "İstanbul",
+      "lifestyle": "Yoğun tempo, düzenli iş saatleri, hafta sonu dinlenme",
+      "motivations": [
+        "Zamanı verimli kullanmak; hızlı ama özenli bir rutin",
+        "Karmaşık ürün zincirlerinden kurtulmak",
+        "Kendine küçük, sakin bir an yaratmak"
+      ],
+      "needs": [
+        "Anlaşılır, az adımlı bir bakım düzeni",
+        "Net ve dürüst ürün iletişimi",
+        "Şık ama gösterişsiz ambalaj"
+      ],
+      "behavior": [
+        "Karar öncesi birkaç kaynaktan kısa araştırma yapar.",
+        "Marka tutarlılığı ve estetik uyumu önemser.",
+        "Tek seferde çok ürün almak yerine koleksiyonu adım adım denemeyi tercih edebilir."
+      ],
+      "pains": [
+        "Ürün seçeneklerinin fazlalığı ve karar yorgunluğu",
+        "Abartılı reklam vaatlerine güvensizlik",
+        "Rutine ayıracak zamanın kısıtlı olması"
+      ],
+      "channels": [
+        "Instagram (görsel keşif)",
+        "Kısa video içerikleri (Reels)",
+        "Kısa, net e-posta bültenleri (gelecek kapsam)"
+      ],
+      "tone": "Kısa, sakin, net, saygılı.",
+      "opportunity": "Az adım, özenli ritüel."
+    },
+    {
+      "id": "deniz",
+      "name": "Deniz",
+      "title": "Bilinçli Araştırmacı",
+      "age": "27 (kurgusal)",
+      "job": "Yazılım/tasarım alanında çalışan",
+      "city": "İzmir",
+      "lifestyle": "Dijital odaklı, araştırmacı, bilinçli tüketici",
+      "motivations": [
+        "Neye güvendiğini bilmek; şeffaf marka iletişimi",
+        "Bilinçli ve sürdürülebilir tüketim anlayışı",
+        "Satın aldığı ürünün arkasındaki hikâyeyi anlamak"
+      ],
+      "needs": [
+        "Açık, abartısız ve dürüst bilgi",
+        "İddia ile deneyim anlatımı arasındaki farkın net olması",
+        "Karşılaştırma yapabileceği anlaşılır içerik"
+      ],
+      "behavior": [
+        "Satın almadan önce kapsamlı araştırma yapar (blog, arama, karşılaştırma içerikleri).",
+        "Kanıtsız büyük iddialara şüpheyle yaklaşır.",
+        "Şeffaf marka iletişimine değer verir."
+      ],
+      "pains": [
+        "Pazarlama dilindeki belirsiz veya abartılı ifadeler",
+        "Bilgiye ulaşmanın zorluğu",
+        "Marka vaadi ile gerçeklik arasındaki uyumsuzluk"
+      ],
+      "channels": [
+        "Arama motorları ve blog içerikleri (SEO)",
+        "YouTube / uzun biçimli içerik",
+        "Instagram (bilgilendirici gönderiler)"
+      ],
+      "tone": "Dürüst, açıklayıcı, sakin, iddiasız.",
+      "opportunity": "Söylediğimiz kadarını söyleriz.",
+      "note": "Bu mesaj yalnızca ton yönüdür. Marka, kanıtlanabilir olmayan hiçbir iddia kullanmaz."
+    },
+    {
+      "id": "selin",
+      "name": "Selin",
+      "title": "Estetik ve Ritüel Odaklı",
+      "age": "38 (kurgusal)",
+      "job": "Serbest çalışan / kreatif sektör",
+      "city": "Ankara veya yurt dışı bağlantılı şehirli yaşam",
+      "lifestyle": "Estetik, seyahat, ev ve tasarım ilgisi; uluslararası etkilere açık",
+      "motivations": [
+        "Günlük hayata estetik ve huzur katmak",
+        "Cilt bakımını bir ritüel ve öz bakım anı olarak yaşamak",
+        "Kaliteli, uzun süre keyif verecek nesneler seçmek"
+      ],
+      "needs": [
+        "Ambalaj ve doku deneyiminin yüksek estetiği",
+        "Bütünsel marka evreni (görsel, dil, his)",
+        "Premium algısı yaratan detay özeni"
+      ],
+      "behavior": [
+        "Görsel çekicilik ve marka atmosferi kararında önemli rol oynar.",
+        "Hediye amaçlı ve koleksiyon bakışıyla alışveriş yapabilir.",
+        "Bir markaya bağlandığında tutarlı deneyim bekler."
+      ],
+      "pains": [
+        "Ambalaj ve marka kimliği tutarsızlığı",
+        "Aşırı kalabalık ve gürültülü pazarlama estetiği",
+        "“Premium” vaadinin deneyimde karşılık bulamaması"
+      ],
+      "channels": [
+        "Instagram ve Pinterest (görsel ilham)",
+        "Kürasyonlu görsel içerik / moodboard formatı",
+        "Yüksek kaliteli kısa video"
+      ],
+      "tone": "Zarif, ilham verici, duyusal, ölçülü.",
+      "opportunity": "Günün içinde kendinize ayrılmış sakin bir an."
+    }
+  ],
+  "swot": {
+    "strengths": [
+      {
+        "id": "S1",
+        "text": "Net ve tutarlı marka kimliği (kişilik, değerler, renk paleti, slogan)",
+        "basis": "Proje belgeleri",
+        "status": "decision"
+      },
+      {
+        "id": "S2",
+        "text": "Sade, anlaşılır dört ürünlük koleksiyon kurgusu",
+        "basis": "Proje belgeleri",
+        "status": "decision"
+      },
+      {
+        "id": "S3",
+        "text": "Dürüst iletişim ilkesi ve açık iddia sınırları",
+        "basis": "Marka ses tonu rehberi",
+        "status": "decision"
+      },
+      {
+        "id": "S4",
+        "text": "Ayırt edici konumlandırma yönü: Sakin Lüks + ritüel anlatısı",
+        "basis": "Resmî kaynak incelemesi yapıldı (14.12.2026); pazar ve tüketici doğrulaması bekliyor",
+        "status": "hypothesis"
+      },
+      {
+        "id": "S5",
+        "text": "Türkçe öncelikli ve sistematik içerik üretim süreci (dokümantasyonlu)",
+        "basis": "Proje belgeleri",
+        "status": "decision"
+      },
+      {
+        "id": "S6",
+        "text": "Prompt, araç ve yapay zekâ kullanımının şeffaf kaydı",
+        "basis": "AI kullanım kaydı",
+        "status": "decision"
+      },
+      {
+        "id": "S7",
+        "text": "Esnek, düşük maliyetli üretim (kurgusal, dijital)",
+        "basis": "Varsayım",
+        "status": "hypothesis"
+      }
+    ],
+    "weaknesses": [
+      {
+        "id": "W1",
+        "text": "Gerçek ürün, formül, üretim veya satış altyapısı yoktur",
+        "basis": "Kurgusal proje",
+        "status": "decision"
+      },
+      {
+        "id": "W2",
+        "text": "Kanıt noktası (klinik, sertifika, yorum) kurulamaz; güven yalnızca iletişim ve tasarımla kurulur",
+        "basis": "Proje kısıtı",
+        "status": "decision"
+      },
+      {
+        "id": "W3",
+        "text": "Marka bilinirliği ve topluluğu yoktur",
+        "basis": "Kurgusal proje",
+        "status": "decision"
+      },
+      {
+        "id": "W4",
+        "text": "Hedef kitle ve kanal varsayımları doğrulanmamıştır",
+        "basis": "Belgelerde etiketli",
+        "status": "decision"
+      },
+      {
+        "id": "W5",
+        "text": "Rakip bilgileri yalnızca resmî web sitesi metni ve görsel açıklamalarına dayanır; tam görsel denetim, sosyal medya, tüketici ve demografik araştırma yapılmamıştır; yerel asistan kaynakları doğrudan ziyaret etmemiştir",
+        "basis": "Kaynak kaydı",
+        "status": "decision"
+      },
+      {
+        "id": "W6",
+        "text": "Yapay zekâ görsellerinde metin/marka adı hatası ve tutarsızlık riski",
+        "basis": "Üretilen görsellerde marka adı doğru okunuyor (asistan gözlemi); ilk karelerin dışındaki video kareleri incelenmedi",
+        "status": "hypothesis"
+      },
+      {
+        "id": "W7",
+        "text": "Küçük ve tek kişilik üretim kapasitesi (eğitim projesi)",
+        "basis": "Varsayım",
+        "status": "hypothesis"
+      }
+    ],
+    "opportunities": [
+      {
+        "id": "O1",
+        "text": "Ritüel odaklı bütüncül marka anlatısı",
+        "basis": "market-opportunities.md",
+        "status": "hypothesis"
+      },
+      {
+        "id": "O2",
+        "text": "Dil düzeyinde dürüstlük ve iddia disiplini",
+        "basis": "market-opportunities.md",
+        "status": "hypothesis"
+      },
+      {
+        "id": "O3",
+        "text": "Türkçe öncelikli, uluslararası estetikli premium ses",
+        "basis": "market-opportunities.md",
+        "status": "hypothesis"
+      },
+      {
+        "id": "O4",
+        "text": "Net koleksiyonla karar yorgunluğunu azaltma",
+        "basis": "market-opportunities.md",
+        "status": "hypothesis"
+      },
+      {
+        "id": "O5",
+        "text": "Sıcak ve açık tonlu görsel dil",
+        "basis": "market-opportunities.md",
+        "status": "hypothesis"
+      },
+      {
+        "id": "O6",
+        "text": "Blog ve Pinterest ile sakin keşif ekosistemi",
+        "basis": "market-opportunities.md",
+        "status": "hypothesis"
+      }
+    ],
+    "threats": [
+      {
+        "id": "T1",
+        "text": "Kategoride köklü ve güçlü anlatıya sahip markalar bulunur: Aesop (1987'de kurulmuş, merkezi Melbourne; tasarım/duyusal), The Ordinary (2016, Brandon Truaxe; bilim/şeffaflık), Caudalie (ilk üç ürün 1995; köken/doğa), LANEIGE (nemlendirme, inovasyon, gece cilt bakımı; kuruluş dönemi doğrulanmadı)",
+        "basis": "Gözlemler resmî kaynakta ChatGPT teyitli (marka beyanı); tehdit değerlendirmesi ve anlatı eksenleri yorum",
+        "status": "interpretation"
+      },
+      {
+        "id": "T2",
+        "text": "“Minimalist” ve “sade” söylemlerinin kategoride yaygın olabilmesi nedeniyle ayrışma zorluğu",
+        "basis": "Varsayım",
+        "status": "hypothesis"
+      },
+      {
+        "id": "T3",
+        "text": "Mevcut markalara istemeden benzeme riski (ambalaj, ton, görsel)",
+        "basis": "Varsayım",
+        "status": "hypothesis"
+      },
+      {
+        "id": "T4",
+        "text": "Kozmetik iletişiminde iddialara ilişkin hassasyet ve düzenleme beklentileri (Türkiye düzenlemeleri araştırılmadı)",
+        "basis": "Varsayım",
+        "status": "hypothesis"
+      },
+      {
+        "id": "T5",
+        "text": "Yapay zekâ üretimi içeriğe yönelik güven ve özgünlük sorgulamaları",
+        "basis": "Varsayım",
+        "status": "hypothesis"
+      },
+      {
+        "id": "T6",
+        "text": "Yapay zekâ araçlarının lisans ve kullanım koşullarındaki belirsizlik (araç seçilmedi)",
+        "basis": "Varsayım",
+        "status": "hypothesis"
+      },
+      {
+        "id": "T7",
+        "text": "Kurgusal statünün yanlış anlaşılması (gerçek ürün sanılması)",
+        "basis": "Varsayım",
+        "status": "hypothesis"
+      }
+    ]
+  },
+  "swotNote": "SWOT kalemlerinin sıralaması önem derecesini göstermez. Hiçbir kalem pazar verisiyle ölçülmemiştir. Analiz, doğrulama ilerledikçe güncellenmelidir.",
+  "pillars": [
+    {
+      "id": "p1",
+      "number": "01",
+      "name": "Sadeliğin Sanatı",
+      "nameOriginal": "The Art of Simplicity",
+      "share": 30,
+      "value": "Sadelik",
+      "personas": "Deniz, Selin",
+      "purpose": "Sadeliği bir yaşam ve bakım yaklaşımı olarak sahiplenmek; bilgilendirici ve ilham verici içerikle sakin otorite kurmak.",
+      "message": "Az olan, çoğu zaman daha net ve daha özenlidir.",
+      "topics": [
+        "Sade rutin nasıl kurulur",
+        "Az adımın mantığı",
+        "Minimal estetik ve bakım",
+        "“Gereksizi çıkarmak” üzerine kısa notlar"
+      ],
+      "formats": [
+        "Blog yazısı",
+        "Pinterest pinleri",
+        "Tipografik Instagram gönderileri"
+      ],
+      "tone": "Açıklayıcı, sakin, ölçülü",
+      "hook": "Daha az adım, daha net bir düzen.",
+      "kpi": "Kaydetme, okuma süresi, Pinterest kaydı",
+      "limit": "Tıbbi tavsiye ve etkinlik iddiası yok; genel yaşam tarzı bilgisi düzeyi"
+    },
+    {
+      "id": "p2",
+      "number": "02",
+      "name": "Günlük Ritüeliniz",
+      "nameOriginal": "Your Daily Ritual",
+      "share": 30,
+      "value": "Özen",
+      "personas": "Elif, Selin",
+      "purpose": "Cilt bakımını yoğun günün içinde sakin bir mola olarak çerçevelemek; kullanıcıyı kendi ritüelini düşünmeye davet etmek.",
+      "message": "Küçük anlar, büyük bir sakinlik yaratabilir.",
+      "topics": [
+        "Sabah ve akşam anları",
+        "“İki dakikalık mola”",
+        "Işık, doku ve ritim",
+        "Kullanıcı ritüelleri paylaşımı"
+      ],
+      "formats": [
+        "Reels",
+        "Carousel",
+        "Yaşam tarzı görselleri"
+      ],
+      "tone": "Sıcak, davetkâr, duyusal",
+      "hook": "Günün en sessiz iki dakikası sizin olsun.",
+      "kpi": "Yorum, kaydetme, paylaşım, izlenme tamamlama",
+      "limit": "Ürün sonuç vaadi yok; “his” ve “an” anlatımı"
+    },
+    {
+      "id": "p3",
+      "number": "03",
+      "name": "VELORA'yı Keşfedin",
+      "nameOriginal": "Discover VELORA",
+      "share": 25,
+      "value": "Kalite",
+      "personas": "Selin, Deniz",
+      "purpose": "Markayı, koleksiyonu ve ürün konseptlerini sakin ve dürüst bir dille tanıtmak.",
+      "message": "VELORA'nın dünyası: sade, zarif, dürüst.",
+      "topics": [
+        "Marka tanıtımı",
+        "Dört ürün konseptinin tek tek tanıtımı",
+        "Koleksiyonun ritüel akışı",
+        "Renk ve ambalaj yönü"
+      ],
+      "formats": [
+        "Feed gönderisi",
+        "Carousel",
+        "Kısa tanıtım videosu"
+      ],
+      "tone": "Zarif, net, premium",
+      "hook": "Güzellik, sadelikte saklı.",
+      "kpi": "Erişim, profil ziyareti, takip, kaydetme",
+      "limit": "İçerik/formül, SPF, klinik iddia, fiyat ve satış bilgisi yok; kurgusal statü belirtilir"
+    },
+    {
+      "id": "p4",
+      "number": "04",
+      "name": "Güzelliğin Perde Arkası",
+      "nameOriginal": "Behind the Beauty",
+      "share": 15,
+      "value": "Şeffaflık",
+      "personas": "Deniz",
+      "purpose": "Marka kararlarının, tasarım yönünün ve yapay zekâ destekli üretim sürecinin arkasındaki mantığı şeffaf biçimde paylaşmak.",
+      "message": "Nasıl yaptığımızı açıkça anlatırız.",
+      "topics": [
+        "Renk paleti seçimi",
+        "“Neden iddia yerine deneyim anlatıyoruz?”",
+        "Tasarım ilkeleri",
+        "Yapay zekâ ile üretim sürecinin dürüstçe anlatımı",
+        "Kurgusal proje notu"
+      ],
+      "formats": [
+        "Carousel",
+        "Kısa açıklayıcı gönderiler",
+        "Blog notları"
+      ],
+      "tone": "Dürüst, açıklayıcı, ölçülü",
+      "hook": "Söylediğimiz kadarını söyleriz.",
+      "kpi": "Yorum, kaydetme, soru sayısı",
+      "limit": "Yapay zekâ kullanımı gizlenmez; gerçek olmayan “ekip”, “atölye” veya “üretim” hikâyesi uydurulmaz"
+    }
+  ],
+  "pillarNote": "Yüzdeler önerilen planlama dağılımlarıdır; ölçülmüş izleyici tercihlerini veya performans verisini yansıtmaz. Yedi kalemlik takvimde dağılım 2/2/2/1 olarak yerleşir.",
+  "channels": [
+    {
+      "id": "instagram",
+      "name": "Instagram (feed ve carousel)",
+      "role": "Marka vitrini ve topluluk alanı",
+      "funnel": "Farkındalık / ilgi",
+      "persona": "Selin, Elif",
+      "formats": "4:5 tek görsel, carousel (3–5 slayt)",
+      "frequency": "Haftada 3–4 gönderi (önerilen planlama; ölçülmüş değil)",
+      "notes": [
+        "Görsel dil: Ivory zemin, bol boşluk, doğal ışık",
+        "Metin: kanca + 2–3 kısa paragraf + CTA; 3–5 hashtag",
+        "Her görsel için Türkçe alt metin",
+        "Ton: zarif, rafine"
+      ],
+      "metrics": "Erişim, kaydetme, paylaşım, yorum, profil ziyareti"
+    },
+    {
+      "id": "reels",
+      "name": "Instagram Reels",
+      "role": "Ritüel anlatısı ve hareketli estetik",
+      "funnel": "Farkındalık",
+      "persona": "Elif, Selin",
+      "formats": "9:16 dikey, 15–20 sn",
+      "frequency": "Haftada 1 (önerilen)",
+      "notes": [
+        "Yavaş çekimli ritüel anları; Türkçe altyazı; sakin seslendirme",
+        "Ekran metni 4–7 kelime, ölçülü",
+        "Gerçek kişi yüzü veya taklit yok; hızlı kesme yok"
+      ],
+      "metrics": "İzlenme, izlenme tamamlama, kaydetme, paylaşım"
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "role": "Sakin ilham panoları, arama ile keşif",
+      "funnel": "Farkındalık / ilgi",
+      "persona": "Selin",
+      "formats": "2:3 dikey pin",
+      "frequency": "Haftada 2–3 pin (önerilen)",
+      "notes": [
+        "Pano fikirleri: “Sade Sabah Ritüelleri”, “Sakin Lüks Estetiği”, “Minimal Banyo Köşesi”",
+        "Açıklama 1–2 cümle; doğal Türkçe anahtar ifadeler; hashtag yığını yok",
+        "Blog yazısına yönlendirme (yayın sonrası)"
+      ],
+      "metrics": "Pin kaydı, bağlantı tıklaması, izlenim"
+    },
+    {
+      "id": "blog",
+      "name": "Blog (SEO)",
+      "role": "Bilgilendirme ve arama trafiği",
+      "funnel": "İlgi / değerlendirme",
+      "persona": "Deniz",
+      "formats": "700–900 kelimelik SEO yazıları",
+      "frequency": "Ayda 1–2 yazı (önerilen)",
+      "notes": [
+        "H1/H2/H3, kısa paragraflar, doğal anahtar kelime yerleşimi",
+        "Tıbbi tavsiye ve etkinlik iddiası yok",
+        "Araştırma yapılana kadar arama hacmi iddia edilmez"
+      ],
+      "metrics": "Oturum, okuma süresi, kaydırma derinliği, arama görünürlüğü"
+    }
+  ],
+  "channelNote": "Kanal performansı, kitle davranışı veya etkileşim verisi ölçülmemiştir; tüm rol ve sıklık önerileri stratejik varsayımdır. Sayısal hedef belirlenmemiştir; çünkü referans (baz) veri yoktur. Kapsam dışı: TikTok, YouTube, e-posta, reklam.",
+  "opportunities": [
+    {
+      "id": "F1",
+      "name": "Ritüel odaklı bütüncül anlatı",
+      "hypothesis": "Dört ürünü tek bir günlük ritüel olarak anlatmak, tekil ürün odaklı iletişimden farklı bir alan açabilir.",
+      "basis": "LAN-03 (Water Bank, Cream Skin, Lip Sleeping Mask resmî gezinmede belirgin — doğrulandı) ve ORD-03 (aktif içerik temelli adlandırma — doğrulandı) yalnızca bir karşıtlık yorumu için dayanaktır; rakiplerin ritüel anlatısına ne kadar yer verdiği doğrulanmamıştır.",
+      "application": "İçerik sütunu “Günlük Ritüeliniz”; koleksiyonu akış olarak sunan içerikler.",
+      "validation": "Rakiplerin resmî içeriklerinin nitel incelemesi; hedef kitle görüşmesi.",
+      "priority": "Yüksek",
+      "status": "hypothesis"
+    },
+    {
+      "id": "F2",
+      "name": "Dil düzeyinde dürüstlük (iddia disiplini)",
+      "hypothesis": "“Şeffaflık”ı fiyat/içerik açıklığı yerine ölçülü ve iddiasız dil olarak uygulamak, kurgusal bir marka için gerçekçi ve tutarlı bir güven duruşu oluşturabilir.",
+      "basis": "ORD-02, ORD-04 (şeffaflığın fiyat ve formülasyon maliyetleriyle somut biçimi — doğrulandı, marka beyanı). VELORA aynı biçimi uygulayamayacağı için farklı bir tanım gerekir.",
+      "application": "Ses tonu rehberindeki yasak kelime listesi; her içerikte kurgusal statü bildirimi.",
+      "validation": "Hedef kitle algı testi; ton analizi.",
+      "priority": "Yüksek",
+      "status": "hypothesis"
+    },
+    {
+      "id": "F3",
+      "name": "Türkçe öncelikli, uluslararası estetikli premium ses",
+      "hypothesis": "Türkçe dilinde sakin, ölçülü ve premium bir ton, uluslararası estetikle birleştiğinde ayırt edici olabilir.",
+      "basis": "Yok. Tamamen stratejik varsayım.",
+      "application": "Türkçe-öncelikli içerik; İngilizce ürün adlarının korunması.",
+      "validation": "Türkiye pazarında resmî marka iletişimlerinin incelenmesi; hedef kitle görüşmesi.",
+      "priority": "Orta",
+      "status": "hypothesis"
+    },
+    {
+      "id": "F4",
+      "name": "Net koleksiyon ile karar yorgunluğunu azaltma",
+      "hypothesis": "Dört ürünlük net bir koleksiyon, “ne seçeceğim” kaygısı yaşayan kullanıcıya sade bir yol sunabilir.",
+      "basis": "Persona 1 (Elif) ağrı noktası — varsayım.",
+      "application": "Koleksiyonu 4 adımlı ritüel olarak anlatmak.",
+      "validation": "Anket veya görüşme.",
+      "priority": "Orta",
+      "status": "hypothesis"
+    },
+    {
+      "id": "F5",
+      "name": "Sıcak ve açık tonlu görsel dil",
+      "hypothesis": "Ivory–Sand–Sage paleti ve mat ambalaj yönü, kehribar/eczane estetiğinden ve klinik görünümden ayrışan bir “sakin lüks” görünüm yaratabilir.",
+      "basis": "AES-04 (kehribar şişe ve kavanozlar — resmî görsel açıklamaları üzerinden doğrulandı). Diğer markaların görsel dili incelenmedi; tam görsel denetim yapılmadı.",
+      "application": "Görsel yönergeler.",
+      "validation": "Rakiplerin resmî görsellerinin nitel incelenmesi (kopyalama yapmadan, yalnızca notla).",
+      "priority": "Orta",
+      "status": "hypothesis"
+    },
+    {
+      "id": "F6",
+      "name": "Blog ve Pinterest ile sakin keşif ekosistemi",
+      "hypothesis": "SEO blog ve Pinterest pinleri, “sade rutin” arayan kullanıcıyı sakin bir keşif yoluyla markaya taşıyabilir.",
+      "basis": "Yok. Kanal etkinliği doğrulanmamıştır.",
+      "application": "Kanal stratejisi.",
+      "validation": "Anahtar kelime araştırması; kanal verisi (gerçek yayından sonra).",
+      "priority": "Orta",
+      "status": "hypothesis"
+    },
+    {
+      "id": "F7",
+      "name": "“Sakin Lüks” kavramını Türkçede sahiplenmek",
+      "hypothesis": "“Sakin Lüks” ifadesi kategoride ayırt edici bir konumlandırma etiketi olabilir.",
+      "basis": "Yok. Terimin kategorideki kullanımı araştırılmadı.",
+      "application": "Konumlandırma etiketi.",
+      "validation": "Terim kullanımı ve çağrışımı araştırması.",
+      "priority": "Düşük–Orta",
+      "status": "hypothesis"
+    }
+  ],
+  "opportunitiesNote": "Bu belgedeki hiçbir fırsat “kanıtlanmış boşluk” değildir. Pazar büyüklüğü, talep, arama hacmi veya tüketici tercihi verisi toplanmamıştır. Öncelikler projenin eğitimsel hedeflerine uyuma göre önerilmiştir.",
+  "summary": {
+    "source": "strategy/brand-strategy-summary.md",
+    "status": "Mevcut proje belgelerinden derlenmiş özet taslaktır. Yeni araştırma, anket, sayı veya kaynak içermez. İnsan onayı bekliyor; onaylanmış sayılmaz.",
+    "brand": [
+      {
+        "label": "Marka",
+        "value": "VELORA — premium cilt bakımı (kurgusal)"
+      },
+      {
+        "label": "Konumlandırma",
+        "value": "Sakin Lüks Cilt Bakımı"
+      },
+      {
+        "label": "Slogan",
+        "value": "Güzellik, sadelikte saklı. (ikincil: Beauty in Simplicity)"
+      },
+      {
+        "label": "Kişilik",
+        "value": "Zarif · Minimalist · Modern · Sakin · Güvenilir · Premium"
+      },
+      {
+        "label": "Değerler",
+        "value": "Sadelik · Şeffaflık · Özen · Kalite"
+      }
+    ],
+    "wwwh": [
+      {
+        "key": "WHY",
+        "question": "Neden var?",
+        "items": [
+          {
+            "label": "Vizyon",
+            "text": "Cilt bakımını karmaşadan arındırıp sakin, bilinçli ve zarif bir günlük ritüele dönüştüren uluslararası bir marka olmak.",
+            "status": "assumption"
+          },
+          {
+            "label": "Misyon",
+            "text": "Az ama özenle tasarlanmış ürün deneyimiyle sadelik, şeffaflık ve kalite sunmak.",
+            "status": "assumption"
+          },
+          {
+            "label": "Marka özü",
+            "text": "Sadeliğin içindeki zarafet."
+          },
+          {
+            "label": "Proje amacı",
+            "text": "Kurgusal bir markanın stratejiden çok biçimli içeriğe uzanan üretim sürecini, yapay zekâ kullanımını şeffaf biçimde kaydederek göstermek. Eğitim çalışmasıdır."
+          }
+        ]
+      },
+      {
+        "key": "WHO",
+        "question": "Kim için, kim anlatıyor?",
+        "items": [
+          {
+            "label": "Hedef kitle",
+            "text": "Sade, estetik ve bilinçli cilt bakımı arayanlar. Üç persona planlama aracıdır, araştırma bulgusu değildir.",
+            "status": "assumption"
+          },
+          {
+            "label": "Elif",
+            "text": "Sade rutin arayan profesyonel; zaman kısıtlı, karar yorgunluğu yaşar.",
+            "status": "assumption"
+          },
+          {
+            "label": "Deniz",
+            "text": "Bilinçli araştırmacı; açık ve dürüst bilgi arar.",
+            "status": "assumption"
+          },
+          {
+            "label": "Selin",
+            "text": "Estetik ve ritüel odaklı; görsel uyum ve ritüel anlatısına yakın.",
+            "status": "assumption"
+          },
+          {
+            "label": "Marka sesi",
+            "text": "Sessiz özgüvenle konuşan, “siz” hitabıyla davetkâr ve dürüst bir ses. Formül: Az söyle, doğru söyle, sıcak söyle."
+          }
+        ]
+      },
+      {
+        "key": "WHAT",
+        "question": "Ne sunuyor, ne söylüyor?",
+        "items": [
+          {
+            "label": "Koleksiyon",
+            "text": "Dew Essence (serum), Soft Ritual (nemlendirici), Pure Balance (temizleyici), Daily Veil (güneş koruma konsepti). Hiçbirinde içerik, formül, SPF, klinik sonuç, sertifika veya yorum iddiası yoktur."
+          },
+          {
+            "label": "Ana mesaj",
+            "text": "Güzellik, sadelikte saklı. Destekleyici mesajlar: Az adım, özenli ritüel · Söylediğimiz kadarını söyleriz · Her gün için sakin bir an."
+          },
+          {
+            "label": "Görsel kimlik",
+            "text": "Önerilen nihai yön: yapraklı V simgesi, daire yayı, VELORA ve SKINCARE yazısı; zeytin yeşili vurgular ve botanik öğeler. İlk kararlardan farkları tasarım revizyon kaydında yazılıdır.",
+            "status": "pending",
+            "statusLabel": "Onay bekliyor"
+          }
+        ]
+      },
+      {
+        "key": "HOW",
+        "question": "Nasıl anlatıyor ve üretiyor?",
+        "items": [
+          {
+            "label": "İçerik sütunları",
+            "text": "Sadeliğin Sanatı %30 · Günlük Ritüeliniz %30 · VELORA'yı Keşfedin %25 · Güzelliğin Perde Arkası %15. Paylar planlama önerisidir.",
+            "status": "assumption"
+          },
+          {
+            "label": "Kanallar",
+            "text": "Instagram (feed, carousel, Reels), Pinterest ve blog.",
+            "status": "assumption"
+          },
+          {
+            "label": "Takvim",
+            "text": "Yedi günlük plan; her gün için konu, kanal ve format tanımlıdır."
+          },
+          {
+            "label": "Üretim",
+            "text": "Metinler RTF ve CO-STAR promptlarıyla yapay zekâ destekli taslak olarak yazıldı; görsel, video ve ses yapay zekâ araçlarıyla üretildi. Araç bilgileri kullanıcı bildirimidir. Her kullanım yapay zekâ kayıtlarında yazılıdır."
+          },
+          {
+            "label": "Kontrol",
+            "text": "Sorumlu yapay zekâ kontrol listesi ve yasaklı ifade listesi var. İnsan incelemesi ve onayı bekliyor; üretilen içerik yayımlanmış sayılmaz.",
+            "status": "pending",
+            "statusLabel": "İnsan onayı bekliyor"
+          }
+        ]
+      }
+    ],
+    "limits": "Klinik sonuç, bilimsel iddia, sertifika, dermatolog önerisi, içerik veya formül bilgisi, SPF değeri, müşteri yorumu, tıbbi iddia, fiyat, pazar verisi ve rakip kötüleme kullanılmaz. Aciliyet ve satış dili yoktur.",
+    "competitorContext": "Aesop, The Ordinary, Caudalie ve LANEIGE için 16 iddia, kullanıcıya göre ChatGPT tarafından 14.12.2026'da sekiz resmî marka sayfasında tek tek değerlendirilmiştir: 13 doğrulandı, 1 düzeltmeyle doğrulandı, 1 kısmen desteklendi, 1 doğrulanamadı. Yerel asistan sayfaları ziyaret etmemiştir; doğrulamalar marka beyanıdır. VELORA'nın farkları önerilen konumlandırma kararlarıdır; kanıtlanmış pazar boşluğu değildir.",
+    "openItems": [
+      "Persona, kanal ve payların doğrulanması (şu an varsayım).",
+      "Rakip kaynaklarının isteğe bağlı insan teyidi, LANEIGE tarihsel dönemi için ek kanıt; tam görsel, ton, sosyal medya ve tüketici araştırması (yapılmadı).",
+      "Tasarım revizyonu kararlarının onayı.",
+      "İnsan incelemesi ve onayı (bu özet dahil)."
+    ]
+  },
+  "voiceOnePager": {
+    "source": "strategy/brand-voice-one-pager.md",
+    "status": "Tam ses rehberinden derlenmiş özet taslaktır. Yeni kural eklenmemiştir. İnsan onayı bekliyor.",
+    "essence": "VELORA sessiz özgüvenle konuşur: bağırmaz, ikna etmeye çalışmaz; ne vaat edeceğini değil, nasıl bir an yaratmak istediğini anlatır.",
+    "formula": "Az söyle, doğru söyle, sıcak söyle.",
+    "traits": [
+      "Sakin",
+      "Zarif",
+      "Net",
+      "Sıcak",
+      "Minimalist",
+      "Dürüst",
+      "Agresif olmayan"
+    ],
+    "rules": [
+      "Hitap “siz”dir; “sen” kullanılmaz.",
+      "Cümleler çoğunlukla 6–16 kelimedir; ara sıra çok kısa cümle kurulur.",
+      "Ünlem işareti kullanılmaz. Emoji en fazla bir tanedir (çoğu zaman sıfır). Hashtag en fazla beştir.",
+      "Vurgu için büyük harf kullanılmaz (VELORA hariç).",
+      "VELORA, Dew Essence, Soft Ritual, Pure Balance ve Daily Veil aynen yazılır; slogan her yerde aynıdır: “Güzellik, sadelikte saklı.”",
+      "Müşteriye dönük her şey Türkçedir."
+    ],
+    "preferred": "sakin · ritüel · an · sade · özenli · ferah · yumuşak · doku · ışık · keşfedin · kendinize ayırın · konsept · kurgusal",
+    "never": [
+      "Sonuç vaadi: mucize, kesin sonuç, anında etki, garantili",
+      "Klinik, bilimsel veya tıbbi iddia: klinik olarak kanıtlanmış, dermatolog onaylı, tedavi eder",
+      "Yaşlanma veya kusur odaklı dil: kırışıklıklara veda, leke yok eder",
+      "Detoks, SPF veya UV koruma iddiası, içerik ve formül bilgisi",
+      "Sertifika, ödül, müşteri yorumu, “binlerce kişi tercih ediyor”",
+      "Aciliyet ve satış dili: son fırsat, kaçırmayın, satın alın, sepete ekle",
+      "Üstünlük ve rakip kötüleme: en iyi, rakiplerden üstün"
+    ],
+    "ctas": [
+      "Sakin ritüeller için takipte kalın.",
+      "İlham olarak kaydedin.",
+      "Sizin küçük ritüeliniz hangisi?",
+      "Yazının tamamını okuyun.",
+      "Panonuza ekleyin."
+    ],
+    "ctaNote": "Çağrılar etkileşime yönlendirir; satın almaya yönlendirmez.",
+    "channelNote": "Instagram en rafine ve kısa kancalıdır. Reels az sözcük ve Türkçe altyazı kullanır. Pinterest ilham verici ve arama dostudur. Blog en açıklayıcıdır ama yine sakindir; tıbbi tavsiye içermez.",
+    "beforeAfter": [
+      {
+        "before": "Cildinize mucize dokunuş! Hemen deneyin!",
+        "after": "Gününüze sakin bir dokunuş. Az adım, özenli bir ritüel."
+      },
+      {
+        "before": "Binlerce mutlu müşteri VELORA'yı seçti!",
+        "after": "VELORA, eğitim amaçlı kurgusal bir marka."
+      }
+    ],
+    "preflight": [
+      "Hitap “siz” mi, ünlem yok mu?",
+      "Yasaklı ifade yok mu?",
+      "İddia, sonuç, SPF, içerik veya yorum yok mu?",
+      "Çağrı etkileşime mi yönlendiriyor?",
+      "Kurgusal marka bildirimi var mı?"
+    ]
+  },
+  "competitorReview": {
+    "title": "14.12.2026 resmî kaynak incelemesi (ChatGPT, kullanıcı aktardı)",
+    "items": [
+      "16 iddia ayrı ayrı değerlendirildi: 13 doğrulandı, 1 düzeltmeyle doğrulandı (AES-01), 1 kısmen desteklendi (CAU-04), 1 doğrulanamadı (LAN-01).",
+      "Aesop için kuruluş ifadesi düzeltildi; Caudalie için “Fransız lüksü” yorum olarak ayrıldı; LANEIGE için “1990'lardan beri” ifadesi olgusal özetlerden çıkarıldı.",
+      "İnceleme resmî web sitesi metni ve mevcut görsel açıklamalarına dayanır; yerel asistan kaynakları doğrudan incelemedi."
+    ],
+    "veloraVoice": [
+      "Sakin",
+      "Zarif",
+      "Minimalist",
+      "İçten",
+      "Ritüel odaklı"
+    ],
+    "voiceNote": "Rakip sesleri, resmî web sitesi iletişiminin nitel yorumlarıdır; doğrulanmış tüketici algısı değildir. VELORA sesi önerilen bir marka kararıdır."
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "source": "prompts/prompt-library.md · prompts/visual-production-prompts.md · prompts/video-production-prompt.md · prompts/voiceover-prompt.md",
+  "notice": "Tüm promptlar İngilizcedir. P-001–P-004 ve P-012–P-013 oturumda kullanılmıştır. P-005–P-011 ilk plandaki taslaklardır: bu planların çıktıları (görsel, video, ses) kullanıcı tarafından üretilmiştir, ancak gerçekte kullanılan promptlar projede kayıtlı değildir ve burada gösterilen metinlerle üretildikleri iddia edilmez. Bu arayüz hiçbir yapay zekâ aracını çağırmaz; yalnızca promptları gösterir ve kopyalatır.",
+  "categories": ["Sosyal medya metni (RTF)", "Blog (CO-STAR)", "Görsel", "Video", "Ses"],
+  "blocks": [
+    {
+      "id": "brand",
+      "title": "Marka bağlamı bloğu (tüm promptlara eklenir)",
+      "lines": [
+        "BRAND CONTEXT:",
+        "Brand: VELORA, a fictional educational premium skincare brand.",
+        "Positioning: Quiet Luxury Skincare (Turkish: \"Sakin Lüks\").",
+        "Primary slogan (Turkish): \"Güzellik, sadelikte saklı.\"",
+        "Personality: elegant, minimalist, modern, calm, trustworthy, premium.",
+        "Voice: calm, elegant, clear, warm, minimalist, honest; never aggressive or exaggerated.",
+        "Values: simplicity, transparency, care, quality.",
+        "Palette: Ivory #F5F0E8, Sand #D8C8B5, Sage #8C9680, Olive #454D3D, Charcoal #252823.",
+        "Product concepts (fictional, not for sale): Dew Essence (hydrating facial serum concept), Soft Ritual (daily moisturizer concept), Pure Balance (facial cleanser concept), Daily Veil (sun protection product concept).",
+        "Customer-facing language: Turkish."
+      ]
+    },
+    {
+      "id": "constraints",
+      "title": "Güvenlik kısıtları bloğu (tüm promptlara eklenir)",
+      "lines": [
+        "CONSTRAINTS:",
+        "- Do NOT make clinical, medical, scientific or efficacy claims, and do not use percentages or \"proven\"/\"tested\" language.",
+        "- Do NOT claim certifications, approvals or dermatologist endorsements.",
+        "- Do NOT mention ingredients, formulations, concentrations or SPF/UV protection values.",
+        "- Do NOT invent customer reviews, testimonials, statistics, studies, sources, prices or search volumes.",
+        "- Do NOT say or imply the products are available for purchase; no discounts, urgency or sales language.",
+        "- Do NOT mention, imitate or reference any existing brand, logo or signature visual element.",
+        "- Do NOT depict or imitate real people, celebrities or real voices.",
+        "- Remember that VELORA and its products are fictional educational concepts."
+      ]
+    },
+    {
+      "id": "style",
+      "title": "Ortak stil bloğu (tüm görsellere eklenir) — [STYLE BLOCK]",
+      "lines": [
+        "Quiet luxury, minimalist premium skincare editorial photography. Soft natural window light, gentle long shadows, generous negative space, calm and serene mood, matte textures. Color palette strictly limited to: warm ivory #F5F0E8 (dominant background), sand #D8C8B5 (secondary surfaces), sage #8C9680 (accent), olive #454D3D and charcoal #252823 (deep tones and shadows). Surfaces: matte limestone, linen, matte ceramic. Clean, uncluttered composition with one clear focal point. Premium, international, warm (not clinical)."
+      ]
+    },
+    {
+      "id": "negative",
+      "title": "Ortak negatif blok (tüm görsellere eklenir) — [NEGATIVE BLOCK]",
+      "lines": [
+        "amber glass, apothecary style bottles, brown glass, clinical laboratory look, pharmacy look, glossy plastic, metallic foil, chrome, gradients, neon or saturated colors, harsh flash, clutter, busy background, grapes, vines, vineyard, botanical illustrations, human face, recognizable person, celebrity, hands applying product on skin, before-and-after, retouched skin, existing brand logos, readable text, fake labels, watermarks, distorted text, extra objects, warped bottles"
+      ]
+    },
+    {
+      "id": "tpl-rtf",
+      "title": "Şablon — RTF (sosyal medya gönderisi)",
+      "lines": [
+        "ROLE:",
+        "You are a senior social media copywriter specialising in premium, minimalist skincare brands. You write in natural, polished Turkish. Your voice is calm, elegant, clear, warm, minimalist and honest. You never sound aggressive, urgent or exaggerated.",
+        "",
+        "TASK:",
+        "Write a [PLATFORM] [FORMAT] for the fictional educational brand VELORA about [TOPIC].",
+        "[BRAND CONTEXT block]",
+        "Target persona: [Elif / Deniz / Selin] (strategic assumption)",
+        "Content pillar: [Sadeliğin Sanatı / Günlük Ritüeliniz / VELORA'yı Keşfedin / Güzelliğin Perde Arkası]",
+        "Goal: [awareness / inspiration / information / engagement]",
+        "[CONSTRAINTS block]",
+        "Use the formal \"siz\". No exclamation marks. State that VELORA is an educational fictional brand.",
+        "",
+        "FORMAT:",
+        "- Language: Turkish",
+        "- Length: maximum [N] words for the caption",
+        "- Structure: one-line hook, two or three short paragraphs, a calm non-sales call to action, one-line disclosure",
+        "- At most one emoji (zero preferred)",
+        "- [4-5] relevant hashtags",
+        "- Also provide: visual direction and Turkish alt text draft"
+      ]
+    },
+    {
+      "id": "tpl-costar",
+      "title": "Şablon — CO-STAR (blog / uzun metin)",
+      "lines": [
+        "# CONTEXT",
+        "[Project and brand background]",
+        "",
+        "# OBJECTIVE",
+        "[What the text must achieve, title, length]",
+        "",
+        "# STYLE",
+        "[Editorial style, structure, keyword placement rules]",
+        "",
+        "# TONE",
+        "[Calm, elegant, warm, honest, minimalist; never aggressive]",
+        "",
+        "# AUDIENCE",
+        "[Persona and assumptions, flagged as strategic assumptions]",
+        "",
+        "# RESPONSE",
+        "[Exact output structure: meta data, headings, article, CTA, disclosure]",
+        "",
+        "# CONSTRAINTS",
+        "[CONSTRAINTS block]"
+      ]
+    },
+    {
+      "id": "tpl-image",
+      "title": "Şablon — Görsel",
+      "lines": [
+        "[STYLE BLOCK from visual-production-prompts.md]",
+        "Subject: [scene / product description]",
+        "Composition: [framing, negative space, aspect ratio]",
+        "Light: soft natural window light",
+        "Palette: ivory #F5F0E8, sand #D8C8B5, sage #8C9680, olive #454D3D, charcoal #252823",
+        "No readable text on packaging or in the scene.",
+        "NEGATIVE: [NEGATIVE BLOCK from visual-production-prompts.md]"
+      ]
+    },
+    {
+      "id": "tpl-video",
+      "title": "Şablon — Video",
+      "lines": [
+        "STYLE: [calm, minimalist, slow cinematic movement]",
+        "FORMAT: [9:16, 15-20 seconds]",
+        "SHOT LIST: [timed shots]",
+        "CONSISTENCY: [packaging, light, color]",
+        "AVOID: [people, text, fast cuts, existing brands, clinical look]"
+      ]
+    },
+    {
+      "id": "tpl-voice",
+      "title": "Şablon — Seslendirme",
+      "lines": [
+        "VOICE DIRECTION: [calm, warm, elegant]",
+        "LANGUAGE: Turkish (Türkiye)",
+        "SCRIPT: [exact Turkish text with pause markers]",
+        "PRONUNCIATION NOTES: [brand and product names]",
+        "PACING: [duration target]",
+        "AVOID: [hype, imitation of real people, baked-in music]",
+        "OUTPUT: [single clean voice track]"
+      ]
+    }
+  ],
+  "prompts": [
+    {
+      "id": "P-005a",
+      "parentId": "P-005",
+      "category": "Görsel",
+      "title": "Logo keşfi — kelime işareti",
+      "purpose": "Özgün VELORA logosu için yön keşfi (nihai logo vektörel araçta elle çizilmelidir).",
+      "framework": "Görsel şablonu",
+      "status": "Planlama taslağı",
+      "executionMode": "Çalıştırıldığına dair kayıt yok; logo ürün görsellerinin içinde üretildi",
+      "sourceFile": "prompts/visual-production-prompts.md §5",
+      "lines": [
+        "Minimalist luxury skincare brand wordmark logo concept, the word \"VELORA\" in elegant thin high-contrast serif capitals with wide letter spacing, a single extremely fine horizontal hairline passing beneath the letters and extending slightly beyond them like a veil, charcoal #252823 on warm ivory #F5F0E8 background, flat vector style, centered, generous empty space, no effects, no shadows, no gradients, no icons, crisp clean edges"
+      ],
+      "negative": "3D, bevel, shadow, gradient, texture, ornate flourishes, script font, sans-serif bold, icon, leaf, grape, vine, drop symbol, existing brand logos, extra words, misspelled letters",
+      "notes": [
+        "Yapay zekâ görsel araçları metni sıklıkla hatalı üretir; çıktılar yalnızca yön keşfi içindir.",
+        "Üretilecek varyasyon: 4",
+        "Seçim ölçütleri: özgünlük, küçük boyutta okunabilirlik, marka kişiliği uyumu, harf hatası olmaması, tek renkte çalışma."
+      ],
+      "aspect": "3:2"
+    },
+    {
+      "id": "P-005b",
+      "parentId": "P-005",
+      "category": "Görsel",
+      "title": "Logo keşfi — monogram",
+      "purpose": "Soyut “V” monogram yönü keşfi.",
+      "framework": "Görsel şablonu",
+      "status": "Planlama taslağı",
+      "executionMode": "Çalıştırıldığına dair kayıt yok; logo ürün görsellerinin içinde üretildi",
+      "sourceFile": "prompts/visual-production-prompts.md §5",
+      "lines": [
+        "Minimalist abstract monogram logo concept for a quiet luxury skincare brand, a letter \"V\" formed by two thin lines of slightly different lengths meeting at a point, asymmetrical and calm, olive #454D3D thin strokes on warm ivory #F5F0E8 background, flat vector style, perfectly centered, large empty space, no effects, no gradients, no text"
+      ],
+      "negative": "3D, shadow, gradient, ornate, symmetrical heavy shape, leaf, drop, flower, existing brand logos, text, letters other than V",
+      "notes": ["Üretilecek varyasyon: 4"],
+      "aspect": "1:1"
+    },
+    {
+      "id": "P-005c",
+      "parentId": "P-005",
+      "category": "Görsel",
+      "title": "Logo keşfi — birleşik kullanım (lockup)",
+      "purpose": "Monogram ve kelime işaretinin birlikte kullanım yönü.",
+      "framework": "Görsel şablonu",
+      "status": "Planlama taslağı",
+      "executionMode": "Çalıştırıldığına dair kayıt yok; logo ürün görsellerinin içinde üretildi",
+      "sourceFile": "prompts/visual-production-prompts.md §5",
+      "lines": [
+        "Brand lockup concept presented on a warm ivory #F5F0E8 flat background: a small abstract thin-line V monogram centered above a wide-spaced thin serif wordmark, both in charcoal #252823, extremely minimal, flat vector presentation board, no mockups, no effects"
+      ],
+      "negative": "mockup, shadow, gradient, 3D, ornate, tagline text, extra words, existing brand logos",
+      "aspect": "3:2"
+    },
+    {
+      "id": "P-006a",
+      "parentId": "P-006",
+      "category": "Görsel",
+      "title": "Ambalaj sistemi — koleksiyon (dört ürün)",
+      "purpose": "Dört ürün konseptinin tutarlı ambalaj sistemi.",
+      "framework": "Görsel şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: ChatGPT Image Generation; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/visual-production-prompts.md §6",
+      "lines": [
+        "[STYLE BLOCK] Studio product lineup of four fictional skincare packaging concepts arranged in a calm row on a matte limestone surface, in a consistent packaging system with frosted matte warm-ivory bodies and thin colored bands: a compact dropper bottle with sage cap, a wide low jar with sand lid, a tall slim pump bottle with olive pump, and a slim squeezable tube standing on a charcoal cap. Even spacing, varied heights, soft side window light, subtle long shadows, no readable text on any package, front-facing eye-level view, 4:5"
+      ],
+      "negative": "[NEGATIVE BLOCK]",
+      "notes": [
+        "Ambalaj üzerinde okunabilir metin istenmez; marka adı ve ürün adı sonradan tasarım aracında eklenir.",
+        "Tutarlılık kontrolü: dört ürün aynı ışık, yüzey, malzeme ve oranda mı? Renk bandı doğru ürüne ait mi? Okunabilir metin üretilmemiş mi?"
+      ],
+      "aspect": "4:5"
+    },
+    {
+      "id": "P-006b",
+      "parentId": "P-006",
+      "category": "Görsel",
+      "title": "Ambalaj sistemi — Dew Essence",
+      "purpose": "Dew Essence ambalaj konsepti tekil çekim.",
+      "framework": "Görsel şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: ChatGPT Image Generation; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/visual-production-prompts.md §6",
+      "lines": [
+        "[STYLE BLOCK] Single product still life of a compact dropper bottle with a frosted matte warm-ivory glass body, matte sage #8C9680 cap and a thin sage band, no readable text, standing on matte limestone, soft side light, ivory background, close three-quarter view, 4:5"
+      ],
+      "negative": "[NEGATIVE BLOCK]",
+      "notes": ["Belge, ortak negatif bloğun tüm görsellere eklendiğini belirtir (§3)."],
+      "aspect": "4:5"
+    },
+    {
+      "id": "P-006c",
+      "parentId": "P-006",
+      "category": "Görsel",
+      "title": "Ambalaj sistemi — Soft Ritual",
+      "purpose": "Soft Ritual ambalaj konsepti tekil çekim.",
+      "framework": "Görsel şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: ChatGPT Image Generation; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/visual-production-prompts.md §6",
+      "lines": [
+        "[STYLE BLOCK] Single product still life of a wide low jar with a frosted matte warm-ivory body, matte sand #D8C8B5 lid and a thin sand band, no readable text, resting on a folded linen cloth on matte limestone, soft side light, 4:5"
+      ],
+      "negative": "[NEGATIVE BLOCK]",
+      "notes": ["Belge, ortak negatif bloğun tüm görsellere eklendiğini belirtir (§3)."],
+      "aspect": "4:5"
+    },
+    {
+      "id": "P-006d",
+      "parentId": "P-006",
+      "category": "Görsel",
+      "title": "Ambalaj sistemi — Pure Balance",
+      "purpose": "Pure Balance ambalaj konsepti tekil çekim.",
+      "framework": "Görsel şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: ChatGPT Image Generation; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/visual-production-prompts.md §6",
+      "lines": [
+        "[STYLE BLOCK] Single product still life of a tall slim pump bottle with a frosted matte warm-ivory body, matte olive #454D3D pump head and a thin olive band, no readable text, standing on matte limestone next to a small matte ceramic dish, soft side light, 4:5"
+      ],
+      "negative": "[NEGATIVE BLOCK]",
+      "notes": ["Belge, ortak negatif bloğun tüm görsellere eklendiğini belirtir (§3)."],
+      "aspect": "4:5"
+    },
+    {
+      "id": "P-006e",
+      "parentId": "P-006",
+      "category": "Görsel",
+      "title": "Ambalaj sistemi — Daily Veil",
+      "purpose": "Daily Veil ambalaj konsepti tekil çekim.",
+      "framework": "Görsel şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: ChatGPT Image Generation; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/visual-production-prompts.md §6",
+      "lines": [
+        "[STYLE BLOCK] Single product still life of a slim squeezable tube standing upright on its cap, matte ivory body, charcoal #252823 cap and a thin charcoal band, no readable text, no technical markings, on matte limestone, soft window light, 4:5"
+      ],
+      "negative": "[NEGATIVE BLOCK]",
+      "notes": ["Belge, ortak negatif bloğun tüm görsellere eklendiğini belirtir (§3)."],
+      "aspect": "4:5"
+    },
+    {
+      "id": "P-007",
+      "category": "Görsel",
+      "title": "Kampanya görseli 1 — koleksiyon sahnesi",
+      "purpose": "Gönderi 1 için hero görsel (hedef persona: Selin).",
+      "framework": "Görsel şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: ChatGPT Image Generation; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/visual-production-prompts.md §7",
+      "lines": [
+        "[STYLE BLOCK] Hero campaign image of four fictional skincare packaging concepts (a compact dropper bottle with sage cap, a wide low jar with sand lid, a tall slim pump bottle with olive pump, a slim tube on a charcoal cap) with frosted matte warm-ivory bodies, placed on a pale matte limestone slab near a window, morning light entering from the left casting soft long shadows, large empty ivory wall space in the upper half for later typography, no readable text on packages, calm serene composition, 4:5"
+      ],
+      "negative": "[NEGATIVE BLOCK]",
+      "notes": ["Slogan sonradan tasarım aracında eklenir: “Güzellik, sadelikte saklı.”"],
+      "aspect": "4:5"
+    },
+    {
+      "id": "P-008",
+      "category": "Görsel",
+      "title": "Kampanya görseli 2 — Dew Essence yakın çekim",
+      "purpose": "Gönderi 2 için yakın çekim ürün sahnesi (hedef persona: Deniz).",
+      "framework": "Görsel şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Dew Essence ürün görseli mevcut (yakın çekim değil); kullanıcı bildirimi: ChatGPT Image Generation",
+      "sourceFile": "prompts/visual-production-prompts.md §8",
+      "lines": [
+        "[STYLE BLOCK] Macro-style close-up product still life of a compact dropper bottle with frosted matte warm-ivory glass and a matte sage #8C9680 cap, a single soft light reflection on the cap, shallow depth of field, standing on matte limestone with a faint linen texture behind, side window light creating a gentle gradient of shadow on the wall, minimal, no readable text, 4:5"
+      ],
+      "negative": "[NEGATIVE BLOCK], liquid splashes, product on skin, glossy droplets dripping everywhere",
+      "notes": ["Üründe sonuç/etki gösterimi yapılmaz."],
+      "aspect": "4:5"
+    },
+    {
+      "id": "P-009",
+      "category": "Görsel",
+      "title": "Kampanya görseli 3 — ritüel köşesi",
+      "purpose": "Gönderi 3, blog kapağı ve Pinterest için (hedef persona: Elif, Selin).",
+      "framework": "Görsel şablonu",
+      "status": "Üretilmedi",
+      "executionMode": "Ritüel köşesi görseli üretilmedi",
+      "sourceFile": "prompts/visual-production-prompts.md §9",
+      "lines": [
+        "[STYLE BLOCK] Quiet morning ritual corner at a window: a matte limestone ledge with a folded linen towel, a small matte ceramic dish, and two softly out-of-focus fictional skincare packaging concepts (a wide low jar with sand lid and a dropper bottle with sage cap) in the background, sheer curtain gently diffusing sunlight, soft shadows on a pale plaster wall, serene and uncluttered, no people, no screens, no readable text, 4:5 (also generate 2:3 vertical)"
+      ],
+      "negative": "[NEGATIVE BLOCK], phone, laptop, TV",
+      "notes": ["Oranlar: 4:5 ve 2:3 (iki ayrı üretim veya kırpım)."],
+      "aspect": "4:5 / 2:3"
+    },
+    {
+      "id": "P-010",
+      "category": "Video",
+      "title": "Tanıtım videosu — ana prompt (Sakin Başlangıç)",
+      "purpose": "15–20 sn dikey tanıtım filmi (hedef ~19 sn).",
+      "framework": "Video şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: Higgsfield AI / Grok Imagine 1.5 Lite; montaj CapCut Online; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/video-production-prompt.md §3",
+      "lines": [
+        "STYLE:",
+        "Quiet luxury, minimalist premium skincare brand film. Slow, fluid, cinematic camera movement. Soft natural window light, gentle long shadows, matte textures, generous negative space, calm serene mood. Color palette strictly limited to warm ivory #F5F0E8 (dominant), sand #D8C8B5, sage #8C9680, olive #454D3D and charcoal #252823. 9:16 vertical, approximately 19 seconds, no fast cuts.",
+        "",
+        "PACKAGING (fictional concepts, no readable text):",
+        "- Dew Essence: compact dropper bottle, frosted matte warm-ivory glass, matte sage cap, thin sage band.",
+        "- Soft Ritual: wide low jar, frosted matte warm-ivory body, matte sand lid, thin sand band.",
+        "- Pure Balance: tall slim pump bottle, frosted matte warm-ivory body, matte olive pump, thin olive band.",
+        "- Daily Veil: slim squeezable tube standing on a charcoal cap, matte ivory body, thin charcoal band.",
+        "",
+        "SHOT LIST:",
+        "1) 0-4s: An empty matte limestone surface by a window. Soft morning light slowly spreads across it. Very slow lateral camera drift.",
+        "2) 4-8s: Slow push-in on the Dew Essence dropper bottle on the limestone. A single soft light reflection glows on the sage cap.",
+        "3) 8-12s: Slow lateral slide across the four packaging concepts standing in a calm row with even spacing and varied heights.",
+        "4) 12-16s: Slow close-up of a folded linen towel and a small matte ceramic dish; a sheer curtain moves gently in the background light.",
+        "5) 16-19s: A clean, empty warm-ivory frame, completely still.",
+        "",
+        "CONSISTENCY:",
+        "Keep packaging shape, colors and proportions identical across all shots. Keep the same limestone surface, light direction and color grading throughout.",
+        "",
+        "AVOID:",
+        "people, faces, hands, skin, product being applied, text, letters, logos, subtitles, watermarks, fast motion, camera shake, jump cuts, lens flares, glitter, liquid splashes, amber glass, apothecary or clinical look, glossy plastic, metallic foil, gradients, neon colors, grapes, vines, existing brand logos, before-and-after"
+      ],
+      "notes": [
+        "Ekran metinleri ve altyazılar kurguda eklenir; video modeli tarafından üretilmez.",
+        "Araç seçilmedi; kare hızı ve çözünürlük araç desteğine göre netleşecek."
+      ],
+      "aspect": "9:16"
+    },
+    {
+      "id": "P-010-s1",
+      "parentId": "P-010",
+      "category": "Video",
+      "title": "Video planı 1 (0–4 sn)",
+      "purpose": "Araç tek seferde uzun plan üretemiyorsa plan bazlı üretim.",
+      "framework": "Video şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: Higgsfield AI / Grok Imagine 1.5 Lite; montaj CapCut Online; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/video-production-prompt.md §4",
+      "lines": [
+        "Empty matte limestone surface by a window, soft morning light slowly spreading across it, very slow lateral camera drift, minimalist, warm ivory tones, calm, 9:16, 4 seconds, no text, no people"
+      ],
+      "aspect": "9:16"
+    },
+    {
+      "id": "P-010-s2",
+      "parentId": "P-010",
+      "category": "Video",
+      "title": "Video planı 2 (4–8 sn)",
+      "purpose": "Plan bazlı üretim.",
+      "framework": "Video şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: Higgsfield AI / Grok Imagine 1.5 Lite; montaj CapCut Online; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/video-production-prompt.md §4",
+      "lines": [
+        "Slow push-in on a compact dropper bottle with frosted matte warm-ivory glass and a matte sage cap, a single soft highlight on the cap, matte limestone, side window light, no text, 9:16, 4 seconds"
+      ],
+      "aspect": "9:16"
+    },
+    {
+      "id": "P-010-s3",
+      "parentId": "P-010",
+      "category": "Video",
+      "title": "Video planı 3 (8–12 sn)",
+      "purpose": "Plan bazlı üretim.",
+      "framework": "Video şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: Higgsfield AI / Grok Imagine 1.5 Lite; montaj CapCut Online; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/video-production-prompt.md §4",
+      "lines": [
+        "Slow lateral slide across four minimalist skincare packaging concepts in a calm row: dropper bottle with sage cap, wide low jar with sand lid, tall pump bottle with olive pump, slim tube on charcoal cap, frosted matte warm-ivory bodies, soft even light, no readable text, 9:16, 4 seconds"
+      ],
+      "aspect": "9:16"
+    },
+    {
+      "id": "P-010-s4",
+      "parentId": "P-010",
+      "category": "Video",
+      "title": "Video planı 4 (12–16 sn)",
+      "purpose": "Plan bazlı üretim.",
+      "framework": "Video şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: Higgsfield AI / Grok Imagine 1.5 Lite; montaj CapCut Online; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/video-production-prompt.md §4",
+      "lines": [
+        "Slow close-up of a folded linen towel and a small matte ceramic dish near a window, a sheer curtain moving gently, soft diffused sunlight, minimalist, no people, no text, 9:16, 4 seconds"
+      ],
+      "aspect": "9:16"
+    },
+    {
+      "id": "P-010-s5",
+      "parentId": "P-010",
+      "category": "Video",
+      "title": "Video planı 5 (16–19 sn)",
+      "purpose": "Plan bazlı üretim.",
+      "framework": "Video şablonu",
+      "status": "Çıktı mevcut — gerçek prompt kayıtlı değil",
+      "executionMode": "Kullanıcı bildirimi: Higgsfield AI / Grok Imagine 1.5 Lite; montaj CapCut Online; planlanan prompt ile aynı olduğu doğrulanmadı",
+      "sourceFile": "prompts/video-production-prompt.md §4",
+      "lines": [
+        "Completely still clean warm ivory frame, subtle paper-like texture, 9:16, 3 seconds"
+      ],
+      "aspect": "9:16"
+    },
+    {
+      "id": "P-011",
+      "category": "Ses",
+      "title": "Türkçe seslendirme",
+      "purpose": "Tanıtım videosu için ~15–19 sn Türkçe yapay zekâ seslendirme (jenerik ses; ses klonlama yok).",
+      "framework": "Seslendirme şablonu",
+      "status": "Çıktı mevcut — dinlenerek doğrulanmadı",
+      "executionMode": "Kullanıcı bildirimi: ElevenLabs v4 (Higgsfield üzerinden), profil Liza, Stability %50, Similarity %75, MP3",
+      "sourceFile": "prompts/voiceover-prompt.md §3",
+      "lines": [
+        "VOICE DIRECTION:",
+        "Create a Turkish-language voiceover for a premium, minimalist skincare brand film. The voice should be calm, warm, elegant and trustworthy, with a quiet confidence. Natural, human-sounding delivery, slightly low-to-mid pitch, soft and clear articulation. Slow, unhurried pace with deliberate pauses between lines. No hype, no sales energy, no smiling-at-the-camera advertising tone. Gentle, intimate, like speaking to one person in a quiet room.",
+        "",
+        "LANGUAGE:",
+        "Turkish (Türkiye), natural standard Istanbul pronunciation.",
+        "",
+        "SCRIPT (read exactly as written, do not add or change words):",
+        "\"Sabah ışığı, sessiz bir an. [pause 0.8s] Günün başında kendinize ayırdığınız küçük bir ritüel. [pause 0.8s] Az adım, özenli bir dokunuş. Sadelik, bazen en zarif ifadedir. [pause 1.0s] VELORA. [pause 0.6s] Güzellik, sadelikte saklı.\"",
+        "",
+        "PRONUNCIATION NOTES:",
+        "- \"VELORA\" is pronounced \"ve-LO-ra\" (three syllables, stress on the second syllable, soft open vowels). Say it slowly and clearly.",
+        "- Ensure correct Turkish letters and vowel harmony; do not add an English accent.",
+        "- Slight downward intonation at the end of \"Güzellik, sadelikte saklı.\"",
+        "",
+        "PACING:",
+        "Total spoken duration should be around 15 to 19 seconds including pauses.",
+        "",
+        "AVOID:",
+        "Exaggerated emotion, shouting, whispering to the point of being unclear, robotic cadence, upbeat commercial tone, background music baked into the voice file, imitation of any real person, celebrity or existing brand voice.",
+        "",
+        "OUTPUT:",
+        "Single clean voice track, no music, no effects. Lossless or high-quality format (for example WAV or high-bitrate audio) if supported by the tool."
+      ],
+      "notes": [
+        "Seslendirme metni Türkçedir (müşteriye dönük içerik); prompt İngilizcedir.",
+        "Kelime sayısı: 26 · tahmini süre yavaş tempoda ~15–19 sn (tahmindir; ses üretilince ölçülecek).",
+        "Kurgusal marka bildirimi sese eklenmez; videoda küçük yazı olarak yer alır."
+      ]
+    }
+  ],
+  "unwritten": "Görsel, video ve ses için gerçekte kullanılan promptlar projede kayıtlı değildir; kullanıcıdan istenecektir. Uydurulmamıştır."
+}

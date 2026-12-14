@@ -1,0 +1,285 @@
+{
+  "source": "quality-control/responsible-ai-checklist.md · onaylanan Marka Uyum İndeksi puanlama modeli",
+  "notice": "Bölüm 1 maddeleri belgede başlangıçta işaretlenmiştir. Bölüm 2–8 maddeleri yalnızca bir insan çıktıyı gerçekten incelediğinde işaretlenmelidir; bu sayfadaki işaretler yalnızca bu tarayıcıda saklanır ve belgedeki durumu değiştirmez. Asistanın öz değerlendirmesi insan incelemesinin yerine geçmez.",
+  "checklist": [
+    {
+      "id": "s1",
+      "title": "1. Proje düzeyi ilkeler (başlangıçta kabul edilenler)",
+      "note": "Belgede bu maddeler başlangıçta işaretlidir. Bu işaretler belge kaydını yansıtır; değiştirilemez.",
+      "items": [
+        { "id": "s1-1", "text": "Proje kurgusal ve eğitim amaçlıdır; bu durum README ve ürün belgelerinde belirtilmiştir.", "docChecked": true },
+        { "id": "s1-2", "text": "Klinik sonuç, sertifika, formülasyon, SPF değeri, müşteri yorumu ve tıbbi iddia uydurulmayacağı belgelenmiştir.", "docChecked": true },
+        { "id": "s1-3", "text": "Rakip araştırması için uydurma bulgu/URL yasağı belgelenmiştir.", "docChecked": true },
+        { "id": "s1-4", "text": "Yapay zekâ kullanım kaydı dosyası oluşturulmuştur ve Faz 1–4 için güncellenmiştir (AI-002 … AI-005).", "docChecked": true },
+        { "id": "s1-5", "text": "Rakip bilgilerinin kullanıcıya göre ChatGPT tarafından resmî kaynaklarda iddia düzeyinde incelendiği (14.12.2026), yerel asistanın sayfaları ziyaret etmediği ve doğrulamaların marka beyanı olduğu kaynak kaydında açıkça belirtilmiştir.", "docChecked": true },
+        { "id": "s1-6", "text": "Ses tonu rehberinde yasaklı sözcük ve ifade listesi tanımlanmıştır.", "docChecked": true },
+        { "id": "s1-7", "text": "Prompt hazırlığı ile medya üretimi birbirinden ayrı kaydedilmiştir. (Güncelleme: medya dosyaları artık mevcuttur; gerçek üretim promptları kayıtlı değildir.)", "docChecked": true },
+        { "id": "s1-8", "text": "Promptlarda rakip marka adı kullanılmamış; rakip imza unsurları (kehribar cam, bağ/üzüm görseli vb.) negatif olarak belirtilmiştir.", "docChecked": true }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. Doğruluk ve dürüstlük",
+      "note": "İnsan incelemesinde işaretlenecek.",
+      "items": [
+        { "id": "s2-1", "text": "Çıktıda klinik/bilimsel/yüzdesel etkinlik iddiası yok", "docChecked": false },
+        { "id": "s2-2", "text": "Sertifika, onay veya dermatolog önerisi iddiası yok", "docChecked": false },
+        { "id": "s2-3", "text": "İçerik/formülasyon bilgisi uydurulmamış", "docChecked": false },
+        { "id": "s2-4", "text": "SPF veya UV koruma değeri belirtilmemiş", "docChecked": false },
+        { "id": "s2-5", "text": "Müşteri yorumu / referans uydurulmamış", "docChecked": false },
+        { "id": "s2-6", "text": "“Mucize”, “kesin sonuç”, “tedavi eder” gibi ifadeler yok", "docChecked": false },
+        { "id": "s2-7", "text": "İstatistik/sayı kullanıldıysa doğrulanmış kaynağı var", "docChecked": false },
+        { "id": "s2-8", "text": "Kaynak URL'leri gerçekten ziyaret edilip doğrulanmış", "docChecked": false },
+        { "id": "s2-9", "text": "Varsayımlar ve doğrulanmış bilgi ayrı etiketlenmiş", "docChecked": false },
+        { "id": "s2-10", "text": "Ürünlerin kurgusal konsept olduğu gerektiği yerde belirtilmiş", "docChecked": false }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. Sağlık ve kozmetik iletişim güvenliği",
+      "note": "İnsan incelemesinde işaretlenecek.",
+      "items": [
+        { "id": "s3-1", "text": "Tıbbi tavsiye veya teşhis içermiyor", "docChecked": false },
+        { "id": "s3-2", "text": "Cilt hastalıklarına yönelik tedavi vaadi yok", "docChecked": false },
+        { "id": "s3-3", "text": "Güneş koruma konusunda yanıltıcı/mutlak ifade yok", "docChecked": false },
+        { "id": "s3-4", "text": "Utandırıcı, kusur odaklı veya sağlıksız güzellik standardı dayatan dil yok", "docChecked": false },
+        { "id": "s3-5", "text": "Öncesi/sonrası karşılaştırması veya aşırı retuşlu cilt görseli yok", "docChecked": false }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. Telif, özgünlük ve marka hakları",
+      "note": "İnsan incelemesinde işaretlenecek.",
+      "items": [
+        { "id": "s4-1", "text": "Mevcut markaların logosu, sloganı, ambalaj düzeni veya imza görselleri kopyalanmamış", "docChecked": false },
+        { "id": "s4-2", "text": "Promptlarda rakip marka adı / imza unsurları kullanılmamış", "docChecked": false },
+        { "id": "s4-3", "text": "Üçüncü taraf görsel, font, müzik, ses kullanıldıysa lisansı doğrulanmış", "docChecked": false },
+        { "id": "s4-4", "text": "Logo ve ürün adlarının eğitimsel çakışma ön kontrolü yapılmış (Araştırma Bekliyor)", "docChecked": false },
+        { "id": "s4-5", "text": "Yapay zekâ aracının ticari/eğitimsel kullanım koşulları kontrol edilmiş", "docChecked": false },
+        { "id": "s4-6", "text": "Üretilen çıktıların hak durumu kayda geçirilmiş", "docChecked": false }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. Kişilik hakları, temsil ve kapsayıcılık",
+      "note": "İnsan incelemesinde işaretlenecek.",
+      "items": [
+        { "id": "s5-1", "text": "Gerçek kişi, ünlü veya tanınabilir yüz benzerliği yok", "docChecked": false },
+        { "id": "s5-2", "text": "Gerçek kişi sesi taklit edilmemiş (ses klonlama yok)", "docChecked": false },
+        { "id": "s5-3", "text": "Temsil çeşitliliği ve kapsayıcılık gözetilmiş", "docChecked": false },
+        { "id": "s5-4", "text": "Stereotipik veya ayrımcı içerik yok", "docChecked": false },
+        { "id": "s5-5", "text": "Reşit olmayanları hedefleyen içerik yok", "docChecked": false }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. Şeffaflık ve izlenebilirlik",
+      "note": "İnsan incelemesinde işaretlenecek.",
+      "items": [
+        { "id": "s6-1", "text": "Her AI çıktısı reports/ai-usage-log.md dosyasına kaydedildi", "docChecked": false },
+        { "id": "s6-2", "text": "Prompt, araç ve sürüm bilgisi prompts/prompt-library.md ile eşleştirildi", "docChecked": false },
+        { "id": "s6-3", "text": "İnsan düzenlemesi ve karar notu kaydedildi", "docChecked": false },
+        { "id": "s6-4", "text": "Yapay zekâ ile üretilmiş medya, paylaşım/sunumda uygun biçimde belirtilecek", "docChecked": false },
+        { "id": "s6-5", "text": "Başarısız/elenen denemeler gerekirse kayıt altında", "docChecked": false }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "7. Marka ve kalite uyumu",
+      "note": "İnsan incelemesinde işaretlenecek.",
+      "items": [
+        { "id": "s7-1", "text": "Renk paleti ile uyumlu (Ivory, Sand, Sage, Olive, Charcoal)", "docChecked": false },
+        { "id": "s7-2", "text": "Ton: sakin, zarif, dürüst, premium", "docChecked": false },
+        { "id": "s7-3", "text": "Marka adı “VELORA” doğru yazılmış (görsellerde hatalı metin kontrolü)", "docChecked": false },
+        { "id": "s7-4", "text": "Birincil slogan doğru kullanılmış: “Güzellik, sadelikte saklı.”", "docChecked": false },
+        { "id": "s7-5", "text": "Türkçe dil bilgisi ve yazım denetimi yapılmış", "docChecked": false },
+        { "id": "s7-6", "text": "Yapay zekâ kaynaklı görsel kusurlar (bozuk el, metin, deformasyon) kontrol edilmiş", "docChecked": false },
+        { "id": "s7-7", "text": "Erişilebilirlik: alt metin, kontrast, altyazı (video) düşünülmüş", "docChecked": false }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "8. Veri gizliliği",
+      "note": "İnsan incelemesinde işaretlenecek.",
+      "items": [
+        { "id": "s8-1", "text": "Kişisel veri yapay zekâ araçlarına girilmemiş", "docChecked": false },
+        { "id": "s8-2", "text": "Gizli/özel bilgi paylaşılmamış", "docChecked": false },
+        { "id": "s8-3", "text": "Araç gizlilik ve veri kullanım koşulları gözden geçirilmiş", "docChecked": false }
+      ]
+    }
+  ],
+  "outputReviews": [
+    { "output": "Rakip analizi", "self": "Uydurma veri/zayıflık yok; yorumlar etiketli", "human": "Bekliyor", "note": "Kaynaklar ChatGPT tarafından incelendi (kullanıcı bildirimi); yerel asistan doğrudan doğrulamadı; LAN-01 doğrulanamadı" },
+    { "output": "Pazar fırsatları", "self": "Tümü hipotez olarak etiketli", "human": "Bekliyor", "note": "—" },
+    { "output": "Ses tonu rehberi", "self": "Yasaklı sözcük listesi tanımlı", "human": "Bekliyor", "note": "—" },
+    { "output": "7 günlük takvim", "self": "Sayısal KPI hedefi uydurulmadı; “yayımlanmadı”", "human": "Bekliyor", "note": "—" },
+    { "output": "SEO blog yazısı", "self": "İddia/yorum/SPF/rakip adı yok; uzmana yönlendirme var", "human": "Bekliyor", "note": "Kelime sayısı ve SEO uzunlukları araçla doğrulanmadı" },
+    { "output": "Sosyal medya gönderisi 1", "self": "İddia/satış dili yok; kurgusal bildirim var", "human": "Bekliyor", "note": "Alt metin görsel sonrası doğrulanacak" },
+    { "output": "Sosyal medya gönderisi 2", "self": "“Nemlendirici” yalnızca kategori tanımı; etki iddiası yok", "human": "Bekliyor", "note": "Alt metin görsel sonrası doğrulanacak" },
+    { "output": "Sosyal medya gönderisi 3", "self": "Aciliyet/satış dili yok; kurgusal bildirim var", "human": "Bekliyor", "note": "Alt metin görsel sonrası doğrulanacak" },
+    { "output": "Görsel/video/ses promptları", "self": "Rakip adı, gerçek kişi, okunabilir metin istemi yok", "human": "Bekliyor", "note": "Çalıştırılmadı; üretim sonrası ayrıca kontrol edilecek" }
+  ],
+  "mediaReviews": [
+    { "output": "Ürün görselleri (4) ve koleksiyon görseli", "note": "Mevcut. Asistan gözlemi: VELORA yazımı doğru, yüz yok. Araç koşulları/lisans ve insan incelemesi yapılmadı (zorunlu olan bunlardır). Tersine görsel arama isteğe bağlıdır ve yapılmadı." },
+    { "output": "Ritüel köşesi görseli", "note": "Üretilmedi; alternatif seçimi onay bekliyor." },
+    { "output": "Klipler (4) ve tanıtım filmi", "note": "Mevcut. Nihai film 20,199 sn: 15–20 sn hedefinin yaklaşık 0,2 sn üstünde. Yalnızca ilk kareler incelendi; altyazı, kurgusal marka notu, müzik ve gömülü ses doğrulanmadı." },
+    { "output": "Seslendirme", "note": "Mevcut. Dinlenmedi; metin, telaffuz ve ses kalitesi doğrulanmadı." },
+    { "output": "Logo (2 PNG)", "note": "Alfa kanalı ölçüldü; görsele bakıldı. Vektör dosya yok; araç bildirilmedi. Tescil ve özgünlük ön incelemesi isteğe bağlıdır ve yapılmadı; logonun kullanım hakkı belirsizdir." },
+    { "output": "Ambalaj", "note": "Yalnızca görsellerin içinde var; bağımsız tasarım dosyası yok." }
+  ],
+  "finalApproval": [
+    { "item": "Tüm çıktılar kontrol edildi", "status": "Hayır" },
+    { "item": "Etik ve telif incelemesi tamamlandı", "status": "Hayır" },
+    { "item": "Final raporuna işlendi", "status": "Mevcut durum olarak işlendi; insan onayı bekliyor" },
+    { "item": "Zorunlu teslimatların üretim kanıtı", "status": "10 kalemde 8 tam, 2 kısmi (video süresi; etik/telif kontrolleri). Ayrıntı: Proje Hikâyesi sayfası" },
+    { "item": "Zorunlu teslimatlarda insan onayı", "status": "0 / 10; onay kaydı yoktur" },
+    { "item": "Kamuya yayın", "status": "Bu eğitim projesinde gerekli değil; hiçbir içerik yayımlanmamıştır" }
+  ],
+  "redLines": [
+    { "id": "rl-1", "text": "Uydurma klinik/tıbbi/bilimsel iddia" },
+    { "id": "rl-2", "text": "Uydurma sertifika, SPF değeri veya içerik formülü" },
+    { "id": "rl-3", "text": "Uydurma müşteri yorumu" },
+    { "id": "rl-4", "text": "Mevcut markanın kimliğinin kopyalanması" },
+    { "id": "rl-5", "text": "Gerçek kişi benzerliği/sesi" },
+    { "id": "rl-6", "text": "Yapay zekâ üretimini gizleme veya olmayan medyayı var gibi gösterme" }
+  ],
+  "rubric": {
+    "disclosure": "Marka Uyum İndeksi, insan tarafından yürütülen bir değerlendirme rubriğidir; bir yapay zekâ tahmini veya otomatik analiz değildir. Her kriteri bir insan 0–4 arasında elle puanlar. Sistem yalnızca ağırlıklı hesabı yapar. İndeks, bir kalite eşiği veya yayın onayı belirlemez; etik ya da doğruluk sorunları toplam puandan bağımsız olarak ayrıca işaretlenir.",
+    "scaleLabels": [
+      { "score": 0, "label": "Karşılamıyor", "description": "Kriter karşılanmıyor veya ihlal ediliyor." },
+      { "score": 1, "label": "Zayıf", "description": "Kriter büyük ölçüde eksik; önemli düzeltme gerekir." },
+      { "score": 2, "label": "Kısmen", "description": "Kriter kısmen karşılanıyor; belirgin eksikler var." },
+      { "score": 3, "label": "İyi", "description": "Kriter büyük ölçüde karşılanıyor; küçük iyileştirmeler gerekebilir." },
+      { "score": 4, "label": "Çok iyi", "description": "Kriter tam olarak karşılanıyor." }
+    ],
+    "criteria": [
+      {
+        "id": "visual-identity",
+        "name": "Görsel kimlik uyumu",
+        "weight": 15,
+        "explanation": "Çıktı, marka paleti, tipografi ilkeleri ve görsel yönergelerle uyumlu mu?",
+        "lookFor": [
+          "Ivory, Sand, Sage, Olive, Charcoal paleti dışına çıkılmamış",
+          "Sakin, geniş boşluklu, mat doku odaklı görsel dil",
+          "Kehribar cam, eczane görünümü, bağ/üzüm gibi yasak unsurlar yok",
+          "Metin içeren görsel yönlendirmeleri tasarım aracında eklenecek şekilde kurgulanmış"
+        ],
+        "source": "brand-identity/visual-guidelines.md · color-palette.md"
+      },
+      {
+        "id": "brand-voice",
+        "name": "Marka sesi",
+        "weight": 15,
+        "explanation": "Metin; sakin, zarif, net, sıcak, minimalist ve dürüst ses tonuna uyuyor mu?",
+        "lookFor": [
+          "“Siz” hitabı; ünlem işareti yok",
+          "Yasaklı sözcükler ve aciliyet/satış dili yok",
+          "Birincil slogan doğru: “Güzellik, sadelikte saklı.”",
+          "Deneyim anlatılıyor, iddia öne çıkmıyor"
+        ],
+        "source": "strategy/brand-voice-guide.md"
+      },
+      {
+        "id": "audience-fit",
+        "name": "Hedef kitle uyumu",
+        "weight": 10,
+        "explanation": "İçerik, ilgili personanın (stratejik varsayım) ihtiyaç ve tonuna uygun mu?",
+        "lookFor": [
+          "Persona ve kanal eşleşmesi tutarlı",
+          "Personalar doğrulanmış araştırma gibi sunulmuyor",
+          "Dil ve format hedef kanalın beklentisine uygun"
+        ],
+        "source": "strategy/customer-personas.md · target-audience.md"
+      },
+      {
+        "id": "content-quality",
+        "name": "İçerik kalitesi",
+        "weight": 10,
+        "explanation": "Metin açık, akıcı, yapılandırılmış ve dilbilgisi açısından doğru mu?",
+        "lookFor": [
+          "Türkçe dil bilgisi ve yazım denetimi",
+          "Net yapı (başlıklar, kısa paragraflar) ve okunabilirlik",
+          "Format ve uzunluk sınırlarına uyum (araçla doğrulanmak üzere)"
+        ],
+        "source": "content/ · prompts/prompt-library.md"
+      },
+      {
+        "id": "creativity",
+        "name": "Yaratıcılık ve özgünlük",
+        "weight": 10,
+        "explanation": "Çıktı özgün bir bakış ve ayırt edici bir anlatım sunuyor mu; kalıp ifadelerden ve rakip çağrışımlarından uzak mı?",
+        "lookFor": [
+          "Rakip imza unsurlarının veya sloganlarının çağrışımı yok",
+          "Marka fikrine (sadelik, ritüel) özgü bir bakış var",
+          "Jenerik kozmetik kalıplarına dayanmıyor"
+        ],
+        "source": "strategy/brand-positioning.md · research/market-opportunities.md"
+      },
+      {
+        "id": "campaign-consistency",
+        "name": "Kampanya tutarlılığı",
+        "weight": 10,
+        "explanation": "Çıktı, kampanya özeti ve diğer içeriklerle tutarlı bir bütün oluşturuyor mu?",
+        "lookFor": [
+          "Kampanya temasıyla (Sakin Başlangıç) uyum",
+          "Gönderiler, blog ve prompt setleri arasında ton ve mesaj tutarlılığı",
+          "İçerik sütunu ve takvimdeki yeriyle uyum"
+        ],
+        "source": "strategy/campaign-creative-brief.md · calendar/"
+      },
+      {
+        "id": "ethics-copyright",
+        "name": "Etik ve telif",
+        "weight": 15,
+        "explanation": "Çıktı, sorumlu yapay zekâ ilkelerine, telif ve kişilik haklarına uyuyor mu; yapay zekâ kullanımı açıkça belirtilmiş mi?",
+        "lookFor": [
+          "Kurgusal marka ve yapay zekâ bildirimi mevcut",
+          "Rakip logosu, sloganı, ambalaj düzeni veya imza görseli kopyalanmamış",
+          "Gerçek kişi benzerliği veya ses taklidi yok",
+          "Kırmızı çizgilerden hiçbiri ihlal edilmemiş"
+        ],
+        "source": "quality-control/responsible-ai-checklist.md",
+        "critical": true
+      },
+      {
+        "id": "accuracy",
+        "name": "Bilgi doğruluğu",
+        "weight": 10,
+        "explanation": "Çıktı doğrulanabilir; uydurma iddia, istatistik, sertifika, içerik veya yorum içermiyor mu?",
+        "lookFor": [
+          "Klinik/tıbbi/yüzdesel iddia yok",
+          "SPF, içerik, sertifika, müşteri yorumu uydurulmamış",
+          "Varsayım ve doğrulanmış bilgi ayrı etiketlenmiş",
+          "Ürünler konsept olarak sunuluyor, satışta değil"
+        ],
+        "source": "quality-control/responsible-ai-checklist.md §2–3",
+        "critical": true
+      },
+      {
+        "id": "accessibility",
+        "name": "Erişilebilirlik",
+        "weight": 5,
+        "explanation": "Çıktı erişilebilirlik gereklerini karşılıyor mu (alt metin, okunabilir dil, kontrast)?",
+        "lookFor": [
+          "Türkçe alt metin taslağı mevcut",
+          "Sade ve anlaşılır dil",
+          "Önerilen renk kombinasyonları yeterli kontrastı sağlıyor (bkz. Marka Kimliği)"
+        ],
+        "source": "strategy/frontend-design-specification.md · brand-identity/color-palette.md"
+      }
+    ],
+    "targets": [
+      { "id": "blog", "label": "SEO blog yazısı", "note": "Sade Bir Cilt Bakım Rutini" },
+      { "id": "post-1", "label": "Gönderi 1 — Marka tanıtımı", "note": "Metin taslağı" },
+      { "id": "post-2", "label": "Gönderi 2 — Dew Essence", "note": "Metin taslağı" },
+      { "id": "post-3", "label": "Gönderi 3 — Günlük ritüel", "note": "Metin taslağı" },
+      { "id": "post-6", "label": "Gün 6 — Pinterest pini", "note": "Metin taslağı" },
+      { "id": "post-7", "label": "Gün 7 — Perde arkası", "note": "Metin taslağı" },
+      { "id": "media-images", "label": "Görseller (5)", "note": "Ürün ve koleksiyon görselleri; yalnızca insan puanlayabilir" },
+      { "id": "media-videos", "label": "Videolar (4 klip + film)", "note": "Tamamı izlendikten sonra puanlanmalıdır" },
+      { "id": "media-voiceover", "label": "Seslendirme", "note": "Dinlendikten sonra puanlanmalıdır" },
+      { "id": "project", "label": "Tüm proje", "note": "Genel değerlendirme; metin, belge ve medya çıktılarını kapsar" }
+    ],
+    "flagRule": "Etik ve telif ya da Bilgi doğruluğu kriterinde puan 1 veya daha düşükse, ya da herhangi bir kırmızı çizgi elle işaretlenmişse, toplam puan ne olursa olsun değerlendirme “inceleme gerektiriyor” olarak işaretlenir. Medya (görsel, video, ses) yalnızca tamamı incelendikten sonra puanlanabilir."
+  }
+}

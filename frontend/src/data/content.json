@@ -1,0 +1,638 @@
+{
+  "source": "content/blog/minimal-skincare-routine.md · content/social-media/01-brand-launch.md · 02-dew-essence.md · 03-daily-ritual.md",
+  "blog": {
+    "id": "blog",
+    "slug": "sade-cilt-bakim-rutini",
+    "title": "Sade Bir Cilt Bakım Rutini: Kendinize Ayırdığınız Küçük Bir Ritüel",
+    "status": "Taslak yazıldı · İnsan incelemesi bekliyor · Yayımlanmadı",
+    "pillar": "Sadeliğin Sanatı",
+    "persona": "Deniz",
+    "platform": "Blog",
+    "seo": {
+      "seoTitle": "Sade Cilt Bakım Rutini: Küçük Bir Ritüelin Rehberi | VELORA",
+      "metaDescription": "Sade bir cilt bakım rutini nasıl oluşturulur? Az adımla, sakin ve düzenli bir günlük ritüel için abartısız, genel öneriler.",
+      "slug": "sade-cilt-bakim-rutini",
+      "primaryKeyword": "sade cilt bakım rutini",
+      "secondaryKeywords": ["minimalist cilt bakımı", "günlük cilt bakım rutini", "cilt bakım ritüeli", "az adımlı cilt bakımı", "cilt bakımında sadelik"],
+      "searchVolume": "Araştırma bekliyor (veri uydurulmamıştır)",
+      "charCheck": "Betikle sayıldı (14.12.2026): SEO başlığı 59, meta açıklaması 123 karakter. SERP önizleme aracıyla görsel doğrulama bekliyor.",
+      "wordCount": "Betikle sayıldı (14.12.2026): paragraf ve liste metni 739 kelime; H2/H3 başlıklarıyla 784. Bir SEO aracıyla çapraz doğrulama bekliyor."
+    },
+    "headingOutline": [
+      "H1  Sade Bir Cilt Bakım Rutini: Kendinize Ayırdığınız Küçük Bir Ritüel",
+      "  H2  Sade Bir Cilt Bakım Rutini Ne Anlama Gelir?",
+      "    H3  Az Adım, Daha Net Bir Düzen",
+      "    H3  Ürün Seçerken Sadelik",
+      "  H2  Rutini Bir Ritüele Dönüştürmek",
+      "    H3  Sabah: Sakin Bir Başlangıç",
+      "    H3  Akşam: Günü Yavaşça Kapatmak",
+      "  H2  Az Adımlı Cilt Bakımını Gün İçinde Sürdürmek",
+      "  H2  Sade Rutin Kurarken Küçük Hatırlatmalar",
+      "  H2  VELORA'da Sadelik Anlayışı",
+      "  H2  Sonuç"
+    ],
+    "body": [
+      { "type": "note", "text": "Bu yazı genel bilgilendirme amaçlıdır; tıbbi tavsiye veya tedavi önerisi değildir." },
+      { "type": "p", "text": "Cilt bakımı çoğu zaman uzun listeler, çok sayıda ürün ve sürekli değişen önerilerle anlatılıyor. Oysa bazı günlerde ihtiyaç duyduğumuz şey daha az: net bir düzen, sakin bir tempo ve kendimize ayrılmış kısa bir an. **Sade bir cilt bakım rutini** tam da bu fikre dayanır: az adım, düzenli bir alışkanlık ve size iyi gelen bir deneyim. Bu yazıda, sade bir rutinin nasıl şekillenebileceğine ve bunu bir ritüele dönüştürmenin yollarına genel bir bakış sunuyoruz." },
+      { "type": "h2", "text": "Sade Bir Cilt Bakım Rutini Ne Anlama Gelir?" },
+      { "type": "p", "text": "Sade bir rutin, “hiçbir şey yapmamak” demek değildir. Neye ihtiyaç duyduğunuzu sorgulamak ve gereksiz adımları azaltmak demektir. **Minimalist cilt bakımı** yaklaşımında amaç, raftaki ürün sayısını azaltmaktan çok, her adımın neden orada olduğunu bilmektir." },
+      { "type": "p", "text": "Herkesin cildi, yaşam temposu ve tercihleri farklıdır. Bu nedenle sade rutinin tek bir kalıbı yoktur; kendi ritminize göre şekillenir." },
+      { "type": "h3", "text": "Az Adım, Daha Net Bir Düzen" },
+      { "type": "p", "text": "Günlük bakım adımları genellikle temizleme, nemlendirme ve gün içinde koruma gibi başlıklar altında düşünülür. Bu başlıkları yaşam akışınıza göre sadeleştirmek mümkündür. Önemli olan, uzun süre sürdürebileceğiniz bir düzen kurmaktır." },
+      { "type": "p", "text": "Uzun ve karmaşık bir liste yerine, sabah ve akşam için kısa bir akış belirlemek rutini bir alışkanlığa dönüştürmeyi kolaylaştırabilir. Bir adımı atlamak zorunda kaldığınız günlerde bile düzeninizin bozulmadığını görmek, sadeliğin sunduğu rahatlıklardan biridir." },
+      { "type": "h3", "text": "Ürün Seçerken Sadelik" },
+      { "type": "p", "text": "Yeni bir ürün eklemeden önce kendinize basit bir soru sorabilirsiniz: “Bu, rutinimde hangi ihtiyaca karşılık geliyor?” Birkaç küçük ilke işinizi kolaylaştırabilir:" },
+      { "type": "ul", "items": [
+        "Bir seferde yalnızca bir yeni ürün denemek",
+        "Ürün etiketlerini ve kullanım bilgilerini dikkatle okumak",
+        "Başkalarının rutinini birebir kopyalamak yerine kendi tercihlerinizi gözetmek",
+        "Rahatsızlık hissettiğinizde ürünü bırakmak ve gerekirse bir uzmana danışmak"
+      ] },
+      { "type": "h2", "text": "Rutini Bir Ritüele Dönüştürmek" },
+      { "type": "p", "text": "Rutin ile ritüel arasındaki fark çoğu zaman niyettedir. Rutin bir görev gibi yapılır; ritüel ise bir an olarak yaşanır. **Cilt bakım ritüeli**, aynı adımları aceleyle değil, dikkatle ve keyifle yapmayı içerir. Işığı, dokuyu ve ritmi fark etmek bu deneyimin bir parçasıdır." },
+      { "type": "p", "text": "Bunun için büyük değişikliklere gerek yoktur. Telefonu bir kenara bırakmak, perdeyi aralamak ve birkaç derin nefes almak bile günlük rutini küçük bir molaya çevirebilir." },
+      { "type": "h3", "text": "Sabah: Sakin Bir Başlangıç" },
+      { "type": "p", "text": "Sabah, gün henüz başlamadan kendinize ayırabileceğiniz kısa bir zaman dilimidir. Acele etmeden, mümkünse doğal ışığın yakınında birkaç dakika geçirmek **günlük cilt bakım rutini** için sakin bir başlangıç yaratabilir. Adımları kısa tutun; amaç, güne yavaş ve net başlamaktır." },
+      { "type": "h3", "text": "Akşam: Günü Yavaşça Kapatmak" },
+      { "type": "p", "text": "Akşam ritüeli, günün temposundan çıkıp yavaşlamak için bir fırsat olabilir. Gün boyu biriken yoğunluğu geride bırakmak adına aynı sade adımları tekrar etmek, düzen duygusu verebilir. Işıkları biraz kısmak ve ortamı sakinleştirmek de bu anı destekleyebilir." },
+      { "type": "h2", "text": "Az Adımlı Cilt Bakımını Gün İçinde Sürdürmek" },
+      { "type": "p", "text": "**Az adımlı cilt bakımı**, yalnızca sabah ve akşam anlarına sıkışmak zorunda değildir; günün geri kalanında da sade bir düzen fikrini korumak mümkündür. Rutini bir yük gibi değil, günün doğal bir parçası gibi düşünmek sürdürülebilirliği kolaylaştırabilir. Sade cilt bakım rutini kurmanın en rahatlatıcı yanı, her gün yeniden karar vermek zorunda kalmamaktır." },
+      { "type": "p", "text": "Bazı insanlar bakım adımlarını gündelik alışkanlıklara bağlamayı yararlı bulur: pencereyi açarken ya da kahve hazırlanırken kısa bir mola vermek gibi. Bazıları ise hafta içi ve hafta sonu için farklı bir tempo belirler. Burada doğru ya da yanlış yoktur; önemli olan, kendi yaşamınıza uyan ve sizi yormayan bir akış bulmaktır." },
+      { "type": "p", "text": "Rutininizi zaman zaman gözden geçirmek de sadeliğin bir parçasıdır. Hangi adımın size iyi geldiğini, hangisinin yalnızca alışkanlıktan sürdüğünü sakin bir şekilde sorgulayabilirsiniz. Böylece rutin, bir kontrol listesinden çok kendinizle kurduğunuz sakin bir ilişkiye dönüşür." },
+      { "type": "h2", "text": "Sade Rutin Kurarken Küçük Hatırlatmalar" },
+      { "type": "ul", "items": [
+        "**Acele etmeyin.** Düzen zamanla oturur; hemen mükemmel olmak zorunda değil.",
+        "**Aynı anda çok değişiklik yapmayın.** Küçük ve tek tek adımlar, neyin size uyduğunu anlamayı kolaylaştırır.",
+        "**Kendi ritminizi koruyun.** Sosyal medyadaki ya da çevrenizdeki rutinler size göre olmayabilir.",
+        "**Sürdürülebilirliği önceleyin.** Uygulaması kolay bir düzen, uzun süre sürdürülebilir.",
+        "**Endişeniz varsa uzmana danışın.** Cildinizle ilgili bir rahatsızlık ya da merak ettiğiniz bir durum için bir dermatoloji uzmanına başvurmak en doğru yoldur."
+      ] },
+      { "type": "p", "text": "**Cilt bakımında sadelik**, bir eksiklik değil; bilinçli bir tercihtir. Neyin gerçekten gerekli olduğuna karar verip gerisini bırakmak, hem zihinsel hem pratik bir rahatlama sağlayabilir." },
+      { "type": "h2", "text": "VELORA'da Sadelik Anlayışı" },
+      { "type": "p", "text": "VELORA, eğitim amaçlı kurgusal bir cilt bakımı markasıdır ve “Güzellik, sadelikte saklı.” fikrinden yola çıkar. Koleksiyon, günlük ritüeli sade bir akış olarak düşünen dört konseptten oluşur: **Pure Balance** (yüz temizleyici konsepti), **Dew Essence** (nemlendirici yüz serumu konsepti), **Soft Ritual** (günlük nemlendirici konsepti) ve **Daily Veil** (güneş koruma ürünü konsepti)." },
+      { "type": "p", "text": "Bu ürünler yalnızca konsepttir; satışta değildir. İçerik, formül veya sonuç iddiası taşımazlar. Bunu açıkça söylemek, şeffaflık anlayışımızın bir parçasıdır." },
+      { "type": "h2", "text": "Sonuç" },
+      { "type": "p", "text": "Sade bir cilt bakım rutini, daha az ürün kullanmaktan fazlasıdır: kendinize ayırdığınız küçük bir anı fark etmek, düzeninizi netleştirmek ve gününüze sakin bir ritim katmaktır. Kendi ihtiyaçlarınıza kulak verin, adımlarınızı az ve anlamlı tutun, endişeleriniz olduğunda bir uzmana danışın." },
+      { "type": "p", "text": "Sizin için sakin bir an nasıl görünüyor? Sade ritüeller üzerine yeni içerikler için VELORA'yı takip etmeye devam edin." },
+      { "type": "quote", "text": "Güzellik, sadelikte saklı." }
+    ],
+    "disclosure": "VELORA, eğitim amaçlı kurgusal bir markadır. Bu yazı yapay zekâ desteğiyle hazırlanmıştır ve insan incelemesine tabidir. Tıbbi tavsiye içermez.",
+    "costar": [
+      "# CONTEXT",
+      "You are working on ContentFlow-VELORA, an educational project for a fictional premium skincare brand called VELORA. The brand positioning is \"Quiet Luxury Skincare\" (Sakin Lüks). The brand personality is calm, elegant, clear, warm, minimalist and honest. The primary brand slogan in Turkish is \"Güzellik, sadelikte saklı.\" The product concepts are Dew Essence (hydrating facial serum concept), Soft Ritual (daily moisturizer concept), Pure Balance (facial cleanser concept) and Daily Veil (sun protection product concept). All products are fictional educational concepts and are not for sale.",
+      "",
+      "# OBJECTIVE",
+      "Write an SEO blog article in Turkish of approximately 700-900 words titled \"Sade Bir Cilt Bakım Rutini: Kendinize Ayırdığınız Küçük Bir Ritüel\". The article must help readers understand what a simple skincare routine means and how to turn it into a calm daily ritual, and must end with a brand-appropriate, non-sales call to action.",
+      "",
+      "# STYLE",
+      "Editorial, clear and well-structured, in the style of a thoughtful lifestyle and wellness publication. Use short paragraphs, one H1, H2 and H3 headings, and a few bullet lists. Place the primary keyword \"sade cilt bakım rutini\" naturally (never stuffed) in the introduction, in at least one heading and in the conclusion. Use the secondary keywords naturally: minimalist cilt bakımı, günlük cilt bakım rutini, cilt bakım ritüeli, az adımlı cilt bakımı, cilt bakımında sadelik.",
+      "",
+      "# TONE",
+      "Calm, elegant, warm, honest and minimalist. Never aggressive, urgent or exaggerated. Address the reader with the formal \"siz\". No exclamation marks.",
+      "",
+      "# AUDIENCE",
+      "Persona \"Deniz\": a conscious, research-oriented Turkish-speaking consumer aged around 27 who values transparency and dislikes exaggerated marketing. (This persona is a strategic assumption, not verified research.)",
+      "",
+      "# RESPONSE",
+      "Return the article in Turkish Markdown with: SEO title, meta description (max ~155 characters), URL slug, primary and secondary keywords, heading structure, the full article and a conclusion with a calm CTA. Include a short disclosure that VELORA is an educational fictional brand and that the article is general information, not medical advice.",
+      "",
+      "# CONSTRAINTS",
+      "- Do NOT make clinical, medical, dermatological or treatment claims.",
+      "- Do NOT state or imply efficacy, percentages, \"proven\" results, certifications, dermatologist endorsements, SPF values or ingredient/formulation details.",
+      "- Do NOT invent statistics, studies, sources, customer reviews or search volumes.",
+      "- Do NOT claim the products are available for purchase.",
+      "- Do NOT mention or imitate any competitor brand.",
+      "- Recommend consulting a dermatology professional for skin concerns."
+    ],
+    "promptRecord": [
+      { "label": "Prompt ID", "value": "P-004" },
+      { "label": "Tarih", "value": "13.12.2026" },
+      { "label": "Çerçeve", "value": "CO-STAR" },
+      { "label": "Araç", "value": "Grok Build içindeki yapay zekâ asistanı (model sürümü kullanıcı tarafından doğrulanmalı)" },
+      { "label": "Çalıştırma biçimi", "value": "Asistan tarafından oturumda doğrudan yazım; ayrı araçta yürütülmedi" },
+      { "label": "İnsan incelemesi", "value": "Bekliyor" }
+    ],
+    "seoChecklist": [
+      { "item": "Ana anahtar kelime girişte, başlıkta ve sonuçta geçiyor", "status": "Yazım sırasında uygulandı (insan kontrolü bekliyor)" },
+      { "item": "İkincil anahtar kelimeler doğal biçimde kullanıldı", "status": "Yazım sırasında uygulandı (insan kontrolü bekliyor)" },
+      { "item": "H1/H2/H3 yapısı", "status": "Var" },
+      { "item": "Meta açıklama ve başlık uzunluğu", "status": "Betikle sayıldı (59 / 123 karakter); SERP aracıyla doğrulama bekliyor" },
+      { "item": "Kelime sayısı", "status": "Betikle sayıldı (gövde 739 kelime); SEO aracıyla doğrulama bekliyor" },
+      { "item": "Arama hacmi ve rekabet verisi", "status": "Araştırma bekliyor" },
+      { "item": "İç/dış bağlantı", "status": "Planlanmadı (yayın ortamı yok)" },
+      { "item": "Tıbbi/klinik/etkinlik iddiası yok", "status": "Öz değerlendirme (insan incelemesi bekliyor)" },
+      { "item": "Kurgusal marka bildirimi", "status": "Var" },
+      { "item": "Yapay zekâ kullanım bildirimi", "status": "Var" }
+    ],
+    "review": [
+      { "check": "Klinik/bilimsel/yüzdesel iddia yok", "self": true, "human": "Bekliyor" },
+      { "check": "Sertifika/dermatolog önerisi iddiası yok", "self": true, "human": "Bekliyor" },
+      { "check": "İçerik/formül/SPF bilgisi yok", "self": true, "human": "Bekliyor" },
+      { "check": "Müşteri yorumu/istatistik yok", "self": true, "human": "Bekliyor" },
+      { "check": "Rakip marka adı yok", "self": true, "human": "Bekliyor" },
+      { "check": "Satın alma yönlendirmesi yok", "self": true, "human": "Bekliyor" },
+      { "check": "Uzmana yönlendirme var", "self": true, "human": "Bekliyor" },
+      { "check": "Kurgusal statü bildirimi var", "self": true, "human": "Bekliyor" }
+    ]
+  },
+  "posts": [
+    {
+      "id": "post-1",
+      "slug": "marka-tanitimi",
+      "number": "01",
+      "title": "VELORA Marka Tanıtımı",
+      "promptId": "P-001",
+      "status": "Metin taslağı hazır · Görsel mevcut (koleksiyon kampanya görseli) · İnsan incelemesi bekliyor · Yayımlanmadı",
+      "persona": "Selin (birincil), Elif (ikincil) — stratejik varsayım",
+      "platform": "Instagram",
+      "format": "Feed gönderisi, 4:5 tek görsel",
+      "pillar": "VELORA'yı Keşfedin",
+      "goal": "Marka farkındalığı",
+      "hook": "Güzellik, sadelikte saklı.",
+      "captionParagraphs": [
+        "Güzellik, sadelikte saklı.",
+        "VELORA, cilt bakımını sakin bir ritüele dönüştürme fikrinden doğdu. Az ama özenle düşünülmüş dört konsept; gününüze yavaşlık ve netlik katmak için.",
+        "Sade bir başlangıç. Sakin bir an. Sizin ritminizde.",
+        "Sakin ritüeller için takipte kalın.",
+        "VELORA, eğitim amaçlı kurgusal bir markadır; ürünler yalnızca konsepttir."
+      ],
+      "cta": "Sakin ritüeller için takipte kalın.",
+      "hashtags": ["#VELORA", "#SakinLüks", "#SadeRitüel", "#MinimalistCiltBakımı", "#KurgusalMarka"],
+      "visual": [
+        { "label": "Önerilen görsel", "value": "Kampanya görseli 1 — dört ürün konseptinin koleksiyon sahnesi. Mevcut dosya: velora-collection-campaign.png (ChatGPT Image Generation ile üretildiği kullanıcı tarafından bildirilmiştir). Slogan ve “VELORA SKINCARE” yazısı görselin içindedir." },
+        { "label": "Kompozisyon", "value": "Açık taş yüzey üzerinde dört ambalaj konsepti; geniş negatif alan; yumuşak pencere ışığı" },
+        { "label": "Renk", "value": "Ivory zemin, Sand yüzey, Sage ve Olive detaylar, Charcoal gölge tonları" },
+        { "label": "Oran", "value": "4:5" },
+        { "label": "Kaçınılacaklar", "value": "Kehribar cam, okunabilir sahte etiket metni, gerçek kişi, rakip marka çağrışımı" },
+        { "label": "Metin yerleşimi", "value": "Slogan, tasarım aracında Ivory alana ince serif ile eklenir (yapay zekâ metin üretmez)" }
+      ],
+      "visualPromptRef": "P-007",
+      "altTexts": [
+        { "slide": "Görsel", "text": "Açık taş bir yüzey üzerinde, yumuşak pencere ışığında sıralanmış dört sade, mat kozmetik ambalaj konsepti; geniş boşluklu, sakin bir kompozisyon." }
+      ],
+      "rtf": [
+        "ROLE:",
+        "You are a senior social media copywriter specialising in premium, minimalist skincare brands. You write in natural, polished Turkish. Your voice is calm, elegant, clear, warm, minimalist and honest. You never sound aggressive, urgent or exaggerated.",
+        "",
+        "TASK:",
+        "Write an Instagram feed post introducing VELORA, a fictional educational skincare brand positioned as \"Quiet Luxury Skincare\" (Sakin Lüks).",
+        "- Brand slogan (Turkish, primary): \"Güzellik, sadelikte saklı.\"",
+        "- Brand values: simplicity, transparency, care, quality.",
+        "- Collection (fictional concepts only): Dew Essence (hydrating facial serum concept), Soft Ritual (daily moisturizer concept), Pure Balance (facial cleanser concept), Daily Veil (sun protection product concept).",
+        "- Target persona: Selin, a 38-year-old creative professional who values aesthetics and ritual (strategic assumption).",
+        "- Goal: brand awareness through a calm, honest introduction.",
+        "- Content pillar: Discover VELORA (Turkish name: \"VELORA'yı Keşfedin\").",
+        "Constraints: Do not make clinical, medical or efficacy claims. Do not mention ingredients, formulations, SPF values, certifications, prices, discounts or customer reviews. Do not say the products are available for purchase. Do not mention or imitate any other brand. Use the formal \"siz\". No exclamation marks. Make clear that VELORA is an educational fictional brand and that the products are concepts.",
+        "",
+        "FORMAT:",
+        "- Language: Turkish",
+        "- Length: maximum 90 words for the caption",
+        "- Structure: a one-line hook, two or three short paragraphs, a calm non-sales call to action, then a one-line fictional-brand disclosure",
+        "- At most one emoji (zero preferred)",
+        "- 4 to 5 relevant hashtags",
+        "- Also provide: visual direction and a Turkish alt text draft"
+      ],
+      "review": [
+        { "check": "Klinik/tıbbi/etkinlik iddiası yok", "self": true, "human": "Bekliyor" },
+        { "check": "İçerik/formül/SPF/sertifika/yorum yok", "self": true, "human": "Bekliyor" },
+        { "check": "Satın alma yönlendirmesi/fiyat yok", "self": true, "human": "Bekliyor" },
+        { "check": "Rakip adı/imza unsuru yok", "self": true, "human": "Bekliyor" },
+        { "check": "Ses tonu rehberine uyum (ünlem yok, “siz”)", "self": true, "human": "Bekliyor" },
+        { "check": "Slogan doğru: “Güzellik, sadelikte saklı.”", "self": true, "human": "Bekliyor" },
+        { "check": "Yapay zekâ kullanımı kayda geçti (AI-004)", "self": true, "human": "—" },
+        { "check": "Alt metin hazır; mevcut görsele göre güncel alt metin medya manifestosunda", "self": null, "human": "Bekliyor" }
+      ],
+      "disclosures": [
+        "Kurgusal marka bildirimi: “VELORA, eğitim amaçlı kurgusal bir markadır; ürünler yalnızca konsepttir.” (caption içinde)",
+        "Yapay zekâ bildirimi (yayın notu önerisi): “Bu içerik yapay zekâ desteğiyle hazırlanmıştır.”"
+      ]
+    },
+    {
+      "id": "post-2",
+      "slug": "dew-essence",
+      "number": "02",
+      "title": "Dew Essence Serum Konsepti",
+      "promptId": "P-002",
+      "status": "Metin taslağı hazır · Görsel mevcut (Dew Essence) · İnsan incelemesi bekliyor · Yayımlanmadı",
+      "persona": "Deniz (birincil), Selin (ikincil) — stratejik varsayım",
+      "platform": "Instagram",
+      "format": "Carousel, 3 slayt (4:5)",
+      "pillar": "VELORA'yı Keşfedin",
+      "goal": "Ürün konseptini dürüst ve sakin bir dille tanıtmak",
+      "hook": "Sabaha hafif bir dokunuş.",
+      "slides": [
+        { "slide": "Slayt 1", "text": "Sabaha hafif bir dokunuş." },
+        { "slide": "Slayt 2", "text": "Dew Essence: ferah ve sade bir serum konsepti." },
+        { "slide": "Slayt 3", "text": "Henüz bir konsept. Bunu açıkça söyleriz." }
+      ],
+      "captionParagraphs": [
+        "Sabaha hafif bir dokunuş.",
+        "Dew Essence, VELORA koleksiyonunun nemlendirici yüz serumu konsepti. Ferah, hafif ve sade bir ritüel adımı olarak hayal ettik.",
+        "Burada size bir sonuç vaat etmiyoruz; nasıl bir his yaratmak istediğimizi anlatıyoruz: sakin, ferah, abartısız. Dew Essence bir konsept olduğu için içerik, formül ya da etki iddiası taşımıyor. Bunu açıkça söylemek, şeffaflık anlayışımızın bir parçası.",
+        "Sabah ritüelinizdeki en sakin an hangisi? Yorumlarda paylaşın.",
+        "VELORA, eğitim amaçlı kurgusal bir markadır; Dew Essence yalnızca bir konsepttir."
+      ],
+      "cta": "Sabah ritüelinizdeki en sakin an hangisi? Yorumlarda paylaşın.",
+      "hashtags": ["#VELORA", "#DewEssence", "#SakinLüks", "#SabahRitüeli", "#KurgusalMarka"],
+      "visual": [
+        { "label": "Önerilen görsel", "value": "Kampanya görseli 2 — Dew Essence ürün sahnesi. Mevcut dosya: dew-essence.png (kullanıcı bildirimi: ChatGPT Image Generation). Kapak zeytin yeşili." },
+        { "label": "Ürün tanımı", "value": "Kompakt damlalıklı şişe; buzlu mat Ivory gövde; mat Sage kapak; ince Sage bant" },
+        { "label": "Kompozisyon", "value": "Mat taş yüzey; tek odak; yumuşak yan ışık; bol boşluk" },
+        { "label": "Slayt 1", "value": "Yakın çekim ürün sahnesi" },
+        { "label": "Slayt 2", "value": "Aynı ürün, daha geniş kadraj veya doku/ışık detayı" },
+        { "label": "Slayt 3", "value": "Ivory zeminde tipografik slayt (tasarım aracında hazırlanır)" },
+        { "label": "Oran", "value": "4:5" },
+        { "label": "Kaçınılacaklar", "value": "Okunabilir sahte etiket metni, öncesi/sonrası, cilt üzerinde etki gösterimi, kehribar cam, gerçek kişi" }
+      ],
+      "visualPromptRef": "P-008",
+      "altTexts": [
+        { "slide": "Slayt 1", "text": "Mat taş bir yüzey üzerinde, yumuşak ışıkta duran, Sage renkli kapaklı sade bir damlalıklı serum şişesi konsepti." },
+        { "slide": "Slayt 2", "text": "Aynı serum şişesinin yakın planı; buzlu mat yüzey ve yumuşak gölgeler." },
+        { "slide": "Slayt 3", "text": "Ivory zeminde ince yazı ile “Henüz bir konsept. Bunu açıkça söyleriz.” metni." }
+      ],
+      "rtf": [
+        "ROLE:",
+        "You are a senior social media copywriter for premium, minimalist skincare brands, writing in natural, polished Turkish. Your voice is calm, elegant, clear, warm, minimalist and honest. You are especially careful to describe products through sensory and experiential language, never through efficacy.",
+        "",
+        "TASK:",
+        "Write a 3-slide Instagram carousel (with caption) introducing \"Dew Essence\", the hydrating facial serum concept of the fictional educational brand VELORA (\"Quiet Luxury Skincare\", Turkish slogan: \"Güzellik, sadelikte saklı.\").",
+        "- Target persona: Deniz, a 27-year-old conscious, research-oriented consumer who values transparency and dislikes exaggerated marketing (strategic assumption).",
+        "- Goal: introduce the concept honestly, and show that VELORA's transparency means saying clearly what a concept is and is not.",
+        "- Content pillar: Discover VELORA (\"VELORA'yı Keşfedin\").",
+        "- Describe the concept only through sensory feeling (light, fresh, calm), not results.",
+        "Constraints: Do not make any clinical, medical or efficacy claim. Do not mention ingredients, formulation, concentrations, SPF, certifications, \"proven\" or \"tested\" results, prices or customer reviews. Do not say the product is available for purchase. Do not mention or imitate any other brand. Use the formal \"siz\". No exclamation marks. Clearly state that Dew Essence is only a concept within an educational fictional brand.",
+        "",
+        "FORMAT:",
+        "- Language: Turkish",
+        "- Slides: 3 short slide texts (maximum 12 words each)",
+        "- Caption: maximum 90 words, structured as hook, two short paragraphs, a calm engagement call to action, then a one-line disclosure",
+        "- At most one emoji (zero preferred)",
+        "- 4 to 5 relevant hashtags",
+        "- Also provide: visual direction and Turkish alt text drafts for each slide"
+      ],
+      "review": [
+        { "check": "Klinik/tıbbi/etkinlik iddiası yok", "self": true, "human": "Bekliyor" },
+        { "check": "İçerik/formül/SPF/sertifika/yorum yok", "self": true, "human": "Bekliyor" },
+        { "check": "“Nemlendirici” yalnızca kategori tanımı olarak kullanıldı", "self": true, "human": "Bekliyor" },
+        { "check": "Satın alma yönlendirmesi/fiyat yok", "self": true, "human": "Bekliyor" },
+        { "check": "Rakip adı/imza unsuru yok", "self": true, "human": "Bekliyor" },
+        { "check": "Ses tonu rehberine uyum", "self": true, "human": "Bekliyor" },
+        { "check": "Konsept statüsü açıkça belirtildi", "self": true, "human": "Bekliyor" },
+        { "check": "Alt metinler seçilen görsele göre doğrulanacak", "self": null, "human": "Bekliyor" }
+      ],
+      "disclosures": [
+        "Kurgusal marka bildirimi: “VELORA, eğitim amaçlı kurgusal bir markadır; Dew Essence yalnızca bir konsepttir.” (caption içinde)",
+        "Yapay zekâ bildirimi (yayın notu önerisi): “Bu içerik yapay zekâ desteğiyle hazırlanmıştır.”"
+      ]
+    },
+    {
+      "id": "post-3",
+      "slug": "gunluk-rituel",
+      "number": "03",
+      "title": "Günlük Ritüeliniz — Yaşam Tarzı Kampanyası",
+      "promptId": "P-003",
+      "status": "Metin taslağı hazır · Planlanan ritüel köşesi görseli üretilmedi · İnsan incelemesi bekliyor · Yayımlanmadı",
+      "persona": "Elif (birincil), Selin (ikincil) — stratejik varsayım",
+      "platform": "Instagram",
+      "format": "Carousel, 4 slayt (4:5)",
+      "pillar": "Günlük Ritüeliniz",
+      "goal": "Günlük ritüel fikrini sahiplendirmek; etkileşim ve kaydetme",
+      "hook": "Günün en sessiz iki dakikası sizin olsun.",
+      "slides": [
+        { "slide": "Slayt 1", "text": "Günün en sessiz iki dakikası sizin olsun." },
+        { "slide": "Slayt 2", "text": "Perdeyi aralayın. Işığı fark edin." },
+        { "slide": "Slayt 3", "text": "Telefonu bir kenara bırakın." },
+        { "slide": "Slayt 4", "text": "Küçük bir ritüel, sakin bir gün." }
+      ],
+      "captionParagraphs": [
+        "Günün en sessiz iki dakikası sizin olsun.",
+        "Bir ritüel için uzun bir liste gerekmiyor. Bazen yalnızca bir pencere, biraz ışık ve telefondan uzak iki dakika yeter. Önemli olan, o anı fark etmek.",
+        "VELORA'da ritüeli, acele etmeden ve az adımla yaşanan küçük bir mola olarak düşünüyoruz.",
+        "Sizin küçük ritüeliniz ne? Yorumlara yazın ve ilham olarak kaydedin.",
+        "VELORA, eğitim amaçlı kurgusal bir markadır."
+      ],
+      "cta": "Sizin küçük ritüeliniz ne? Yorumlara yazın ve ilham olarak kaydedin.",
+      "hashtags": ["#VELORA", "#GünlükRitüel", "#SakinLüks", "#SadeYaşam", "#KurgusalMarka"],
+      "visual": [
+        { "label": "Önerilen görsel", "value": "Kampanya görseli 3 — ritüel köşesi sahnesi üretilmedi; mevcut görsellerden alternatif seçimi proje sahibinin onayını bekliyor" },
+        { "label": "Sahne", "value": "Pencere kenarında mat taş yüzey; keten havlu; seramik tabak; ürün konseptlerinden bir veya ikisi geri planda" },
+        { "label": "Işık", "value": "Sabah penceresinden yumuşak gün ışığı" },
+        { "label": "Slayt 1", "value": "Ritüel köşesi geniş kadraj" },
+        { "label": "Slayt 2", "value": "Perdeden süzülen ışık detayı" },
+        { "label": "Slayt 3", "value": "Keten dokusu ve sade bir seramik tabak yakın planı; boş ve sakin bir yüzey (telefon veya ekran görünmez)" },
+        { "label": "Slayt 4", "value": "Slogan: “Güzellik, sadelikte saklı.” (tasarım aracında eklenir)" },
+        { "label": "Oran", "value": "4:5 (Pinterest için 2:3 uyarlama)" },
+        { "label": "Kaçınılacaklar", "value": "Tanınabilir yüz, rakip marka çağrışımı, kalabalık kompozisyon, kehribar cam, sahte etiket metni" }
+      ],
+      "visualPromptRef": "P-009",
+      "altTexts": [
+        { "slide": "Slayt 1", "text": "Pencere kenarında, yumuşak sabah ışığında mat taş bir yüzey; üzerinde keten havlu, seramik tabak ve sade ambalaj konseptleri." },
+        { "slide": "Slayt 2", "text": "Perdeden içeri süzülen yumuşak gün ışığı ve duvarda ince gölgeler." },
+        { "slide": "Slayt 3", "text": "Keten bir dokunun yanında duran sade bir seramik tabak; sakin ve boş bir yüzey." },
+        { "slide": "Slayt 4", "text": "Ivory zeminde ince yazı ile “Güzellik, sadelikte saklı.” sloganı." }
+      ],
+      "rtf": [
+        "ROLE:",
+        "You are a senior lifestyle copywriter for premium, minimalist skincare brands, writing in natural, polished Turkish. Your voice is calm, elegant, clear, warm, minimalist and honest. You create poetic but restrained copy that invites people to slow down, never pressuring them.",
+        "",
+        "TASK:",
+        "Write a 4-slide Instagram carousel (with caption) for the lifestyle campaign \"Your Daily Ritual\" (Turkish pillar name: \"Günlük Ritüeliniz\") of the fictional educational brand VELORA (\"Quiet Luxury Skincare\", Turkish slogan: \"Güzellik, sadelikte saklı.\").",
+        "- Target persona: Elif, a 31-year-old busy corporate professional who wants a simple routine and a calm moment for herself (strategic assumption).",
+        "- Goal: invite the audience to notice their own small daily rituals, encourage comments and saves.",
+        "- Theme: the quietest two minutes of the day; morning and evening moments; light, texture, rhythm.",
+        "- The post is lifestyle-focused: it must not promote a specific product's results.",
+        "Constraints: Do not make clinical, medical or efficacy claims. Do not mention ingredients, formulation, SPF, certifications, prices, discounts, urgency or customer reviews. Do not say any product is available for purchase. Do not mention or imitate any other brand. Use the formal \"siz\". No exclamation marks. Include a one-line disclosure that VELORA is an educational fictional brand.",
+        "",
+        "FORMAT:",
+        "- Language: Turkish",
+        "- Slides: 4 short slide texts (maximum 10 words each)",
+        "- Caption: maximum 90 words, structured as hook, two short paragraphs, a calm engagement call to action, then a one-line disclosure",
+        "- At most one emoji (zero preferred)",
+        "- 4 to 5 relevant hashtags",
+        "- Also provide: visual direction and Turkish alt text drafts for each slide"
+      ],
+      "review": [
+        { "check": "Klinik/tıbbi/etkinlik iddiası yok", "self": true, "human": "Bekliyor" },
+        { "check": "İçerik/formül/SPF/sertifika/yorum yok", "self": true, "human": "Bekliyor" },
+        { "check": "Aciliyet/baskı/satış dili yok", "self": true, "human": "Bekliyor" },
+        { "check": "Rakip adı/imza unsuru yok", "self": true, "human": "Bekliyor" },
+        { "check": "Ses tonu rehberine uyum", "self": true, "human": "Bekliyor" },
+        { "check": "Slayt 3 görseli gerçek kişi/telefon içermiyor (planlama düzeyinde)", "self": true, "human": "Bekliyor" },
+        { "check": "Alt metinler seçilen görsele göre doğrulanacak", "self": null, "human": "Bekliyor" }
+      ],
+      "disclosures": [
+        "Kurgusal marka bildirimi: “VELORA, eğitim amaçlı kurgusal bir markadır.” (caption içinde)",
+        "Yapay zekâ bildirimi (yayın notu önerisi): “Bu içerik yapay zekâ desteğiyle hazırlanmıştır.”"
+      ]
+    },
+    {
+      "id": "post-6",
+      "slug": "pinterest-sade-sabah",
+      "number": "06",
+      "title": "Pinterest Pini — Sade Sabah Ritüelleri",
+      "promptId": "P-012",
+      "status": "Metin taslağı hazır · Pin görseli (2:3 uyarlama) hazırlanmadı · İnsan incelemesi bekliyor · Yayımlanmadı",
+      "persona": "Selin — stratejik varsayım",
+      "platform": "Pinterest",
+      "format": "Dikey pin (2:3)",
+      "pillar": "Sadeliğin Sanatı",
+      "goal": "Keşfedilebilirlik ve blog yazısına yönlendirme",
+      "hook": "Sade sabah ritüelleri: ışık, sessizlik ve az adım.",
+      "captionParagraphs": [
+        "Pin başlığı: Sade Sabah Ritüelleri: Az Adım, Sakin Bir Başlangıç",
+        "Işık, sessizlik ve az adımla kurulan sade bir cilt bakım rutini, sabaha sakin bir başlangıç kazandırabilir. Sade sabah ritüelleri için ilham panosu. VELORA, eğitim amaçlı kurgusal bir markadır.",
+        "Görsel üzeri metin: Sade Sabah Ritüelleri"
+      ],
+      "cta": "Panonuza ekleyin.",
+      "hashtags": [
+        "#SadeSabah",
+        "#KurgusalMarka"
+      ],
+      "visual": [
+        {
+          "label": "Önerilen kaynak görsel",
+          "value": "Mevcut görsellerden soft-ritual.png (3:4, 1086×1448)"
+        },
+        {
+          "label": "Gerekli uyarlama",
+          "value": "Pinterest 2:3 oranı için kırpma veya yeniden düzen gerekir; bu uyarlama henüz yapılmamıştır. Kırpmanın ürün adını ve logoyu kesmeyeceği elle doğrulanmalıdır."
+        },
+        {
+          "label": "Metin",
+          "value": "“Sade Sabah Ritüelleri” tasarım aracında eklenir (yapay zekâ üretmez)"
+        },
+        {
+          "label": "Hedef bağlantı",
+          "value": "Blog yazısı (slug: sade-cilt-bakim-rutini). Yayın ortamı olmadığından gerçek bir URL yoktur; yayın öncesinde eklenmelidir."
+        },
+        {
+          "label": "Karar",
+          "value": "Hangi görselin kullanılacağı proje sahibinin onayını bekler"
+        }
+      ],
+      "visualPromptRef": "—",
+      "altTexts": [
+        {
+          "slide": "Pin",
+          "text": "Mat taş bir yüzeyde duran, zeytin yeşili kapaklı buzlu bir krem kavanozu; arkada zeytin dalı ve duvarda yumuşak gölgeler. Kurgusal VELORA markasının Soft Ritual ürün konsepti."
+        }
+      ],
+      "rtf": [
+        "ROLE:",
+        "You are a senior content writer for premium, minimalist skincare brands, experienced in Pinterest discovery copy, writing in natural, polished Turkish. Your voice is calm, elegant, clear, warm, minimalist and honest.",
+        "",
+        "TASK:",
+        "Write the text for one vertical Pinterest pin (2:3) for the fictional educational brand VELORA (\"Quiet Luxury Skincare\", Turkish slogan: \"Güzellik, sadelikte saklı.\") for the inspiration board \"Sade Sabah Ritüelleri\" (Simple Morning Rituals).",
+        "- Target persona: Selin, an aesthetics- and ritual-oriented user who discovers ideas visually (strategic assumption).",
+        "- Goal: discoverability and a calm invitation to read the related blog article.",
+        "- Content pillar: Sadeliğin Sanatı.",
+        "- Theme: light, quiet and few steps in a morning routine.",
+        "Constraints: Do not make clinical, medical or efficacy claims. Do not mention ingredients, formulation, SPF, certifications, prices, discounts, urgency or customer reviews. Do not say any product is available for purchase. Do not mention or imitate any other brand. Use the formal \"siz\". No exclamation marks. Include a one-line disclosure that VELORA is an educational fictional brand.",
+        "",
+        "FORMAT:",
+        "- Language: Turkish",
+        "- Pin title: maximum 100 characters, with the natural keyword \"sade sabah ritüeli\" or \"sade cilt bakım rutini\"",
+        "- Pin description: 1-2 sentences, natural keywords, no keyword stuffing, no more than 2 hashtags",
+        "- On-image text: maximum 6 words",
+        "- A calm call to action: \"Panonuza ekleyin.\"",
+        "- Also provide: visual direction, Turkish alt text draft"
+      ],
+      "review": [
+        {
+          "check": "Klinik/tıbbi/etkinlik iddiası yok",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "İçerik/formül/SPF/sertifika/yorum yok",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "Aciliyet/baskı/satış dili yok",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "Rakip adı/imza unsuru yok",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "Ses tonu rehberine uyum",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "Pin görseli 2:3 uyarlaması hazır",
+          "self": false,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "Hedef bağlantı (URL) mevcut",
+          "self": false,
+          "human": "Bekliyor"
+        }
+      ],
+      "disclosures": [
+        "Kurgusal marka bildirimi: “VELORA, eğitim amaçlı kurgusal bir markadır.” (açıklama içinde)",
+        "Yapay zekâ bildirimi (yayın notu önerisi): “Bu içerik yapay zekâ desteğiyle hazırlanmıştır.”",
+        "Bu içerik yayımlanmamıştır."
+      ]
+    },
+    {
+      "id": "post-7",
+      "slug": "perde-arkasi-yapay-zeka-sureci",
+      "number": "07",
+      "title": "Güzelliğin Perde Arkası — Yapay Zekâ Üretim Süreci",
+      "promptId": "P-013",
+      "status": "Metin taslağı hazır · Tipografik slaytlar tasarlanmadı · İnsan incelemesi bekliyor · Yayımlanmadı",
+      "persona": "Deniz — stratejik varsayım",
+      "platform": "Instagram",
+      "format": "Carousel, 4 slayt (4:5, tipografik)",
+      "pillar": "Güzelliğin Perde Arkası",
+      "goal": "Güven ve şeffaflık; üretim sürecinin açıkça anlatılması",
+      "hook": "Bu kampanya nasıl hazırlandı?",
+      "slides": [
+        {
+          "slide": "Slayt 1",
+          "text": "Bu kampanya nasıl hazırlandı?"
+        },
+        {
+          "slide": "Slayt 2",
+          "text": "Görseller, video ve ses yapay zekâ araçlarıyla üretildi."
+        },
+        {
+          "slide": "Slayt 3",
+          "text": "Seçimi ve kurguyu insan yaptı."
+        },
+        {
+          "slide": "Slayt 4",
+          "text": "İddia yok; sakin bir deneyim var."
+        }
+      ],
+      "captionParagraphs": [
+        "Bu kampanya nasıl hazırlandı?",
+        "VELORA'nın görselleri, filmi ve seslendirmesi yapay zekâ araçlarıyla üretildi. Hangi sahnenin kullanılacağına, filmin nasıl kurgulanacağına ise insan karar verdi. Bunu açıkça söylemek, şeffaflık anlayışımızın bir parçası.",
+        "Ürünlerimiz yalnızca birer konsept; sonuç vaat etmiyoruz. Bunun yerine sakin bir deneyim anlatıyoruz.",
+        "Perde arkasında merak ettiğiniz bir şey var mı? Sorularınızı yorumlara yazın.",
+        "VELORA, eğitim amaçlı kurgusal bir markadır."
+      ],
+      "cta": "Perde arkasında merak ettiğiniz bir şey var mı? Sorularınızı yorumlara yazın.",
+      "hashtags": [
+        "#VELORA",
+        "#PerdeArkası",
+        "#ŞeffafLüks",
+        "#YapayZekâ",
+        "#KurgusalMarka"
+      ],
+      "visual": [
+        {
+          "label": "Stil",
+          "value": "Ivory (#F5F0E8) zeminde ince serif tipografi; Charcoal/Olive metin; geniş boşluk"
+        },
+        {
+          "label": "Slayt 1–4",
+          "value": "Yalnızca tipografi; slayt 4'te slogan “Güzellik, sadelikte saklı.”"
+        },
+        {
+          "label": "Durum",
+          "value": "Slaytlar tasarlanmadı; tasarım aracında hazırlanması gerekir"
+        },
+        {
+          "label": "Süreç bilgisi kaynağı",
+          "value": "Kullanıcı bildirimi (dosya meta verisiyle doğrulanmamıştır): görseller ChatGPT Image Generation; video Higgsfield AI üzerinde Grok Imagine 1.5 Lite; seslendirme Higgsfield üzerinden ElevenLabs v4 (ses profili: Liza); montaj CapCut Online. Herkese açık gönderide araç adları zorunlu değildir."
+        },
+        {
+          "label": "Kaçınılacaklar",
+          "value": "Araç logoları, ekran görüntüsü, kişi görüntüsü"
+        }
+      ],
+      "visualPromptRef": "—",
+      "altTexts": [
+        {
+          "slide": "Slayt 1",
+          "text": "Ivory zeminde ince yazı ile “Bu kampanya nasıl hazırlandı?” sorusu."
+        },
+        {
+          "slide": "Slayt 2",
+          "text": "Ivory zeminde ince yazı ile “Görseller, video ve ses yapay zekâ araçlarıyla üretildi.” cümlesi."
+        },
+        {
+          "slide": "Slayt 3",
+          "text": "Ivory zeminde ince yazı ile “Seçimi ve kurguyu insan yaptı.” cümlesi."
+        },
+        {
+          "slide": "Slayt 4",
+          "text": "Ivory zeminde ince yazı ile “İddia yok; sakin bir deneyim var.” ve “Güzellik, sadelikte saklı.” sloganı."
+        }
+      ],
+      "rtf": [
+        "ROLE:",
+        "You are a senior brand storyteller for premium, minimalist skincare brands, writing in natural, polished Turkish. Your voice is calm, elegant, clear, warm, minimalist and honest. You value transparency and never overstate.",
+        "",
+        "TASK:",
+        "Write a 4-slide typographic Instagram carousel (with caption) for the pillar \"Güzelliğin Perde Arkası\" (Behind the Beauty) of the fictional educational brand VELORA (\"Quiet Luxury Skincare\", Turkish slogan: \"Güzellik, sadelikte saklı.\").",
+        "- Target persona: Deniz, a conscious, research-oriented consumer who values transparency (strategic assumption).",
+        "- Goal: build trust by openly explaining that the campaign's images, film and voiceover were created with AI tools and that selection and editing were done by people.",
+        "- Facts you may use (do not add others): visuals, video and voiceover were created with AI tools; the film was edited by a person; VELORA and its products are fictional educational concepts.",
+        "Constraints: Do not invent process details, timings, tool settings, quality claims, customer reviews or statistics. Do not make clinical, medical or efficacy claims. Do not mention ingredients, SPF, certifications, prices or availability for purchase. Do not mention or imitate any other brand. Use the formal \"siz\". No exclamation marks. Include a one-line disclosure that VELORA is an educational fictional brand.",
+        "",
+        "FORMAT:",
+        "- Language: Turkish",
+        "- Slides: 4 short slide texts (maximum 10 words each)",
+        "- Caption: maximum 90 words, structured as hook, two short paragraphs, a calm engagement call to action, then a one-line disclosure",
+        "- At most one emoji (zero preferred)",
+        "- 4 to 5 relevant hashtags",
+        "- Also provide: visual direction (typographic, ivory background) and Turkish alt text drafts for each slide"
+      ],
+      "review": [
+        {
+          "check": "Klinik/tıbbi/etkinlik iddiası yok",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "İçerik/formül/SPF/sertifika/yorum yok",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "Aciliyet/baskı/satış dili yok",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "Rakip adı/imza unsuru yok",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "Ses tonu rehberine uyum",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "Süreç anlatımı yalnızca kullanıcının bildirdiği bilgilere dayanıyor",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "Yapay zekâ kullanımı açıkça belirtiliyor",
+          "self": true,
+          "human": "Bekliyor"
+        },
+        {
+          "check": "Tipografik slaytlar tasarlandı",
+          "self": false,
+          "human": "Bekliyor"
+        }
+      ],
+      "disclosures": [
+        "Kurgusal marka bildirimi: “VELORA, eğitim amaçlı kurgusal bir markadır.” (caption içinde)",
+        "Yapay zekâ bildirimi (yayın notu önerisi): “Bu içerik yapay zekâ desteğiyle hazırlanmıştır.”",
+        "Bu içerik yayımlanmamıştır."
+      ]
+    }
+  ]
+}

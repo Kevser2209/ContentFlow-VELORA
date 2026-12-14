@@ -1,0 +1,140 @@
+{
+  "source": "calendar/7-day-content-calendar.md · calendar/7-day-content-calendar.csv",
+  "notice": "Bu takvim bir planlama alıştırmasıdır. Hiçbir içerik yayımlanmamıştır; kamuya yayın bu eğitim projesinde gerekli de değildir. Aşağıdaki durum işaretleri yalnızca bu tarayıcıda saklanan yerel planlama notlarıdır; gerçek bir yayın veya zamanlama anlamına gelmez. Belgedeki “yayın durumu” metni değiştirilmez.",
+  "kpiNote": "“Önerilen KPI” yalnızca izlenecek metrik türlerini belirtir. Referans veri bulunmadığı için sayısal hedef verilmemiştir.",
+  "statusOptions": [
+    { "id": "planned", "label": "Planlandı", "hint": "Konu ve format belirlendi; içerik yazılmadı." },
+    { "id": "draft", "label": "Taslak hazır", "hint": "Metin veya hazırlık taslağı belgede mevcut." },
+    { "id": "review", "label": "İncelemede", "hint": "İnsan incelemesi sürüyor (yerel not)." },
+    { "id": "approved", "label": "Onaylandı", "hint": "İnsan incelemesinden geçtiği yerel olarak işaretlendi." },
+    { "id": "ready", "label": "Yayına hazır", "hint": "Yayın için hazır olduğu yerel olarak işaretlendi. Yayımlandığı anlamına gelmez." }
+  ],
+  "entries": [
+    {
+      "day": 1,
+      "pillar": "VELORA'yı Keşfedin",
+      "persona": "Selin",
+      "platform": "Instagram",
+      "format": "Feed gönderisi (4:5 tek görsel)",
+      "topic": "Marka tanıtımı: \"Güzellik, sadelikte saklı.\"",
+      "objective": "Marka farkındalığı",
+      "cta": "Sakin ritüeller için takipte kalın.",
+      "visual": "Kampanya görseli 1 (koleksiyon sahnesi) — mevcut: velora-collection-campaign.png",
+      "kpi": "Erişim, profil ziyareti, takip",
+      "documentStatus": "Metin taslağı hazır; görsel mevcut; yayımlanmadı",
+      "defaultStatus": "draft",
+      "contentRef": "post-1"
+    },
+    {
+      "day": 2,
+      "pillar": "VELORA'yı Keşfedin",
+      "persona": "Deniz",
+      "platform": "Instagram",
+      "format": "Carousel (3 slayt)",
+      "topic": "Dew Essence serum konsepti",
+      "objective": "Konsepti dürüstçe tanıtmak",
+      "cta": "Sabah ritüelinizdeki sakin an hangisi? Yorumlarda paylaşın.",
+      "visual": "Kampanya görseli 2 (Dew Essence) — mevcut: dew-essence.png",
+      "kpi": "Kaydetme, yorum, paylaşım",
+      "documentStatus": "Metin taslağı hazır; görsel mevcut; yayımlanmadı",
+      "defaultStatus": "draft",
+      "contentRef": "post-2"
+    },
+    {
+      "day": 3,
+      "pillar": "Günlük Ritüeliniz",
+      "persona": "Elif",
+      "platform": "Instagram",
+      "format": "Carousel (4 slayt)",
+      "topic": "Günün en sessiz iki dakikası",
+      "objective": "Ritüel fikrini sahiplendirmek",
+      "cta": "Küçük ritüelinizi yorumlara yazın, gönderiyi kaydedin.",
+      "visual": "Kampanya görseli 3 (ritüel köşesi) — üretilmedi; alternatif seçimi onay bekliyor (mevcut: soft-ritual.png, velora-collection-campaign.png)",
+      "kpi": "Yorum, kaydetme, paylaşım",
+      "documentStatus": "Metin taslağı hazır; ritüel köşesi görseli üretilmedi; yayımlanmadı",
+      "defaultStatus": "draft",
+      "contentRef": "post-3"
+    },
+    {
+      "day": 4,
+      "pillar": "Sadeliğin Sanatı",
+      "persona": "Deniz",
+      "platform": "Blog",
+      "format": "SEO blog yazısı (~740 kelime gövde)",
+      "topic": "Sade bir cilt bakım rutini",
+      "objective": "Bilgilendirme ve arama trafiği",
+      "cta": "Yazının tamamını okuyun.",
+      "visual": "Blog kapak görseli — hazırlanmadı (mevcut görsellerden uyarlama onay bekliyor)",
+      "kpi": "Oturum, okuma süresi, kaydırma derinliği",
+      "documentStatus": "Yazı taslağı hazır; insan incelemesi bekliyor; kapak görseli hazırlanmadı; yayımlanmadı",
+      "defaultStatus": "draft",
+      "contentRef": "blog"
+    },
+    {
+      "day": 5,
+      "pillar": "Günlük Ritüeliniz",
+      "persona": "Elif, Selin",
+      "platform": "Instagram Reels",
+      "format": "Dikey video (15–20 sn)",
+      "topic": "Sakin başlangıç: tanıtım filmi",
+      "objective": "Ritüel anlatısını harekete geçirmek",
+      "cta": "İzleyin ve ilham olarak kaydedin.",
+      "visual": "Tanıtım videosu — mevcut: VELORA_Promotional_Video.mp4 (20,2 sn, 720×976) ve Türkçe seslendirme",
+      "kpi": "İzlenme, izlenme tamamlama, kaydetme",
+      "documentStatus": "Video ve seslendirme mevcut; video süresi 20,199 sn ile 15–20 sn hedefinin yaklaşık 0,2 sn üstünde; Reels 9:16 uyumu ve montaj doğrulaması bekliyor; yayımlanmadı",
+      "defaultStatus": "draft",
+      "contentRef": null,
+      "contentNote": "Video ve seslendirme dosyaları Kampanya Galerisi'nde. Bildirilen araçlar: Higgsfield AI / Grok Imagine 1.5 Lite, ElevenLabs v4, CapCut Online (kullanıcı bildirimi). Planlanan promptlar: P-010, P-011."
+    },
+    {
+      "day": 6,
+      "pillar": "Sadeliğin Sanatı",
+      "persona": "Selin",
+      "platform": "Pinterest",
+      "format": "Dikey pin (2:3)",
+      "topic": "\"Sade Sabah Ritüelleri\" ilham panosu",
+      "objective": "Keşfedilebilirlik, blog yönlendirmesi",
+      "cta": "Panonuza ekleyin.",
+      "visual": "2:3 pin görseli — hazırlanmadı (öneri: mevcut soft-ritual.png'den uyarlama; onay bekliyor)",
+      "kpi": "Pin kaydı, bağlantı tıklaması",
+      "documentStatus": "Pin metni taslağı hazır; 2:3 görsel hazırlanmadı; yayımlanmadı",
+      "defaultStatus": "draft",
+      "contentRef": "post-6"
+    },
+    {
+      "day": 7,
+      "pillar": "Güzelliğin Perde Arkası",
+      "persona": "Deniz",
+      "platform": "Instagram",
+      "format": "Carousel (4 slayt, tipografik)",
+      "topic": "Yapay zekâ ile nasıl ürettik? Üretim sürecinde şeffaflık",
+      "objective": "Güven ve şeffaflık",
+      "cta": "Sorularınızı yorumlara yazın.",
+      "visual": "Ivory zeminli tipografik slaytlar — tasarlanmadı",
+      "kpi": "Yorum, kaydetme, soru sayısı",
+      "documentStatus": "Metin taslağı hazır; slaytlar tasarlanmadı; yayımlanmadı",
+      "defaultStatus": "draft",
+      "contentRef": "post-7"
+    }
+  ],
+  "distribution": [
+    { "pillar": "Sadeliğin Sanatı", "days": "4, 6", "count": 2, "actual": "~%29", "target": "%30" },
+    { "pillar": "Günlük Ritüeliniz", "days": "3, 5", "count": 2, "actual": "~%29", "target": "%30" },
+    { "pillar": "VELORA'yı Keşfedin", "days": "1, 2", "count": 2, "actual": "~%29", "target": "%25" },
+    { "pillar": "Güzelliğin Perde Arkası", "days": "7", "count": 1, "actual": "~%14", "target": "%15" }
+  ],
+  "distributionNote": "Yedi kalemlik takvim yüzdeleri birebir yansıtamaz; hedef paylar planlama dağılımıdır, ölçülmüş tercih değildir.",
+  "platforms": [
+    { "platform": "Instagram (feed/carousel)", "count": "4 (Gün 1, 2, 3, 7)" },
+    { "platform": "Instagram Reels", "count": "1 (Gün 5)" },
+    { "platform": "Pinterest", "count": "1 (Gün 6)" },
+    { "platform": "Blog", "count": "1 (Gün 4)" }
+  ],
+  "preChecks": [
+    "Ses tonu rehberi kontrolü",
+    "Sorumlu yapay zekâ kontrol listesi",
+    "Kurgusal marka bildirimi",
+    "Türkçe alt metin ve altyazı",
+    "İnsan incelemesi ve onayı"
+  ]
+}

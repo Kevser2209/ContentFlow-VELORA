@@ -1,0 +1,650 @@
+{
+  "source": "PROJECT_PLAN.md · reports/ai-usage-log.md · README.md",
+  "disclosure": "VELORA eğitim amaçlı kurgusal bir markadır. Yazılı çıktılar yapay zekâ desteğiyle taslak olarak hazırlanmıştır; görseller, videolar ve seslendirme yapay zekâ araçlarıyla üretilmiştir (araç bilgileri kullanıcı bildirimidir). Hiçbir içerik için insan onayı kaydı yoktur. Kamuya yayın bu eğitim projesinin gereği değildir; hiçbir içerik yayımlanmamıştır.",
+  "phases": [
+    {
+      "id": "0",
+      "title": "Temel kurulum",
+      "outputs": "Klasör yapısı, 12 başlangıç belgesi",
+      "status": "Tamamlandı"
+    },
+    {
+      "id": "1",
+      "title": "Rakip araştırması",
+      "outputs": "Kaynak kaydı, rakip analizi, fırsat hipotezleri",
+      "status": "Yazılı çıktılar tamam; resmî kaynak incelemesi ChatGPT tarafından yapıldı (14.12.2026); bazı alanlar yapılmadı",
+      "note": "Sekiz resmî kaynak (S01–S08), kullanıcıya göre ChatGPT tarafından 14.12.2026'da iddia düzeyinde incelendi: 16 iddiadan 13'ü doğrulandı, 1'i düzeltmeyle doğrulandı, 1'i kısmen desteklendi, 1'i doğrulanamadı. Yerel asistan sayfaları ziyaret etmedi. Tam görsel, ton, sosyal medya ve tüketici araştırması yapılmadı."
+    },
+    {
+      "id": "2",
+      "title": "Marka stratejisi ve ses",
+      "outputs": "Ses tonu rehberi, içerik sütunları, kanal, SWOT, görsel yönergeler, strateji özeti, tek sayfalık ses rehberi",
+      "status": "Yazılı çıktılar tamam",
+      "note": "Strateji özeti ve tek sayfalık ses rehberi 14.12.2026'da mevcut belgelerden derlendi (AI-014); insan onayı bekliyor."
+    },
+    {
+      "id": "3",
+      "title": "İçerik üretimi (yazılı)",
+      "outputs": "Takvim, blog yazısı, 3 Instagram gönderisi, Gün 6 Pinterest pini, Gün 7 perde arkası gönderisi",
+      "status": "Taslaklar tamam; insan incelemesi bekliyor"
+    },
+    {
+      "id": "4",
+      "title": "Üretim hazırlığı",
+      "outputs": "Logo/ambalaj/görsel/video/ses promptları ve brief",
+      "status": "Hazırlık tamam (planlama taslakları olarak korunur)"
+    },
+    {
+      "id": "5",
+      "title": "Medya üretimi",
+      "outputs": "5 görsel, 4 klip, nihai reklam filmi, Türkçe seslendirme, 2 logo PNG dosyası",
+      "status": "Üretildi (kullanıcı tarafından); vektör logo, blog kapağı, Pinterest 2:3 görseli, ritüel köşesi görseli ve Daily Veil videosu yok",
+      "note": "Araç bilgileri kullanıcı bildirimidir; gerçek üretim promptları kayıtlı değildir."
+    },
+    {
+      "id": "6",
+      "title": "Kalite ve etik (resmî 4. aşamaya karşılık gelir)",
+      "outputs": "Etik/telif incelemesi, prompt çalıştırma kayıtları",
+      "status": "Kısmi: asistan gözlemleri ve kontrol listesi var; araç/lisans koşulları, dinleme/izleme ve insan incelemesi bekliyor. Tescil ve tersine görsel arama isteğe bağlıdır ve yapılmadı."
+    },
+    {
+      "id": "7",
+      "title": "Teslim",
+      "outputs": "Final raporu ve uyum denetimi (sunum resmî teslimat değildir)",
+      "status": "Final raporu ve uyum denetimi yazıldı; sunum resmî teslimat değildir ve hazırlanmadı; yayın yapılmadı"
+    },
+    {
+      "id": "F",
+      "title": "VELORA Creative Studio (ön yüz)",
+      "outputs": "Tasarım spesifikasyonu, özellik planı, arayüz uygulaması",
+      "status": "Uygulama yazıldı; tip denetimi ve üretim derlemesi başarılı; tarayıcıda kısmi kontrol yapıldı",
+      "note": "Kod asistan tarafından yazıldı. 14.12.2026: tsc --noEmit ve npm run build başarılı; yerleşik tarayıcıda yönlendirme, medya yükleme ve mobil taşma kontrol edildi. Otomatik test paketi yoktur; gerçek cihaz, Safari/Firefox ve erişilebilirlik denetimi yapılmadı."
+    }
+  ],
+  "aiLog": [
+    {
+      "id": "AI-001",
+      "date": "13.12.2026",
+      "phase": "Faz 0 — Temel kurulum",
+      "tool": "Grok Build içindeki yapay zekâ kodlama asistanı (model sürümü kullanıcı tarafından doğrulanmalı)",
+      "purpose": "Başlangıç belgelerinin taslaklarını oluşturmak",
+      "input": "Kullanıcının proje yönergesi (marka kararları, kısıtlar, klasör yapısı)",
+      "output": "12 Markdown belgesi (README, PROJECT_PLAN, marka, strateji, prompt ve kalite belgeleri)",
+      "media": "Yok",
+      "verification": "Taslak. Araştırma bulgusu içermez; varsayımlar etiketlenmiştir. İçerik kullanıcı tarafından gözden geçirilmelidir.",
+      "risks": "Taslak metinlerde yanlışlık olabilir; stratejik varsayımlar araştırmayla doğrulanmalıdır."
+    },
+    {
+      "id": "AI-002",
+      "date": "13.12.2026",
+      "phase": "Faz 1 — Rakip araştırması",
+      "tool": "ChatGPT (kullanıcı tarafından kullanıldı; bu projedeki asistan tarafından çalıştırılmadı)",
+      "purpose": "Aesop, The Ordinary, Caudalie ve LANEIGE için resmî kaynakların bulunması ve gözlemlerin çıkarılması",
+      "input": "Bu projede mevcut değil; kullanıcının verdiği prompt ve yanıtın tam metni kayda geçirilmemiştir.",
+      "output": "8 kaynak (S01–S08) ve gözlem listesi; kullanıcı tarafından bu projeye aktarıldı",
+      "media": "Yok",
+      "verification": "🟠 13.12.2026'daki ilk aktarım bu projedeki asistan tarafından bağımsız olarak doğrulanmadı; sayfalar doğrudan ziyaret edilmedi. 14.12.2026'daki resmî kaynak incelemesi için bkz. AI-016.",
+      "risks": "Kaynaklar marka sahibine aittir; ürün etkinliğinin bağımsız doğrulaması değildir."
+    },
+    {
+      "id": "AI-003",
+      "date": "13.12.2026",
+      "phase": "Faz 1–2 — Rakip analizi ve marka stratejisi",
+      "tool": "Grok Build içindeki yapay zekâ asistanı",
+      "purpose": "Aktarılmış kaynak gözlemlerini yapılandırmak; strateji belgelerinin taslağını yazmak",
+      "input": "Kullanıcının Faz 1–2 yönergesi; ayrı bir araçta çalıştırılan prompt yoktur.",
+      "output": "Kaynak kaydı, rakip analizi, pazar fırsatları, ses tonu rehberi, içerik sütunları, kanal stratejisi, SWOT, görsel yönergeler",
+      "media": "Yok",
+      "verification": "Gözlemler yalnızca kullanıcı tarafından aktarılanlarla sınırlıydı (13.12.2026 sürümü; sonraki güncelleme için bkz. AI-016); yorumlar etiketli; doğrulanmamış rakip zayıflığı, sayısal veri, fiyat veya kaynak URL'si uydurulmadı.",
+      "risks": "Yorumların kanıt sanılması; aktarılmış kaynaklara aşırı güven."
+    },
+    {
+      "id": "AI-004",
+      "date": "13.12.2026",
+      "phase": "Faz 3 — İçerik üretimi (yazılı)",
+      "tool": "Grok Build içindeki yapay zekâ asistanı",
+      "purpose": "Takvim, SEO blog yazısı ve 3 sosyal medya gönderisi metinleri",
+      "input": "P-001, P-002, P-003 (RTF) ve P-004 (CO-STAR). Promptlar ayrı bir araçta çalıştırılmamıştır; asistan metinleri oturumda doğrudan yazmıştır.",
+      "output": "7 günlük takvim (MD + CSV), blog yazısı, 3 sosyal medya gönderisi",
+      "media": "Yok",
+      "verification": "Öz değerlendirme yapıldı; kelime sayısı ve SEO meta uzunluğu araçla doğrulanmadı. İnsan incelemesi bekliyor. Yayımlanmadı.",
+      "risks": "Dilbilgisi/ton hataları; kanal etkinliği varsayımları."
+    },
+    {
+      "id": "AI-005",
+      "date": "13.12.2026",
+      "phase": "Faz 4 — Üretim hazırlığı",
+      "tool": "Grok Build içindeki yapay zekâ asistanı",
+      "purpose": "Logo, ambalaj, görseller, video ve seslendirme için brief ve prompt yazımı",
+      "input": "Kullanıcı yönergesi; promptlar P-005 … P-011",
+      "output": "Kampanya brief'i, görsel, video ve seslendirme üretim promptları",
+      "media": "Bu kayıt anında yapılmadı (sonradan kullanıcı tarafından üretildi: AI-007…AI-010).",
+      "verification": "Kayıt anında araç seçilmemişti; lisans ve kullanım koşulları hâlâ kontrol edilmedi.",
+      "risks": "Araç çıktılarında metin hatası, ambalaj tutarsızlığı, ses telaffuz hatası."
+    },
+    {
+      "id": "AI-006",
+      "date": "13.12.2026",
+      "phase": "Faz F — VELORA Creative Studio",
+      "tool": "Grok Build içindeki yapay zekâ asistanı",
+      "purpose": "Mevcut proje belgelerini gösteren ön yüz uygulamasının kaynak dosyalarını yazmak",
+      "input": "Kullanıcının uygulama yönergesi; mevcut Markdown ve CSV belgeleri içerik kaynağıdır.",
+      "output": "frontend/ klasöründe React + Vite + TypeScript uygulaması ve JSON içerik dosyaları (eşleme: frontend/CONTENT_MAPPING.md)",
+      "media": "Yok",
+      "verification": "Yazım anında derlenmedi. Sonradan (AI-012, 14.12.2026) tsc --noEmit ve npm run build çalıştırıldı ve başarılı oldu.",
+      "risks": "Derleme hataları, JSON ile belge arasında kopyalama sapmaları, tarayıcıda test edilmemiş etkileşimler."
+    },
+    {
+      "id": "AI-007",
+      "date": "13–14.12.2026",
+      "phase": "Faz 5 — Medya üretimi",
+      "tool": "ChatGPT Image Generation (kullanıcı bildirimi)",
+      "purpose": "Dört ürün görseli ve bir koleksiyon kampanya görseli",
+      "input": "Gerçek promptlar projede kayıtlı değil; kullanıcıdan istenecek.",
+      "output": "assets/images/ altında 5 PNG (dew-essence, soft-ritual, pure-balance, daily-veil, koleksiyon kampanyası)",
+      "media": "Evet — 5 görsel dosyası mevcut.",
+      "verification": "Asistan görsellere baktı: VELORA yazımı ve ürün adları doğru okunuyor; yüz yok. Tersine görsel arama, benzerlik ve tescil incelemesi yapılmadı.",
+      "risks": "Logo, kapak renkleri ve metin ilk kararlardan ayrışır (tasarım revizyonu, onay bekliyor); araç kullanım koşulları kontrol edilmedi."
+    },
+    {
+      "id": "AI-008",
+      "date": "14.12.2026",
+      "phase": "Faz 5 — Medya üretimi",
+      "tool": "Higgsfield AI platformu · Grok Imagine 1.5 Lite (kullanıcı bildirimi)",
+      "purpose": "Üç ürün klibi ve bir koleksiyon klibi",
+      "input": "Gerçek promptlar projede kayıtlı değil; kullanıcıdan istenecek.",
+      "output": "assets/video/ altında 4 MP4 (01–04, her biri 5,04 sn)",
+      "media": "Evet — 4 klip mevcut; Daily Veil için klip yok.",
+      "verification": "Yalnızca ilk kareler incelendi; tüm kareler izlenmedi.",
+      "risks": "Oranlar 9:16 değil; platform ve model kullanım koşulları kontrol edilmedi."
+    },
+    {
+      "id": "AI-009",
+      "date": "14.12.2026",
+      "phase": "Faz 5 — Medya üretimi",
+      "tool": "ElevenLabs v4, Higgsfield üzerinden · profil Liza · Stability %50 · Similarity %75 · MP3 (kullanıcı bildirimi)",
+      "purpose": "Türkçe yapay zekâ seslendirmesi",
+      "input": "Seslendirmeye girilen gerçek metin kayıtlı değil; planlanan metin P-011'dedir.",
+      "output": "assets/audio/velora-voiceover-tr.mp3 (14,2 sn, 128 kbps, mono)",
+      "media": "Evet — 1 ses dosyası mevcut.",
+      "verification": "Yalnızca dosya meta verisi okundu; ses dinlenmedi.",
+      "risks": "Telaffuz ve metin doğruluğu bilinmiyor; ses profilinin hazır ses olduğu doğrulanmalı; kullanım koşulları kontrol edilmedi."
+    },
+    {
+      "id": "AI-010",
+      "date": "14.12.2026",
+      "phase": "Faz 5 — Montaj",
+      "tool": "CapCut Online (kullanıcı bildirimi)",
+      "purpose": "Nihai reklam filmi montajı",
+      "input": "Kullanıcı kurgusu; müzik, şablon ve altyazı bilgisi kayıtlı değil.",
+      "output": "assets/video/VELORA_Promotional_Video.mp4 (20,2 sn, 720×976)",
+      "media": "Evet — 1 nihai film mevcut.",
+      "verification": "Yalnızca ilk kare ve meta veri incelendi; gömülü ses, altyazı ve kurgusal marka notu doğrulanmadı.",
+      "risks": "Müzik/şablon lisansı bilinmiyor; oran 9:16 değil."
+    },
+    {
+      "id": "AI-011",
+      "date": "14.12.2026",
+      "phase": "Faz 3 — Yazılı içerik tamamlama",
+      "tool": "Grok Build içindeki yapay zekâ asistanı",
+      "purpose": "Gün 6 Pinterest pin metni, Gün 7 perde arkası içeriği, blog yazısına bir bölüm ve SEO kontrolü",
+      "input": "P-012, P-013 ve P-004; ayrı bir araçta çalıştırılmadı.",
+      "output": "content/social-media/06-…, 07-… ve güncellenen blog yazısı",
+      "media": "Yok",
+      "verification": "Kelime ve karakter sayıları betikle sayıldı; insan incelemesi ve SEO aracı doğrulaması bekliyor.",
+      "risks": "Pin görseli (2:3), URL ve Gün 7 slaytları hazırlanmadı."
+    },
+    {
+      "id": "AI-012",
+      "date": "14.12.2026",
+      "phase": "Teslim hazırlığı",
+      "tool": "Grok Build içindeki yapay zekâ asistanı",
+      "purpose": "Belgeleri gerçek durumla uyumlu hale getirmek; medya envanteri; tasarım revizyon kaydı; final rapor; ön yüze medya entegrasyonu",
+      "input": "Kullanıcı yönergesi ve gerçek dosyalar",
+      "output": "reports/media-inventory.md, brand-identity/design-revision-log.md, reports/final-project-report.md ve güncellenen belgeler ile ön yüz dosyaları",
+      "media": "Mevcut medya dosyaları değiştirilmedi; yalnızca kopyalar frontend/public/media altına eklendi.",
+      "verification": "Test sonuçları reports/final-project-report.md içinde.",
+      "risks": "Belgelerdeki medya bilgileri kullanıcı bildirimine dayanır."
+    },
+    {
+      "id": "AI-013",
+      "date": "14.12.2026",
+      "phase": "Faz 5 — Medya üretimi",
+      "tool": "Bildirilmedi (kullanıcıdan istenecek)",
+      "purpose": "VELORA logosu",
+      "input": "Bilinmiyor; promptlar kayıtlı değil.",
+      "output": "assets/logo/ altında 2 PNG (zeminli ve şeffaf zeminli, 1536×1024)",
+      "media": "Evet — 2 logo dosyası mevcut.",
+      "verification": "Dosyalara bakıldı; alfa kanalı ölçüldü. Vektör kaynak, özgünlük ve tescil incelemesi yapılmadı.",
+      "risks": "Benzerlik ve tescil çakışması; araç ve kullanım hakları belirsiz."
+    },
+    {
+      "id": "AI-014",
+      "date": "14.12.2026",
+      "phase": "Uyum denetimi",
+      "tool": "Grok Build içindeki yapay zekâ asistanı",
+      "purpose": "Resmî ContentFlow gereksinimlerine göre denetim; 1–2 sayfalık marka strateji belgesi (Why–Who–What–How dahil) ve tek sayfalık ses rehberi; Proje Hikâyesi sayfasında zorunlu ve isteğe bağlı kalemlerin ayrılması",
+      "input": "Mevcut proje belgeleri, medya dosyalarının gerçek meta verileri ve kullanıcı yönergesi; yeni araştırma verisi kullanılmadı",
+      "output": "strategy/brand-strategy-summary.md, strategy/brand-voice-one-pager.md, reports/compliance-audit.md ve güncellenen belgeler ile ön yüz dosyaları",
+      "media": "Medya dosyaları değiştirilmedi, silinmedi, yeniden üretilmedi.",
+      "verification": "Dosya varlığı, boyut, süre ve bayt eşitliği komutla kontrol edildi; tip denetimi ve derleme sonuçları reports/compliance-audit.md içinde.",
+      "risks": "İki yeni belge mevcut belgelerden derlenmiş özet taslaktır; insan onayı bekliyor. Persona ve kanal payları varsayımdır."
+    },
+    {
+      "id": "AI-015",
+      "date": "14.12.2026",
+      "phase": "Sunuma hazırlık",
+      "tool": "Grok Build içindeki yapay zekâ asistanı",
+      "purpose": "Strateji özetini ve tek sayfalık ses rehberini Marka Stratejisi sayfasına eklemek; arayüzdeki Türkçe metinlerin yazım ve tutarlılık gözden geçirmesi; Proje Hikâyesi sayfasında üretim, insan onayı ve kamuya yayın ayrımını netleştirmek",
+      "input": "strategy/brand-strategy-summary.md, strategy/brand-voice-one-pager.md ve mevcut arayüz verileri; yeni araştırma verisi yok",
+      "output": "strategy.json içine özet ve ses rehberi verisi, Strategy.tsx içine iki yeni bölüm, bağlantılar, yayımlama yazımı düzeltmeleri",
+      "media": "Medya dosyalarına dokunulmadı.",
+      "verification": "Tip denetimi ve üretim derlemesi çalıştırıldı; sonuçlar teslim raporundadır. İnsan onayı alınmadı.",
+      "risks": "Yeni arayüz metinleri mevcut belgelerden özetlenmiştir; insan incelemesi bekliyor."
+    },
+    {
+      "id": "AI-016",
+      "date": "14.12.2026",
+      "phase": "Faz 1 — Rakip araştırmasının resmî kaynaklarla gözden geçirilmesi",
+      "tool": "ChatGPT (kullanıcı tarafından kullanıldı; bu projedeki asistan tarafından çalıştırılmadı) ve sonuçların belgelere işlenmesi için Grok Build içindeki yapay zekâ asistanı",
+      "purpose": "Aesop, The Ordinary, Caudalie ve LANEIGE için S01–S08 resmî sayfalarındaki 16 rakip iddiasının tek tek incelenmesi; sonuçların araştırma ve strateji belgelerine, ön yüz verisine ve raporlara işlenmesi",
+      "input": "Kullanıcının bildirdiği ChatGPT inceleme sonucu (sekiz URL'ye erişim, iddia düzeyinde durumlar, nitel ses yorumları). Gerçek ChatGPT promptu ve yanıtın tam metni bu projede kayıtlı değildir.",
+      "output": "Kaynak kaydı v1.1 (iddia düzeyinde durumlar), güncellenmiş rakip analizi, fırsat hipotezleri, strateji belgeleri, Strateji sayfası verisi ve görünümü, bu kayıt",
+      "media": "Medya dosyalarına dokunulmadı.",
+      "verification": "Sonuçlar kullanıcı bildirimine dayanır; yerel asistan kaynakları doğrudan ziyaret etmedi. 16 iddia: 13 doğrulandı, 1 düzeltmeyle doğrulandı (AES-01), 1 kısmen desteklendi (CAU-04), 1 doğrulanamadı (LAN-01). İnceleme resmî web sitesi metni ve mevcut görsel açıklamalarına dayanır; tam görsel denetim, tipografi, sosyal medya, bağımsız tüketici araştırması ve demografik doğrulama yapılmamıştır. Resmî kaynaklar marka beyanıdır; bağımsız bilimsel doğrulama değildir.",
+      "risks": "Marka beyanlarının bağımsız doğrulama sanılması; dolaylı doğrulamaya aşırı güven; nitel ses yorumlarının tüketici algısı sanılması. İnsan teyidi ve araç lisans kontrolü bekliyor."
+    }
+  ],
+  "aiSummary": [
+    {
+      "type": "Görsel (ürün ve kampanya görselleri, 5 dosya)",
+      "produced": "Evet — ChatGPT Image Generation (kullanıcı bildirimi); logo ayrıca 2 bağımsız PNG dosyası olarak mevcut; araç bildirilmedi"
+    },
+    {
+      "type": "Video (4 klip + nihai reklam filmi)",
+      "produced": "Evet — Higgsfield AI / Grok Imagine 1.5 Lite, montaj CapCut Online (kullanıcı bildirimi)"
+    },
+    {
+      "type": "Ses / seslendirme",
+      "produced": "Evet — ElevenLabs v4, Higgsfield üzerinden, profil Liza (kullanıcı bildirimi); dinlenerek doğrulanmadı"
+    },
+    {
+      "type": "Blog yazısı",
+      "produced": "Evet — metin taslağı (insan incelemesi bekliyor)"
+    },
+    {
+      "type": "Sosyal medya metni (Gün 1, 2, 3, 6, 7)",
+      "produced": "Evet — metin taslakları (insan incelemesi bekliyor)"
+    },
+    {
+      "type": "Strateji / araştırma / dokümantasyon metni",
+      "produced": "Evet — yapay zekâ destekli taslak"
+    },
+    {
+      "type": "Ön yüz uygulaması (kaynak kod)",
+      "produced": "Evet — tip denetimi ve derleme başarılı; otomatik test ve lint yok"
+    }
+  ],
+  "tools": [
+    {
+      "tool": "ChatGPT (kullanıcı tarafından, rakip kaynak araştırması ve resmî kaynak incelemesi)",
+      "purpose": "Araştırma",
+      "status": "Kullanıldı (AI-002, AI-016); lisans kontrolü kapsam dışı"
+    },
+    {
+      "tool": "Grok Build içindeki yapay zekâ asistanı",
+      "purpose": "Metin, dokümantasyon ve ön yüz kodu",
+      "status": "Kullanıldı (AI-001, 003, 004, 005, 006, 011, 012, 014, 015, 016)"
+    },
+    {
+      "tool": "ChatGPT Image Generation (kullanıcı bildirimi)",
+      "purpose": "Görsel",
+      "status": "Kullanıldı (AI-007); kullanım koşulları kontrol edilmedi"
+    },
+    {
+      "tool": "Higgsfield AI · Grok Imagine 1.5 Lite (kullanıcı bildirimi)",
+      "purpose": "Video",
+      "status": "Kullanıldı (AI-008); kullanım koşulları kontrol edilmedi"
+    },
+    {
+      "tool": "ElevenLabs v4 (Higgsfield üzerinden; profil Liza, Stability %50, Similarity %75, MP3 — kullanıcı bildirimi)",
+      "purpose": "Seslendirme",
+      "status": "Kullanıldı (AI-009); kullanım koşulları kontrol edilmedi"
+    },
+    {
+      "tool": "CapCut Online (kullanıcı bildirimi)",
+      "purpose": "Video montajı",
+      "status": "Kullanıldı (AI-010); müzik/şablon lisansı bilinmiyor"
+    }
+  ],
+  "workflow": [
+    {
+      "step": "01",
+      "title": "Marka kararları",
+      "text": "Marka adı, konumlandırma, palet ve ürün konseptleri kullanıcı tarafından belirlendi.",
+      "state": "done"
+    },
+    {
+      "step": "02",
+      "title": "Araştırma",
+      "text": "Rakip kaynakları önce kullanıcı tarafından aktarıldı; 14.12.2026'da kullanıcıya göre ChatGPT sekiz resmî sayfayı iddia düzeyinde inceledi. Asistan sonuçları belgelere işledi ve kaynakları doğrudan ziyaret etmedi.",
+      "state": "partial"
+    },
+    {
+      "step": "03",
+      "title": "Strateji ve ses",
+      "text": "Personalar, sütunlar, kanallar, SWOT, ses tonu rehberi, strateji özeti ve tek sayfalık ses rehberi taslak olarak yazıldı.",
+      "state": "done"
+    },
+    {
+      "step": "04",
+      "title": "Yazılı içerik",
+      "text": "Takvim, blog yazısı ve beş sosyal medya içeriği (Gün 1, 2, 3, 6, 7) taslağı; insan incelemesi bekliyor.",
+      "state": "done"
+    },
+    {
+      "step": "05",
+      "title": "Üretim hazırlığı",
+      "text": "Logo, ambalaj, görsel, video ve ses planı ve promptları hazırlandı (planlama taslağı).",
+      "state": "done"
+    },
+    {
+      "step": "06",
+      "title": "Medya üretimi",
+      "text": "Görseller, klipler, nihai film ve seslendirme kullanıcı tarafından üretildi; lisans ve kullanım koşulları kontrolü bekliyor.",
+      "state": "partial"
+    },
+    {
+      "step": "07",
+      "title": "Kalite ve etik",
+      "text": "Asistan gözlemleri kayıtlı; kontrol listesi, Marka Uyum İndeksi ve insan incelemesi bekliyor.",
+      "state": "partial"
+    },
+    {
+      "step": "08",
+      "title": "Teslim",
+      "text": "Final raporu ve uyum denetimi yazıldı; sunum resmî teslimat değildir ve hazırlanmadı. Kamuya yayın bu eğitim projesinde gerekmez.",
+      "state": "partial"
+    }
+  ],
+  "limitations": [
+    "İlk oturumlarda terminal komutları başlatılamadı (Aborted); belgeler ve ön yüz dosya araçlarıyla yazıldı. Sonradan bağımlılıklar kuruldu; tip denetimi ve derleme başarılı. Otomatik test paketi yoktur; tarayıcı kontrolü yalnızca yerleşik tarayıcıda yapıldı.",
+    "Rakip kaynakları (S01–S08) kullanıcıya göre ChatGPT tarafından 14.12.2026'da resmî web sitesi metni ve görsel açıklamalarıyla incelendi; bu projedeki asistan sayfaları doğrudan ziyaret etmedi. Doğrulamalar marka beyanıdır. LANEIGE'in tarihsel dönemi doğrulanamadı, “Fransız lüksü” yorumdur. Tam görsel denetim, tipografi, sosyal medya, bağımsız tüketici araştırması ve demografik doğrulama yapılmadı.",
+    "Üretim araçları (ChatGPT Image Generation, Higgsfield AI, Grok Imagine 1.5 Lite, ElevenLabs v4, CapCut Online) kullanıcı bildirimidir; dosya meta verileriyle doğrulanmamıştır. Gerçek üretim promptları kayıtlı değildir; araç lisansları kontrol edilmedi.",
+    "Vektör logo, blog kapak görseli, Pinterest 2:3 görseli, ritüel köşesi görseli, Daily Veil videosu ve Gün 7 slaytları yoktur. Logo PNG dosyalarını üreten araç bildirilmemiştir.",
+    "Videolar yalnızca ilk karelerinden incelendi; seslendirme dinlenmedi. Hiçbir içerik yayımlanmamıştır.",
+    "Yazı tipi lisansı doğrulanmadı; uygulama yazı tiplerini paketlemez ve yedek yazı tipi yığını kullanır.",
+    "Manrope önerisi, marka belgesindeki gövde fontu adaylarından (Jost, Inter) farklıdır; uzlaştırma proje sahibinin kararındadır.",
+    "Anahtar kelime arama hacmi, hedef kitle ve kanal verileri toplanmadı.",
+    "Blog kelime sayısı ve meta uzunlukları betikle sayıldı; bir SEO aracıyla doğrulanmadı.",
+    "Personalar ve kanal planı stratejik varsayımdır; doğrulanmış araştırma değildir.",
+    "Nihai film 20,199 sn'dir; resmî 15–20 sn aralığının üst sınırını yaklaşık 0,2 sn aşar.",
+    "Strateji özeti ve tek sayfalık ses rehberi mevcut belgelerden derlenmiş taslaklardır; insan onayı bekliyor."
+  ],
+  "deviations": [
+    {
+      "date": "13.12.2026",
+      "issue": "Terminal komutları başlatılamadı (Aborted)",
+      "resolution": "Klasörler elle oluşturuldu; belgeler ve ön yüz dosyaları dosya araçlarıyla yazıldı."
+    },
+    {
+      "date": "13.12.2026",
+      "issue": "Rakip kaynakları bu projede doğrudan incelenemedi/ziyaret edilmedi",
+      "resolution": "Gözlemler önce “🟠 Aktarıldı” olarak etiketlendi. 14.12.2026'da kullanıcı, ChatGPT'nin sekiz resmî kaynağı iddia düzeyinde incelediğini bildirdi; durumlar iddia bazında güncellendi (AI-016). Yerel asistan doğrudan ziyaret etmedi."
+    },
+    {
+      "date": "13.12.2026",
+      "issue": "Yazı tipi lisans doğrulaması tamamlanamadı",
+      "resolution": "Yazı tipleri paketlenmedi; yedek yığın ve isteğe bağlı src/fonts.ts kullanılır."
+    },
+    {
+      "date": "14.12.2026",
+      "issue": "Medya dosyaları üretildiği hâlde belgeler “üretilmedi” diyordu",
+      "resolution": "Belgeler gerçek duruma getirildi; medya envanteri çıkarıldı."
+    },
+    {
+      "date": "14.12.2026",
+      "issue": "Üretilen görseller ve videolar ilk tasarım kararlarından ayrıştı (logo, kapak rengi, oran, metin)",
+      "resolution": "Tasarım revizyonu olarak kaydedildi (brand-identity/design-revision-log.md); onay bekliyor."
+    },
+    {
+      "date": "14.12.2026",
+      "issue": "Resmî kaynak incelemesinde üç iddia düzeltildi veya sınırlandırıldı",
+      "resolution": "AES-01 resmî kaynağa göre düzeltildi; CAU-04'teki “Fransız lüksü” yorum olarak ayrıldı; LAN-01'deki “1990'lardan beri” ifadesi doğrulanamadığı için olgusal özetlerden çıkarıldı."
+    }
+  ],
+  "principles": [
+    "Yapay zekâ ile üretilen her içerik kayıt altına alınır.",
+    "Kamuya açık içeriklerde yapay zekâ ile üretildiği uygun biçimde belirtilir.",
+    "İnsan incelemesinden geçmeyen içerik onaylanmış veya teslime hazır sayılmaz.",
+    "Araç koşulları ve lisans/kullanım hakları, üretimden önce kontrol edilir ve kayda eklenir.",
+    "Gerçek kişilerin yüzü veya benzerliği üretilmez."
+  ],
+  "constraints": [
+    "Proje kurgusal ve eğitseldir; ürünler yalnızca konsepttir ve satışta değildir.",
+    "Klinik sonuç, sertifika, formülasyon, SPF değeri, müşteri yorumu ve tıbbi iddia uydurulmaz.",
+    "Rakip markaların görsel kimliği kopyalanmaz.",
+    "Araştırma bulgusu, istatistik, fiyat ve kaynak URL'si uydurulmaz.",
+    "Üretilmemiş medya “üretildi” olarak sunulmaz; yer tutucu medya dosyası oluşturulmaz. Üretilmiş içerik “yayımlandı” olarak gösterilmez."
+  ],
+  "official": {
+    "intro": "TNC ContentFlow'un dört zorunlu aşaması ve üç resmî teslimatı aşağıdadır. Durumlar, 14.12.2026'da gerçek dosyaların varlığı, boyutu ve içeriği kontrol edilerek belirlenmiştir. “Kanıt”, dosyanın var olması ve asistanın gözlemi demektir; insan onayı anlamına gelmez.",
+    "verifiedOn": "14.12.2026",
+    "evidenceLabels": {
+      "present": "Kanıt var",
+      "partial": "Kısmi",
+      "missing": "Eksik"
+    },
+    "stages": [
+      {
+        "id": "A1",
+        "title": "1. Marka analizi ve kimlik tasarımı",
+        "itemIds": [
+          "strategy-doc",
+          "images"
+        ],
+        "note": "Marka özeti, rakip analizi (resmî kaynaklar ChatGPT tarafından iddia düzeyinde incelendi, 14.12.2026), palet, görsel yönergeler, 2 logo dosyası ve ürün görselleri mevcut. Tasarım revizyonu kararları onay bekliyor."
+      },
+      {
+        "id": "A2",
+        "title": "2. Marka sesi, hedef kitle ve içerik stratejisi",
+        "itemIds": [
+          "wwwh",
+          "voice"
+        ],
+        "note": "Ses rehberi, personalar (varsayım), içerik sütunları ve kanal stratejisi yazılı; Why–Who–What–How çerçevesi ve tek sayfalık ses rehberi bu denetimde derlendi."
+      },
+      {
+        "id": "A3",
+        "title": "3. 7 günlük takvim ve çok biçimli içerik üretimi",
+        "itemIds": [
+          "calendar",
+          "blog",
+          "rtf",
+          "images",
+          "video",
+          "tts"
+        ],
+        "note": "Takvim, blog, RTF gönderileri, görseller, video ve seslendirme dosyaları mevcut; video süresi üst sınırı 0,2 sn aşıyor."
+      },
+      {
+        "id": "A4",
+        "title": "4. Telif, etik, halüsinasyon kontrolleri ve nihai teslim",
+        "itemIds": [
+          "compliance"
+        ],
+        "note": "Kontrol listesi, öz değerlendirmeler ve yapay zekâ kullanım kaydı var; araç koşulları ve lisanslar doğrulanmadı, insan incelemesi yapılmadı."
+      }
+    ],
+    "mandatory": [
+      {
+        "id": "strategy-doc",
+        "deliverable": "Resmî teslimat 1",
+        "text": "Marka strateji belgesi (1–2 sayfa)",
+        "evidence": "present",
+        "evidenceDetail": "strategy/brand-strategy-summary.md (651 kelime)",
+        "approval": "pending",
+        "published": false,
+        "note": "Belge 14.12.2026'da mevcut proje belgelerinden derlendi; yeni araştırma içermez. Öncesinde bu biçimde tek bir 1–2 sayfalık belge yoktu (marka özeti, konumlandırma ve strateji belgeleri ayrı ayrıydı). İnsan onayı bekliyor."
+      },
+      {
+        "id": "wwwh",
+        "deliverable": "Resmî teslimat 1",
+        "text": "Why–Who–What–How çerçevesi",
+        "evidence": "present",
+        "evidenceDetail": "strategy/brand-strategy-summary.md, Bölüm 2",
+        "approval": "pending",
+        "published": false,
+        "note": "Bu denetime kadar açık biçimde belgelenmemişti; vizyon, misyon, persona, konumlandırma, ses ve kanal belgelerinden derlenerek dört başlık altında yazıldı. Persona ve paylar varsayımdır."
+      },
+      {
+        "id": "voice",
+        "deliverable": "Resmî teslimat 1",
+        "text": "Tek sayfalık marka ses rehberi",
+        "evidence": "present",
+        "evidenceDetail": "strategy/brand-voice-one-pager.md (385 kelime)",
+        "approval": "pending",
+        "published": false,
+        "note": "Tam rehber (strategy/brand-voice-guide.md, 1300 kelime, 10 bölüm) bir sayfadan uzundu; tek sayfalık özet bu denetimde ondan derlendi, yeni kural eklenmedi."
+      },
+      {
+        "id": "calendar",
+        "deliverable": "Resmî teslimat 2",
+        "text": "7 günlük içerik takvimi (konu, kanal, format)",
+        "evidence": "present",
+        "evidenceDetail": "calendar/7-day-content-calendar.md ve .csv (7 satır; Konu, Platform, Format sütunları dolu)",
+        "approval": "pending",
+        "published": false,
+        "note": "Yalnızca planlamadır; hiçbir gün yayımlanmadı. Takvimdeki durum işaretleri yerel planlama notudur, onay değildir."
+      },
+      {
+        "id": "blog",
+        "deliverable": "Resmî teslimat 3",
+        "text": "SEO blog yazısı (en az 1)",
+        "evidence": "present",
+        "evidenceDetail": "content/blog/minimal-skincare-routine.md (gövde 739 kelime; başlık 59, meta 123 karakter)",
+        "approval": "pending",
+        "published": false,
+        "note": "Sayımlar betikle yapıldı; SEO aracıyla doğrulanmadı. Taslak; yayımlanmadı."
+      },
+      {
+        "id": "rtf",
+        "deliverable": "Resmî teslimat 3",
+        "text": "RTF ile sosyal medya gönderileri (en az 3)",
+        "evidence": "present",
+        "evidenceDetail": "content/social-media/01, 02, 03 (ROLE/TASK/FORMAT bölümlü RTF promptları: P-001…P-003); ek olarak 06 ve 07",
+        "approval": "pending",
+        "published": false,
+        "note": "Promptlar ayrı bir araçta çalıştırılmadı; metinleri asistan oturumda yazdı. Yayımlanmadı."
+      },
+      {
+        "id": "images",
+        "deliverable": "Resmî teslimat 3",
+        "text": "Markaya uyumlu yapay zekâ görselleri (en az 3)",
+        "evidence": "present",
+        "evidenceDetail": "assets/images/ altında 5 PNG (dew-essence, soft-ritual, pure-balance, daily-veil, koleksiyon kampanyası); ayrıca assets/logo/ altında 2 PNG",
+        "approval": "pending",
+        "published": false,
+        "note": "Marka uyumu yalnızca asistan gözlemidir (palet, ürün adları, yüz yok). Ürün kapak renkleri ilk karardan farklıdır; bu tasarım revizyonu olarak kayıtlı ve onay bekler. Araç: ChatGPT Image Generation (kullanıcı bildirimi); gerçek promptlar kayıtlı değil."
+      },
+      {
+        "id": "video",
+        "deliverable": "Resmî teslimat 3",
+        "text": "15–20 saniyelik tanıtım videosu (1)",
+        "evidence": "partial",
+        "evidenceDetail": "assets/video/VELORA_Promotional_Video.mp4 (20,199 sn, 720×976)",
+        "approval": "pending",
+        "published": false,
+        "note": "Dosya mevcut ancak süre 20 sn üst sınırını yaklaşık 0,2 sn aşıyor; sınırın içinde sayılması için kurguda kısaltma gerekebilir (karar proje sahibinde). Yalnızca ilk kare ve meta veri incelendi; altyazı, kurgusal marka notu ve gömülü ses doğrulanmadı. Araç: Higgsfield AI, Grok Imagine 1.5 Lite, CapCut Online (kullanıcı bildirimi)."
+      },
+      {
+        "id": "tts",
+        "deliverable": "Resmî teslimat 3",
+        "text": "TTS ile Türkçe seslendirme (1)",
+        "evidence": "present",
+        "evidenceDetail": "assets/audio/velora-voiceover-tr.mp3 (14,21 sn, 128 kbps, mono)",
+        "approval": "pending",
+        "published": false,
+        "note": "Dosya dinlenmedi; okunan metin, telaffuz ve kalite doğrulanmadı. Araç: ElevenLabs v4, Higgsfield üzerinden, profil Liza (kullanıcı bildirimi). Sesin filmde kullanılıp kullanılmadığı doğrulanmadı."
+      },
+      {
+        "id": "compliance",
+        "deliverable": "Aşama 4",
+        "text": "Telif, etik ve halüsinasyon kontrolleri",
+        "evidence": "partial",
+        "evidenceDetail": "quality-control/responsible-ai-checklist.md; reports/ai-usage-log.md; reports/media-inventory.md",
+        "approval": "pending",
+        "published": false,
+        "note": "Yapıldı: 5 görselde marka yazımı, ürün adı, yüz ve SPF/klinik ifade kontrolü (asistan gözlemi), 5 videonun ilk karelerine bakış, her içerik için yapay zekâ kullanım kaydı. Yapılmadı: araç kullanım koşulları ve lisans doğrulaması, müzik/şablon lisansı, ses profilinin kaynağı, videoların tamamının izlenmesi, seslendirmenin dinlenmesi, rakip kaynaklarının yerel asistan tarafından doğrudan doğrulanması (ChatGPT incelemesi kullanıcı bildirimidir), insan incelemesi."
+      }
+    ],
+    "optional": [
+      {
+        "text": "VELORA Creative Studio web arayüzü",
+        "state": "done",
+        "note": "tsc ve build başarılı; otomatik test paketi yok; gerçek cihaz ve erişilebilirlik testi yapılmadı."
+      },
+      {
+        "text": "Prompt Laboratuvarı ve Marka Uyum İndeksi (arayüz özellikleri)",
+        "state": "partial",
+        "note": "Arayüz çalışır; puanlar ve sürümler boş başlar, hiçbir insan puanı yoktur."
+      },
+      {
+        "text": "Ek içerikler: Gün 6 Pinterest metni, Gün 7 perde arkası metni",
+        "state": "partial",
+        "note": "Metinler yazıldı; pin görseli (2:3) ve Gün 7 slaytları hazırlanmadı."
+      },
+      {
+        "text": "Ek medya: 4 klip, 2 logo dosyası, beşinci görsel",
+        "state": "done",
+        "note": "Resmî minimumun üzerinde; Daily Veil klibi bilinçli olarak üretilmedi."
+      },
+      {
+        "text": "Kapsamlı dokümantasyon: medya envanteri, tasarım revizyon kaydı, final rapor, uyum denetimi",
+        "state": "done",
+        "note": "Taslak; insan incelemesi bekliyor."
+      },
+      {
+        "text": "Vektör logo, blog kapağı, ritüel köşesi görseli",
+        "state": "notdone",
+        "note": "Hazırlanmadı."
+      },
+      {
+        "text": "İleri otomasyon (otomatik iş akışı)",
+        "state": "notdone",
+        "note": "Yapılmadı; resmî olarak isteğe bağlıdır."
+      },
+      {
+        "text": "Otomatik yapay zekâ doğrulaması",
+        "state": "notdone",
+        "note": "Yapılmadı; resmî olarak isteğe bağlıdır. Mevcut kontroller elle ve betikle yapılmıştır."
+      },
+      {
+        "text": "Performans raporlaması",
+        "state": "notdone",
+        "note": "Yapılmadı; yayın olmadığı için ölçülecek veri yoktur."
+      },
+      {
+        "text": "Bağımsız müşteri anketi veya görüşmesi",
+        "state": "notdone",
+        "note": "Zorunlu değildir; yapılmadı. Personalar varsayım olarak etiketlidir."
+      },
+      {
+        "text": "Marka adı/logo tescil ve benzerlik ön incelemesi; tersine görsel arama",
+        "state": "notdone",
+        "note": "Zorunlu değildir; yapılmadı. Yapılırsa risk azalır, ancak zorunlu teslimat sayılmaz."
+      },
+      {
+        "text": "Rakip kaynaklarının isteğe bağlı insan teyidi; tam görsel, ton ve sosyal medya incelemesi",
+        "state": "notdone",
+        "note": "Zorunlu değildir; yapılmadı. Resmî kaynaklar kullanıcıya göre ChatGPT tarafından 14.12.2026'da iddia düzeyinde incelendi (doğrulanmış marka beyanı); yerel asistan doğrudan incelemedi."
+      },
+      {
+        "text": "Sunum dosyası",
+        "state": "notdone",
+        "note": "Resmî teslimat listesinde yer almaz; hazırlanmadı."
+      }
+    ]
+  },
+  "purpose": "VELORA, eğitim amaçlı kurgusal bir markadır. Bu proje, marka stratejisinden çok biçimli içeriğe uzanan yapay zekâ destekli üretim sürecini ve bu sürecin sınırlarını açıkça göstermek için hazırlandı. Sayfa neyin yapıldığını, hangi araçlarla yapıldığını ve neyin henüz doğrulanmadığını anlatır."
+}
